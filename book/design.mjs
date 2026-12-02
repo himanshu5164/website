@@ -1,10 +1,13 @@
 // Turns the assembled Markdown into the designed PDF book: cover, contents as a bus route,
 // chapter openers, numbered sections, and a class on every box so pdf.css can colour it.
 import { HIDDEN_CHAPTERS } from './syllabus.mjs';
+import { qrSvg, SITE_URL } from './qr.mjs';
 
 const TEXT = {
   en: {
     edition: 'English edition',
+    online: 'Read and run it online',
+    scan: 'Scan the code or type the address.',
     contents: 'Contents',
     soon: 'Coming next',
     boxes: 'Boxes in this book',
@@ -17,6 +20,8 @@ const TEXT = {
   },
   hinglish: {
     edition: 'Hinglish edition',
+    online: 'Online padho aur chalao',
+    scan: 'Code scan karo ya address type karo.',
     contents: 'Vishay soochi',
     soon: 'Aage aa raha hai',
     boxes: 'Is book ke boxes',
@@ -110,6 +115,7 @@ export function design(markdown, { lang, title, subtitle, outline, pages = new M
   const contents =
     `<div class="contents"><h1>${t.contents}</h1><ul class="route${stops.length > 9 ? ' is-long' : ''}">${route}</ul>` +
     (soon.length ? `<h2>${t.soon}</h2><ul class="soon">${soon.map(([, n, name]) => `<li><b>${n}</b> ${escape(name)}</li>`).join('')}</ul>` : '') +
+    `<div class="online"><div class="qr-code">${qrSvg()}</div><p><b>${t.online}</b><br>${t.scan}<br><a href="${SITE_URL}">${SITE_URL}</a></p></div>` +
     `<h2>${t.boxes}</h2><div class="legend">${t.legend.map(([kind, name, what]) => `<div class="l-${kind}"><b>${name}</b>${what}</div>`).join('')}</div></div>`;
 
   return `${cover}\n\n${contents}\n\n${body}`;

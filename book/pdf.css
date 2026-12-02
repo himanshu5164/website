@@ -139,3 +139,9 @@ td:empty::after { content: '\00a0'; display: inline-block; min-width: 2.5em; }
 .book-index li { display: flex; justify-content: space-between; gap: 3mm; margin: 0 0 0.6mm; border-bottom: 0.5pt dotted var(--ink-2); break-inside: avoid; }
 .book-index li b { white-space: nowrap; }
 .book-index li.letter { display: block; margin-top: 2.5mm; border-bottom: 1.5pt solid var(--depot); font: 900 13pt var(--head); color: var(--depot); break-after: avoid; }
+
+/* the QR code to the website: on the cover and above the box legend */
+.qr-code svg { display: block; width: 100%; height: auto; }
+.online { display: flex; align-items: center; gap: 6mm; margin: 8mm 0 2mm; padding: 4mm; border: 2px solid var(--depot); break-inside: avoid; }
+.online .qr-code { flex: none; width: 30mm; }
+.online p { margin: 0; line-height: 1.5; }

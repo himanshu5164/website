@@ -1,0 +1,2078 @@
+{
+  "ch06/01_playlist.cpp": {
+    "idea": {
+      "en": [
+        "Each song is kept in its own node, together with the address of the next node.",
+        "The last node points to nullptr, which means nothing comes after it.",
+        "head remembers where the first node is.",
+        "To play everything, start at head and follow the arrows until nullptr."
+      ],
+      "hinglish": [
+        "Har gaana apne alag node mein hota hai, agle node ke address ke saath.",
+        "Aakhri node nullptr ko point karta hai, matlab aage kuch nahi.",
+        "head yaad rakhta hai ki pehla node kahan hai.",
+        "Sab bajane ke liye head se shuru karo aur nullptr tak arrows follow karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make the last song first. Nothing follows it, so next is nullptr.",
+        "hinglish": "Pehle aakhri gaana banao. Iske baad kuch nahi, toh next nullptr."
+      },
+      "13": {
+        "en": "Make the middle song. Its next is third ({third}).",
+        "hinglish": "Beech wala gaana banao. Iska next third ({third}) hai."
+      },
+      "14": {
+        "en": "Make the first song. Its next is second ({second}). head is the way in.",
+        "hinglish": "Pehla gaana banao. Iska next second ({second}) hai. head andar jaane ka raasta hai."
+      },
+      "16": {
+        "en": "curr starts at the same node as head ({head}).",
+        "hinglish": "curr usi node se shuru hota hai jahan head ({head}) hai."
+      },
+      "17": {
+        "en": "Is curr at a real node? It is at {curr}.",
+        "hinglish": "Kya curr kisi asli node pe hai? Abhi {curr} pe hai.",
+        "print": {
+          "en": "Is curr at a real node?",
+          "hinglish": "Kya curr kisi asli node pe hai?"
+        }
+      },
+      "18": {
+        "en": "Print the song in this node: {curr}.",
+        "hinglish": "Is node ka gaana print karo: {curr}.",
+        "print": {
+          "en": "Print the song in the current node.",
+          "hinglish": "Abhi wale node ka gaana print karo."
+        }
+      },
+      "19": {
+        "en": "Follow the arrow from {curr} to the next node.",
+        "hinglish": "{curr} se arrow follow karke agle node pe jao."
+      },
+      "21": {
+        "en": "The walk reached nullptr, so the program ends.",
+        "hinglish": "Chalte chalte nullptr aa gaya, program khatam."
+      }
+    }
+  },
+  "ch06/02_length_search.cpp": {
+    "idea": {
+      "en": [
+        "A list does not store its own size, so walk it and count.",
+        "To search, walk it and compare each value with the target.",
+        "Stop early when you find it. Reaching nullptr means it is not there.",
+        "Both walks take O(n) time."
+      ],
+      "hinglish": [
+        "List apna size khud store nahi karti, toh chalo aur gino.",
+        "Search ke liye chalo aur har value ko target se compare karo.",
+        "Mil jaaye toh wahi ruk jao. nullptr aa gaya matlab woh hai hi nahi.",
+        "Dono walk O(n) time lete hain."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "No node counted yet.",
+        "hinglish": "Abhi koi node nahi gina."
+      },
+      "12": {
+        "en": "Start at the first node ({head}).",
+        "hinglish": "Pehle node ({head}) se shuru karo."
+      },
+      "13": {
+        "en": "Still on a node? curr is {curr}.",
+        "hinglish": "Abhi bhi node pe ho? curr {curr} hai.",
+        "print": {
+          "en": "Is curr still on a node?",
+          "hinglish": "Kya curr abhi bhi kisi node pe hai?"
+        }
+      },
+      "14": {
+        "en": "Count this node. So far: {count}.",
+        "hinglish": "Yeh node gino. Ab tak: {count}.",
+        "print": {
+          "en": "Count this node by adding 1 to count.",
+          "hinglish": "count mein 1 jodke yeh node gino."
+        }
+      },
+      "15": {
+        "en": "Move to the node after {curr}.",
+        "hinglish": "{curr} ke agle node pe jao."
+      },
+      "17": {
+        "en": "Past the end. Return the count: {count}.",
+        "hinglish": "End ke paar. count lautao: {count}.",
+        "print": {
+          "en": "Past the end. Return count.",
+          "hinglish": "End ke paar. count lautao."
+        }
+      },
+      "21": {
+        "en": "Search from the first node ({head}) for {target}.",
+        "hinglish": "Pehle node ({head}) se {target} dhoondho."
+      },
+      "22": {
+        "en": "Still on a node? curr is {curr}.",
+        "hinglish": "Abhi bhi node pe ho? curr {curr} hai.",
+        "print": {
+          "en": "Is curr still on a node?",
+          "hinglish": "Kya curr abhi bhi kisi node pe hai?"
+        }
+      },
+      "23": {
+        "en": "Is {curr} equal to {target}?",
+        "hinglish": "Kya {curr}, {target} ke barabar hai?"
+      },
+      "24": {
+        "en": "Found {target}: return true and stop walking.",
+        "hinglish": "{target} mil gaya: true lautao aur ruk jao."
+      },
+      "26": {
+        "en": "Not this one ({curr}). Move on.",
+        "hinglish": "Yeh ({curr}) nahi. Aage badho."
+      },
+      "28": {
+        "en": "Reached nullptr without finding {target}: return false.",
+        "hinglish": "{target} mile bina nullptr aa gaya: false lautao."
+      },
+      "32": {
+        "en": "Build the list 10, 20, 30 from the inside out.",
+        "hinglish": "10, 20, 30 ki list andar se bahar banao."
+      },
+      "33": {
+        "en": "Count the nodes and print the answer.",
+        "hinglish": "Nodes gino aur answer print karo."
+      },
+      "34": {
+        "en": "Search for 20. 1 means true.",
+        "hinglish": "20 dhoondho. 1 matlab true."
+      },
+      "35": {
+        "en": "Search for 99. 0 means false.",
+        "hinglish": "99 dhoondho. 0 matlab false."
+      },
+      "36": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/03_insert.cpp": {
+    "idea": {
+      "en": [
+        "Inserting never shifts values: it only changes arrows.",
+        "At the front: the new node points at the old first node and becomes the head.",
+        "In the middle: first the new node takes the arrow to the rest, then the node before points at the new one.",
+        "Both inserts take O(1) time once you hold the right node."
+      ],
+      "hinglish": [
+        "Insert mein values khisakti nahi: sirf arrows badalte hain.",
+        "Aage: naya node purane pehle node ko point karta hai aur head ban jaata hai.",
+        "Beech mein: pehle naya node baaki list ka arrow leta hai, phir pichla node naye ko point karta hai.",
+        "Sahi node haath mein ho toh dono insert O(1) hain."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Start printing at {head}.",
+        "hinglish": "{head} se print shuru karo."
+      },
+      "12": {
+        "en": "Still on a node? curr is {curr}.",
+        "hinglish": "Abhi bhi node pe ho? curr {curr} hai.",
+        "print": {
+          "en": "Is curr still on a node?",
+          "hinglish": "Kya curr abhi bhi kisi node pe hai?"
+        }
+      },
+      "13": {
+        "en": "Print {curr}.",
+        "hinglish": "{curr} print karo.",
+        "print": {
+          "en": "Print the value in curr.",
+          "hinglish": "curr ki value print karo."
+        }
+      },
+      "14": {
+        "en": "Move to the node after {curr}.",
+        "hinglish": "{curr} ke agle node pe jao."
+      },
+      "16": {
+        "en": "End the printed line.",
+        "hinglish": "Print wali line khatam karo."
+      },
+      "20": {
+        "en": "A new node holds {value} and points at the old first node ({head}).",
+        "hinglish": "Naya node {value} rakhta hai aur purane pehle node ({head}) ko point karta hai."
+      },
+      "21": {
+        "en": "The new node ({fresh}) is now the first one. Return it.",
+        "hinglish": "Naya node ({fresh}) ab pehla hai. Use lautao."
+      },
+      "25": {
+        "en": "The new node ({value}) first takes spot's arrow, so the rest is not lost.",
+        "hinglish": "Naya node ({value}) pehle spot ka arrow leta hai, taaki baaki list na khoye."
+      },
+      "26": {
+        "en": "Now spot ({spot}) points at the new node ({fresh}).",
+        "hinglish": "Ab spot ({spot}) naye node ({fresh}) ko point karta hai."
+      },
+      "30": {
+        "en": "Start with the list 20, 40.",
+        "hinglish": "20, 40 ki list se shuru karo."
+      },
+      "31": {
+        "en": "Print the list.",
+        "hinglish": "List print karo."
+      },
+      "32": {
+        "en": "Insert 10 at the front and keep the new head.",
+        "hinglish": "10 aage daalo aur naya head rakho."
+      },
+      "33": {
+        "en": "Print the list.",
+        "hinglish": "List print karo."
+      },
+      "34": {
+        "en": "head->next is the node with 20. Insert 30 after it.",
+        "hinglish": "head->next 20 wala node hai. Uske baad 30 daalo."
+      },
+      "35": {
+        "en": "Print the list.",
+        "hinglish": "List print karo."
+      },
+      "36": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/04_delete.cpp": {
+    "idea": {
+      "en": [
+        "To delete a node, make the node before it point past it.",
+        "Then give the removed node's memory back with delete.",
+        "The first node has nothing before it, so the head moves instead.",
+        "After delete, never follow the old pointer."
+      ],
+      "hinglish": [
+        "Node delete karne ke liye pichle node ka arrow uske paar le jao.",
+        "Phir hataye node ki memory delete se wapas karo.",
+        "Pehle node ke pehle kuch nahi hota, isliye head aage badhta hai.",
+        "delete ke baad purane pointer ko kabhi follow mat karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Start printing at {head}.",
+        "hinglish": "{head} se print shuru karo."
+      },
+      "12": {
+        "en": "Still on a node? curr is {curr}.",
+        "hinglish": "Abhi bhi node pe ho? curr {curr} hai.",
+        "print": {
+          "en": "Is curr still on a node?",
+          "hinglish": "Kya curr abhi bhi kisi node pe hai?"
+        }
+      },
+      "13": {
+        "en": "Print {curr}.",
+        "hinglish": "{curr} print karo.",
+        "print": {
+          "en": "Print the value in curr.",
+          "hinglish": "curr ki value print karo."
+        }
+      },
+      "14": {
+        "en": "Move to the node after {curr}.",
+        "hinglish": "{curr} ke agle node pe jao."
+      },
+      "16": {
+        "en": "End the printed line.",
+        "hinglish": "Print wali line khatam karo."
+      },
+      "20": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "23": {
+        "en": "Is the first node ({head}) the one to remove ({target})?",
+        "hinglish": "Kya pehla node ({head}) wahi hai jo hatana hai ({target})?"
+      },
+      "24": {
+        "en": "Yes. Remember the second node before deleting the first.",
+        "hinglish": "Haan. Pehla delete karne se pehle doosra node yaad rakho."
+      },
+      "25": {
+        "en": "Free the first node ({head}).",
+        "hinglish": "Pehla node ({head}) free karo."
+      },
+      "26": {
+        "en": "head now points at freed memory. Return rest ({rest}) as the new head.",
+        "hinglish": "head ab free memory ko point karta hai. rest ({rest}) ko naya head banake lautao."
+      },
+      "28": {
+        "en": "Start at the first node and look one step ahead.",
+        "hinglish": "Pehle node se shuru karo aur ek kadam aage dekho."
+      },
+      "29": {
+        "en": "Is there a node after {before}?",
+        "hinglish": "Kya {before} ke baad koi node hai?"
+      },
+      "30": {
+        "en": "Is the node after {before} the target ({target})?",
+        "hinglish": "Kya {before} ke baad wala node target ({target}) hai?"
+      },
+      "31": {
+        "en": "Found it. Hold it in gone.",
+        "hinglish": "Mil gaya. Use gone mein pakdo."
+      },
+      "32": {
+        "en": "{before} now points past gone ({gone}).",
+        "hinglish": "{before} ab gone ({gone}) ke paar point karta hai."
+      },
+      "33": {
+        "en": "gone ({gone}) is out of the list: free its memory.",
+        "hinglish": "gone ({gone}) list se bahar hai: uski memory free karo."
+      },
+      "34": {
+        "en": "The head did not change. Return it.",
+        "hinglish": "head nahi badla. Wahi lautao."
+      },
+      "36": {
+        "en": "Not the next one. Move before forward from {before}.",
+        "hinglish": "Agla wala nahi. before ko {before} se aage badhao.",
+        "print": {
+          "en": "Not the next one. Move before one node forward.",
+          "hinglish": "Agla wala nahi. before ko ek node aage badhao."
+        }
+      },
+      "38": {
+        "en": "The value was not found.",
+        "hinglish": "Value nahi mili."
+      },
+      "42": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "43": {
+        "en": "Remove 20, a middle node.",
+        "hinglish": "20 hatao, beech wala node."
+      },
+      "44": {
+        "en": "Print the list.",
+        "hinglish": "List print karo."
+      },
+      "45": {
+        "en": "Remove 10, the first node. Keep the new head.",
+        "hinglish": "10 hatao, pehla node. Naya head rakho."
+      },
+      "46": {
+        "en": "Print the list.",
+        "hinglish": "List print karo."
+      },
+      "47": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/05_reverse.cpp": {
+    "idea": {
+      "en": [
+        "Keep two pointers: prev is the part already reversed, curr is the node being turned.",
+        "Save the node after curr, or the rest of the list is lost.",
+        "Turn curr's arrow back to prev.",
+        "Step both forward. At the end, prev is the new head."
+      ],
+      "hinglish": [
+        "Do pointers rakho: prev ulta ho chuka hissa hai, curr woh node jo abhi palatna hai.",
+        "curr ke baad wala node bacha lo, warna baaki list kho jaayegi.",
+        "curr ka arrow peeche prev ki taraf ghumao.",
+        "Dono ko aage badhao. End mein prev naya head hai."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Nothing is reversed yet.",
+        "hinglish": "Abhi kuch ulta nahi hua."
+      },
+      "12": {
+        "en": "curr starts at the first node ({head}).",
+        "hinglish": "curr pehle node ({head}) se shuru hota hai."
+      },
+      "13": {
+        "en": "Is there still a node to turn? curr is {curr}.",
+        "hinglish": "Palatne ko node bacha hai? curr {curr} hai.",
+        "print": {
+          "en": "Is there still a node to turn?",
+          "hinglish": "Kya palatne ko abhi node bacha hai?"
+        }
+      },
+      "14": {
+        "en": "Save the node after {curr}.",
+        "hinglish": "{curr} ke baad wala node bacha lo."
+      },
+      "15": {
+        "en": "Point {curr} back at prev ({prev}).",
+        "hinglish": "{curr} ko peeche prev ({prev}) ki taraf point karo."
+      },
+      "16": {
+        "en": "prev moves up to {curr}.",
+        "hinglish": "prev {curr} pe aa jaata hai."
+      },
+      "17": {
+        "en": "curr moves to the saved node ({after}).",
+        "hinglish": "curr bachaye hue node ({after}) pe jaata hai."
+      },
+      "19": {
+        "en": "All arrows are turned. The new head is {prev}.",
+        "hinglish": "Saare arrows palat gaye. Naya head {prev} hai."
+      },
+      "23": {
+        "en": "Build the list 1, 2, 3.",
+        "hinglish": "1, 2, 3 ki list banao."
+      },
+      "24": {
+        "en": "Reverse it and keep the new head.",
+        "hinglish": "Ulta karo aur naya head rakho."
+      },
+      "25": {
+        "en": "Start walking at the new head ({head}).",
+        "hinglish": "Naye head ({head}) se chalna shuru karo."
+      },
+      "26": {
+        "en": "Still on a node? curr is {curr}.",
+        "hinglish": "Abhi bhi node pe ho? curr {curr} hai.",
+        "print": {
+          "en": "Is curr still on a node?",
+          "hinglish": "Kya curr abhi bhi kisi node pe hai?"
+        }
+      },
+      "27": {
+        "en": "Print {curr}.",
+        "hinglish": "{curr} print karo.",
+        "print": {
+          "en": "Print the value in curr.",
+          "hinglish": "curr ki value print karo."
+        }
+      },
+      "28": {
+        "en": "Move to the node after {curr}.",
+        "hinglish": "{curr} ke agle node pe jao."
+      },
+      "30": {
+        "en": "End the printed line.",
+        "hinglish": "Print wali line khatam karo."
+      },
+      "31": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/06_std_list.cpp": {
+    "idea": {
+      "en": [
+        "list from the <list> header is a ready-made linked list.",
+        "It adds at the front or back and frees its own memory.",
+        "remove deletes every node with that value.",
+        "Walk it with a range for loop: it has no songs[2]."
+      ],
+      "hinglish": [
+        "<list> header wali list bani banayi linked list hai.",
+        "Aage ya peeche jodti hai aur apni memory khud free karti hai.",
+        "remove us value wale har node ko delete karta hai.",
+        "Range for loop se chalo: isme songs[2] nahi hota."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Make a list with two songs.",
+        "hinglish": "Do gaanon ki list banao."
+      },
+      "9": {
+        "en": "Add Kesariya at the start.",
+        "hinglish": "Kesariya shuru mein jodo."
+      },
+      "10": {
+        "en": "Add Perfect at the end.",
+        "hinglish": "Perfect end mein jodo."
+      },
+      "11": {
+        "en": "Remove Believer.",
+        "hinglish": "Believer hatao."
+      },
+      "12": {
+        "en": "Take the songs one by one, from front to back.",
+        "hinglish": "Aage se peeche tak ek ek gaana lo."
+      },
+      "13": {
+        "en": "Print {song}.",
+        "hinglish": "{song} print karo."
+      },
+      "15": {
+        "en": "Print how many songs are left.",
+        "hinglish": "Kitne gaane bache, print karo."
+      },
+      "16": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/07_doubly.cpp": {
+    "idea": {
+      "en": [
+        "Each node has two links: prev and next.",
+        "So you can walk forwards and backwards.",
+        "To delete a node, join its two neighbours to each other, in both directions.",
+        "Then free the node."
+      ],
+      "hinglish": [
+        "Har node ke do links hain: prev aur next.",
+        "Toh aage aur peeche dono taraf chal sakte ho.",
+        "Node delete karne ke liye uske dono padosiyon ko aapas mein jodo, dono directions mein.",
+        "Phir node ko free karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "The first node has nothing before it and nothing after it yet.",
+        "hinglish": "Pehle node ke pehle kuch nahi, aur abhi baad mein bhi kuch nahi."
+      },
+      "13": {
+        "en": "The middle node points back at first ({first}).",
+        "hinglish": "Beech wala node peeche first ({first}) ko point karta hai."
+      },
+      "14": {
+        "en": "Now first points forward at middle.",
+        "hinglish": "Ab first aage middle ko point karta hai."
+      },
+      "15": {
+        "en": "The last node points back at middle.",
+        "hinglish": "Aakhri node peeche middle ko point karta hai."
+      },
+      "16": {
+        "en": "Middle points forward at last.",
+        "hinglish": "Middle aage last ko point karta hai."
+      },
+      "18": {
+        "en": "Start at the last node and follow prev.",
+        "hinglish": "Aakhri node se shuru karo aur prev follow karo."
+      },
+      "19": {
+        "en": "Print {curr}.",
+        "hinglish": "{curr} print karo.",
+        "print": {
+          "en": "Print the value in curr.",
+          "hinglish": "curr ki value print karo."
+        }
+      },
+      "21": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "23": {
+        "en": "The node before middle now points past it.",
+        "hinglish": "Middle se pehle wala node ab uske paar point karta hai."
+      },
+      "24": {
+        "en": "The node after middle points back past it.",
+        "hinglish": "Middle ke baad wala node peeche uske paar point karta hai."
+      },
+      "25": {
+        "en": "Free the middle node.",
+        "hinglish": "Beech wala node free karo."
+      },
+      "27": {
+        "en": "Walk forward from first.",
+        "hinglish": "first se aage chalo."
+      },
+      "28": {
+        "en": "Print {curr}.",
+        "hinglish": "{curr} print karo.",
+        "print": {
+          "en": "Print the value in curr.",
+          "hinglish": "curr ki value print karo."
+        }
+      },
+      "30": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "31": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/08_circular.cpp": {
+    "idea": {
+      "en": [
+        "The last node points back to the first, so there is no nullptr.",
+        "Walking never ends by itself: you decide when to stop.",
+        "It fits turns in a game, or a playlist on repeat.",
+        "To visit each node once, stop when you reach the head again."
+      ],
+      "hinglish": [
+        "Aakhri node wapas pehle ko point karta hai, toh nullptr hota hi nahi.",
+        "Chalna apne aap khatam nahi hota: kab rukna hai tum tay karte ho.",
+        "Game ki baari, ya repeat pe playlist, isme fit hoti hai.",
+        "Har node ek baar dekhna ho toh dobara head aane pe ruk jao."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Player 1.",
+        "hinglish": "Player 1."
+      },
+      "12": {
+        "en": "Player 2.",
+        "hinglish": "Player 2."
+      },
+      "13": {
+        "en": "Player 3 points back to the head ({head}).",
+        "hinglish": "Player 3 wapas head ({head}) ko point karta hai."
+      },
+      "14": {
+        "en": "Player 1 passes the turn to player 2.",
+        "hinglish": "Player 1 baari player 2 ko deta hai."
+      },
+      "15": {
+        "en": "Player 2 passes the turn to player 3. The circle is closed.",
+        "hinglish": "Player 2 baari player 3 ko deta hai. Gola poora."
+      },
+      "17": {
+        "en": "Start with {head}.",
+        "hinglish": "{head} se shuru."
+      },
+      "18": {
+        "en": "Play seven turns.",
+        "hinglish": "Saat baariyan khelo."
+      },
+      "19": {
+        "en": "It is the turn of player {curr}.",
+        "hinglish": "Ab player {curr} ki baari hai.",
+        "print": {
+          "en": "Print which player's turn it is.",
+          "hinglish": "Print karo ki kis player ki baari hai."
+        }
+      },
+      "20": {
+        "en": "Pass the turn on. After player 3 comes player 1 again.",
+        "hinglish": "Baari aage do. Player 3 ke baad phir player 1."
+      },
+      "22": {
+        "en": "We stopped after seven turns. The circle has no end of its own.",
+        "hinglish": "Saat baariyon ke baad ruke. Gole ka apna koi end nahi."
+      }
+    }
+  },
+  "ch06/09_polynomial.cpp": {
+    "idea": {
+      "en": [
+        "Keep one node for each term: its coefficient and its power.",
+        "Both lists are in order, biggest power first.",
+        "Compare the two front terms. Copy the one with the bigger power, or add them if the powers match.",
+        "When one list ends, hang the rest of the other."
+      ],
+      "hinglish": [
+        "Har term ke liye ek node: uska coefficient aur power.",
+        "Dono lists order mein hain, badi power pehle.",
+        "Dono aage wale terms compare karo. Badi power wala copy karo, ya powers same hon toh jodo.",
+        "Ek list khatam ho toh doosri ka bacha hissa jod do."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make an empty node. The answer will hang after it.",
+        "hinglish": "Ek khali node banao. Answer uske baad latkega."
+      },
+      "13": {
+        "en": "tail marks the end of the answer.",
+        "hinglish": "tail answer ka end yaad rakhta hai."
+      },
+      "14": {
+        "en": "Do both lists still have terms?",
+        "hinglish": "Kya dono lists mein abhi terms hain?"
+      },
+      "15": {
+        "en": "Does the first list have the bigger power?",
+        "hinglish": "Kya pehli list ki power badi hai?"
+      },
+      "16": {
+        "en": "Copy the term from the first list.",
+        "hinglish": "Pehli list ka term copy karo."
+      },
+      "17": {
+        "en": "Move on in the first list.",
+        "hinglish": "Pehli list mein aage badho."
+      },
+      "18": {
+        "en": "Does the second list have the bigger power?",
+        "hinglish": "Kya doosri list ki power badi hai?"
+      },
+      "19": {
+        "en": "Copy the term from the second list.",
+        "hinglish": "Doosri list ka term copy karo."
+      },
+      "20": {
+        "en": "Move on in the second list.",
+        "hinglish": "Doosri list mein aage badho."
+      },
+      "22": {
+        "en": "Same power: add the two coefficients.",
+        "hinglish": "Same power: dono coefficients jodo."
+      },
+      "23": {
+        "en": "Move on in the first list.",
+        "hinglish": "Pehli list mein aage badho."
+      },
+      "24": {
+        "en": "Move on in the second list.",
+        "hinglish": "Doosri list mein aage badho."
+      },
+      "26": {
+        "en": "Move tail to the term just added.",
+        "hinglish": "tail ko abhi jude term pe le jao."
+      },
+      "28": {
+        "en": "Hang whatever is left.",
+        "hinglish": "Jo bacha hai woh jod do."
+      },
+      "29": {
+        "en": "The answer starts after the empty node.",
+        "hinglish": "Answer khali node ke baad se shuru hota hai."
+      },
+      "34": {
+        "en": "The first polynomial: 5x^2 + 4x.",
+        "hinglish": "Pehla polynomial: 5x^2 + 4x."
+      },
+      "35": {
+        "en": "The second: 3x^3 + 6x^2 + 1.",
+        "hinglish": "Doosra: 3x^3 + 6x^2 + 1."
+      },
+      "36": {
+        "en": "Add them and walk the answer.",
+        "hinglish": "Jodo aur answer pe chalo."
+      },
+      "37": {
+        "en": "Print one term.",
+        "hinglish": "Ek term print karo."
+      },
+      "39": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "40": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/10_insert_begin.cpp": {
+    "idea": {
+      "en": [
+        "Make a new node holding the value.",
+        "Point its next at the current head.",
+        "Return it as the new head."
+      ],
+      "hinglish": [
+        "Value wala naya node banao.",
+        "Uska next abhi ke head pe lagao.",
+        "Use naya head banake lautao."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "A new node holds ({value}) and points at the old first node.",
+        "hinglish": "Naya node ({value}) rakhta hai aur purane pehle node ko point karta hai."
+      },
+      "12": {
+        "en": "It is now the first node.",
+        "hinglish": "Ab yahi pehla node hai."
+      },
+      "16": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "17": {
+        "en": "Insert 5 at the beginning.",
+        "hinglish": "5 shuru mein daalo."
+      },
+      "18": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "19": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "22": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/11_insert_end.cpp": {
+    "idea": {
+      "en": [
+        "Make a new node whose next is nullptr.",
+        "If the list is empty, the new node is the head.",
+        "Otherwise walk to the last node.",
+        "Point the last node at the new node."
+      ],
+      "hinglish": [
+        "Aisa naya node banao jiska next nullptr ho.",
+        "List khali ho toh naya node hi head hai.",
+        "Warna aakhri node tak chalo.",
+        "Aakhri node ko naye node pe point karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "A new last node holding ({value}).",
+        "hinglish": "({value}) wala naya aakhri node."
+      },
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "13": {
+        "en": "The new node is the whole list.",
+        "hinglish": "Naya node hi poori list hai."
+      },
+      "15": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "16": {
+        "en": "Is there a node after this one?",
+        "hinglish": "Kya iske baad node hai?"
+      },
+      "17": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "19": {
+        "en": "The old last node now points at the new one.",
+        "hinglish": "Purana aakhri node ab naye ko point karta hai."
+      },
+      "20": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "24": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "25": {
+        "en": "Insert 40 at the end.",
+        "hinglish": "40 end mein daalo."
+      },
+      "26": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "27": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "30": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/12_insert_position.cpp": {
+    "idea": {
+      "en": [
+        "If the position is 0, insert at the beginning.",
+        "Otherwise walk to the node just before the position.",
+        "The new node takes the next of that node.",
+        "Point that node at the new node."
+      ],
+      "hinglish": [
+        "Position 0 ho toh shuru mein daalo.",
+        "Warna position se theek pehle wale node tak chalo.",
+        "Naya node us node ka next leta hai.",
+        "Us node ko naye node pe point karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is it the beginning?",
+        "hinglish": "Kya shuru mein daalna hai?"
+      },
+      "12": {
+        "en": "The new node becomes the head.",
+        "hinglish": "Naya node head ban jaata hai."
+      },
+      "14": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "15": {
+        "en": "Walk until the node before position ({pos}).",
+        "hinglish": "Position ({pos}) se pehle wale node tak chalo."
+      },
+      "16": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "18": {
+        "en": "Join the new node ({value}) in: two arrows change.",
+        "hinglish": "Naya node ({value}) jodo: do arrows badalte hain."
+      },
+      "19": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "23": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "24": {
+        "en": "Insert 25 at position 2.",
+        "hinglish": "25 position 2 pe daalo."
+      },
+      "25": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "26": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "29": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/13_delete_begin.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, there is nothing to do.",
+        "Remember the second node.",
+        "Delete the first node.",
+        "Return the second node as the new head."
+      ],
+      "hinglish": [
+        "List khali ho toh kuch nahi karna.",
+        "Doosra node yaad rakho.",
+        "Pehla node delete karo.",
+        "Doosre node ko naya head banake lautao."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "12": {
+        "en": "It stays empty.",
+        "hinglish": "Khali hi rehti hai."
+      },
+      "14": {
+        "en": "Remember the second node.",
+        "hinglish": "Doosra node yaad rakho."
+      },
+      "15": {
+        "en": "Free the first node.",
+        "hinglish": "Pehla node free karo."
+      },
+      "16": {
+        "en": "The second node is now the first.",
+        "hinglish": "Doosra node ab pehla hai."
+      },
+      "20": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "21": {
+        "en": "Delete the first node.",
+        "hinglish": "Pehla node delete karo."
+      },
+      "22": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "23": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "26": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/14_delete_end.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, there is nothing to do.",
+        "If it has one node, delete it: the list becomes empty.",
+        "Otherwise walk to the second last node.",
+        "Set its next to nullptr and delete the last node."
+      ],
+      "hinglish": [
+        "List khali ho toh kuch nahi karna.",
+        "Ek hi node ho toh use delete karo: list khali.",
+        "Warna doosre aakhri node tak chalo.",
+        "Uska next nullptr karo aur aakhri node delete karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "14": {
+        "en": "Is there only one node?",
+        "hinglish": "Kya sirf ek node hai?"
+      },
+      "15": {
+        "en": "Free that only node.",
+        "hinglish": "Wahi akela node free karo."
+      },
+      "18": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "19": {
+        "en": "Are there two more nodes ahead?",
+        "hinglish": "Kya aage abhi do node hain?"
+      },
+      "20": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "22": {
+        "en": "This is the last node.",
+        "hinglish": "Yeh aakhri node hai."
+      },
+      "23": {
+        "en": "The second last node becomes the end.",
+        "hinglish": "Doosra aakhri node end ban jaata hai."
+      },
+      "24": {
+        "en": "Free the old last node.",
+        "hinglish": "Purana aakhri node free karo."
+      },
+      "25": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "29": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "30": {
+        "en": "Delete the last node.",
+        "hinglish": "Aakhri node delete karo."
+      },
+      "31": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "32": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "35": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/15_delete_position.cpp": {
+    "idea": {
+      "en": [
+        "If the position is 0, delete the first node.",
+        "Otherwise walk to the node just before the position.",
+        "Point it past the node to be removed.",
+        "Delete the removed node."
+      ],
+      "hinglish": [
+        "Position 0 ho toh pehla node delete karo.",
+        "Warna position se theek pehle wale node tak chalo.",
+        "Use hatne wale node ke paar point karo.",
+        "Hataya node delete karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is it the first node?",
+        "hinglish": "Kya pehla node hatana hai?"
+      },
+      "12": {
+        "en": "Remember the second node.",
+        "hinglish": "Doosra node yaad rakho."
+      },
+      "13": {
+        "en": "Free the first node.",
+        "hinglish": "Pehla node free karo."
+      },
+      "14": {
+        "en": "The second node is the new head.",
+        "hinglish": "Doosra node naya head hai."
+      },
+      "16": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "17": {
+        "en": "Walk until the node before position ({pos}).",
+        "hinglish": "Position ({pos}) se pehle wale node tak chalo."
+      },
+      "18": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "20": {
+        "en": "This is the node to remove.",
+        "hinglish": "Yeh hatane wala node hai."
+      },
+      "21": {
+        "en": "Point past it.",
+        "hinglish": "Uske paar point karo."
+      },
+      "22": {
+        "en": "Free its memory.",
+        "hinglish": "Uski memory free karo."
+      },
+      "23": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "27": {
+        "en": "Build the list 10, 20, 30.",
+        "hinglish": "10, 20, 30 ki list banao."
+      },
+      "28": {
+        "en": "Delete the node at position 1.",
+        "hinglish": "Position 1 wala node delete karo."
+      },
+      "29": {
+        "en": "Walk the list.",
+        "hinglish": "List pe chalo."
+      },
+      "30": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "33": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch06/16_doubly_insert_begin.cpp": {
+    "idea": {
+      "en": [
+        "Make a node whose prev is nullptr and whose next is the head.",
+        "If there is an old first node, point its prev at the new node.",
+        "Return the new node as the head."
+      ],
+      "hinglish": [
+        "Aisa node banao jiska prev nullptr aur next head ho.",
+        "Purana pehla node ho toh uska prev naye node pe lagao.",
+        "Naya node head banake lautao."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "A new node ({value}) in front of the old first one.",
+        "hinglish": "Naya node ({value}) purane pehle ke aage."
+      },
+      "14": {
+        "en": "The old first node looks back at the new one.",
+        "hinglish": "Purana pehla node peeche naye ko dekhta hai."
+      },
+      "16": {
+        "en": "It is the new head.",
+        "hinglish": "Yahi naya head hai."
+      },
+      "20": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "21": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "22": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "27": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "28": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "29": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "32": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/17_doubly_insert_end.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, the new node is the head.",
+        "Otherwise walk to the last node.",
+        "Make a node whose prev is that last node.",
+        "Point the last node at the new one."
+      ],
+      "hinglish": [
+        "List khali ho toh naya node hi head hai.",
+        "Warna aakhri node tak chalo.",
+        "Aisa node banao jiska prev woh aakhri node ho.",
+        "Aakhri node ko naye pe point karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "15": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "16": {
+        "en": "Is there a node after this one?",
+        "hinglish": "Kya iske baad node hai?"
+      },
+      "17": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "19": {
+        "en": "Join ({value}) after the last node, in both directions.",
+        "hinglish": "({value}) ko aakhri node ke baad dono taraf se jodo."
+      },
+      "20": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "24": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "25": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "26": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "31": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "32": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "33": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "36": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/18_doubly_insert_position.cpp": {
+    "idea": {
+      "en": [
+        "Walk to the node just before the position.",
+        "Make a node that sits between it and the node after it.",
+        "If there is a node after, point its prev at the new node.",
+        "Point the node before at the new node."
+      ],
+      "hinglish": [
+        "Position se theek pehle wale node tak chalo.",
+        "Aisa node banao jo uske aur agle node ke beech rahe.",
+        "Agla node ho toh uska prev naye node pe lagao.",
+        "Pehle wale node ko naye pe point karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "13": {
+        "en": "Walk to the node before position ({pos}).",
+        "hinglish": "Position ({pos}) se pehle wale node tak chalo."
+      },
+      "14": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "16": {
+        "en": "The new node ({value}) already points both ways.",
+        "hinglish": "Naya node ({value}) pehle se dono taraf point karta hai."
+      },
+      "18": {
+        "en": "The node after looks back at it.",
+        "hinglish": "Agla node peeche ise dekhta hai."
+      },
+      "20": {
+        "en": "The node before points to it.",
+        "hinglish": "Pehla wala node ise point karta hai."
+      },
+      "24": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "25": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "26": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "31": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "32": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "33": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "36": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/19_doubly_delete_begin.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, there is nothing to delete.",
+        "Remember the second node.",
+        "Set its prev to nullptr.",
+        "Delete the first node and return the second."
+      ],
+      "hinglish": [
+        "List khali ho toh delete karne ko kuch nahi.",
+        "Doosra node yaad rakho.",
+        "Uska prev nullptr karo.",
+        "Pehla node delete karo aur doosra lautao."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "15": {
+        "en": "Remember the second node.",
+        "hinglish": "Doosra node yaad rakho."
+      },
+      "17": {
+        "en": "Nothing is before it now.",
+        "hinglish": "Ab isse pehle kuch nahi."
+      },
+      "19": {
+        "en": "Free the first node.",
+        "hinglish": "Pehla node free karo."
+      },
+      "20": {
+        "en": "It is the new head.",
+        "hinglish": "Yahi naya head hai."
+      },
+      "24": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "25": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "26": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "31": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "32": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "33": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "36": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/20_doubly_delete_end.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, stop. If it has one node, delete it.",
+        "Otherwise walk to the last node.",
+        "Use its prev to end the list one node earlier.",
+        "Delete the last node."
+      ],
+      "hinglish": [
+        "List khali ho toh ruko. Ek hi node ho toh use delete karo.",
+        "Warna aakhri node tak chalo.",
+        "Uske prev se list ko ek node pehle khatam karo.",
+        "Aakhri node delete karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "15": {
+        "en": "Is there only one node?",
+        "hinglish": "Kya sirf ek node hai?"
+      },
+      "19": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "20": {
+        "en": "Is there a node after this one?",
+        "hinglish": "Kya iske baad node hai?"
+      },
+      "21": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "23": {
+        "en": "The second last node becomes the end.",
+        "hinglish": "Doosra aakhri node end ban jaata hai."
+      },
+      "24": {
+        "en": "Free the old last node.",
+        "hinglish": "Purana aakhri node free karo."
+      },
+      "25": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "29": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "30": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "31": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "36": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "37": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "38": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "41": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/21_doubly_delete_position.cpp": {
+    "idea": {
+      "en": [
+        "Walk to the node at the position.",
+        "Point the node before it past it.",
+        "If there is a node after it, point that node back past it.",
+        "Delete the node."
+      ],
+      "hinglish": [
+        "Position wale node tak chalo.",
+        "Pehle wale node ko uske paar point karo.",
+        "Baad wala node ho toh use peeche uske paar point karo.",
+        "Node delete karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "13": {
+        "en": "Walk to position ({pos}).",
+        "hinglish": "Position ({pos}) tak chalo."
+      },
+      "14": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "16": {
+        "en": "Forward arrows now skip it.",
+        "hinglish": "Aage wale arrows ab ise skip karte hain."
+      },
+      "18": {
+        "en": "Backward arrows now skip it.",
+        "hinglish": "Peeche wale arrows ab ise skip karte hain."
+      },
+      "20": {
+        "en": "Free its memory.",
+        "hinglish": "Uski memory free karo."
+      },
+      "24": {
+        "en": "The first node: nothing before it.",
+        "hinglish": "Pehla node: isse pehle kuch nahi."
+      },
+      "25": {
+        "en": "20 points back to 10.",
+        "hinglish": "20 peeche 10 ko point karta hai."
+      },
+      "26": {
+        "en": "30 points back to 20.",
+        "hinglish": "30 peeche 20 ko point karta hai."
+      },
+      "31": {
+        "en": "Walk forwards.",
+        "hinglish": "Aage ki taraf chalo."
+      },
+      "32": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "33": {
+        "en": "Remember the last node seen.",
+        "hinglish": "Abhi tak ka aakhri node yaad rakho."
+      },
+      "36": {
+        "en": "Walk backwards.",
+        "hinglish": "Peeche ki taraf chalo."
+      }
+    }
+  },
+  "ch06/22_circular_insert_begin.cpp": {
+    "idea": {
+      "en": [
+        "Make the new node.",
+        "Walk to the last node, the one pointing to head.",
+        "Point the new node at the head and the last node at the new node.",
+        "Return the new node as the head."
+      ],
+      "hinglish": [
+        "Naya node banao.",
+        "Aakhri node tak chalo, jo head ko point karta hai.",
+        "Naye node ko head pe aur aakhri node ko naye node pe point karo.",
+        "Naya node head banake lautao."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Make the new node ({value}).",
+        "hinglish": "Naya node ({value}) banao."
+      },
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "13": {
+        "en": "One node points to itself.",
+        "hinglish": "Akela node khud ko point karta hai."
+      },
+      "14": {
+        "en": "It is the new head.",
+        "hinglish": "Yahi naya head hai."
+      },
+      "16": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "17": {
+        "en": "The last node is the one that points to head.",
+        "hinglish": "Aakhri node woh hai jo head ko point kare."
+      },
+      "18": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "20": {
+        "en": "The new node points to the old first node.",
+        "hinglish": "Naya node purane pehle node ko point karta hai."
+      },
+      "21": {
+        "en": "The last node points to the new node.",
+        "hinglish": "Aakhri node naye node ko point karta hai."
+      },
+      "22": {
+        "en": "It is the new head.",
+        "hinglish": "Yahi naya head hai."
+      },
+      "26": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "27": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "31": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "33": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "34": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/23_circular_insert_end.cpp": {
+    "idea": {
+      "en": [
+        "Make the new node.",
+        "Walk to the last node.",
+        "Link the new node between the last node and the head.",
+        "Keep the same head."
+      ],
+      "hinglish": [
+        "Naya node banao.",
+        "Aakhri node tak chalo.",
+        "Naye node ko aakhri node aur head ke beech jodo.",
+        "head wahi rakho."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Make the new node ({value}).",
+        "hinglish": "Naya node ({value}) banao."
+      },
+      "12": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "13": {
+        "en": "One node points to itself.",
+        "hinglish": "Akela node khud ko point karta hai."
+      },
+      "14": {
+        "en": "The single node is the head.",
+        "hinglish": "Akela node hi head hai."
+      },
+      "16": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "17": {
+        "en": "The last node is the one that points to head.",
+        "hinglish": "Aakhri node woh hai jo head ko point kare."
+      },
+      "18": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "20": {
+        "en": "The new node points to the old first node.",
+        "hinglish": "Naya node purane pehle node ko point karta hai."
+      },
+      "21": {
+        "en": "The last node points to the new node.",
+        "hinglish": "Aakhri node naye node ko point karta hai."
+      },
+      "22": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "26": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "27": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "31": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "33": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "34": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/24_circular_insert_position.cpp": {
+    "idea": {
+      "en": [
+        "Walk to the node just before the position.",
+        "The new node takes the next of that node.",
+        "Point that node at the new node."
+      ],
+      "hinglish": [
+        "Position se theek pehle wale node tak chalo.",
+        "Naya node us node ka next leta hai.",
+        "Us node ko naye node pe point karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "12": {
+        "en": "Walk to the node before position ({pos}).",
+        "hinglish": "Position ({pos}) se pehle wale node tak chalo."
+      },
+      "13": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "15": {
+        "en": "Join ({value}) in: two arrows change.",
+        "hinglish": "({value}) jodo: do arrows badalte hain."
+      },
+      "19": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "20": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "24": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "26": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "27": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/25_circular_delete_begin.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, stop. If it has one node, delete it.",
+        "Walk to the last node.",
+        "Point it at the second node.",
+        "Delete the first node and return the second."
+      ],
+      "hinglish": [
+        "List khali ho toh ruko. Ek hi node ho toh use delete karo.",
+        "Aakhri node tak chalo.",
+        "Use doosre node pe point karo.",
+        "Pehla node delete karo aur doosra lautao."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "14": {
+        "en": "Is there only one node?",
+        "hinglish": "Kya sirf ek node hai?"
+      },
+      "15": {
+        "en": "Free that only node.",
+        "hinglish": "Wahi akela node free karo."
+      },
+      "18": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "19": {
+        "en": "The last node is the one that points to head.",
+        "hinglish": "Aakhri node woh hai jo head ko point kare."
+      },
+      "20": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "22": {
+        "en": "Remember the second node.",
+        "hinglish": "Doosra node yaad rakho."
+      },
+      "23": {
+        "en": "The circle now skips the first node.",
+        "hinglish": "Circle ab pehle node ko skip karta hai."
+      },
+      "24": {
+        "en": "Free the first node.",
+        "hinglish": "Pehla node free karo."
+      },
+      "25": {
+        "en": "It is the new head.",
+        "hinglish": "Yahi naya head hai."
+      },
+      "29": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "30": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "34": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "36": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "37": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/26_circular_delete_end.cpp": {
+    "idea": {
+      "en": [
+        "If the list is empty, stop. If it has one node, delete it.",
+        "Walk to the second last node.",
+        "Delete the last node.",
+        "Point the second last node at the head."
+      ],
+      "hinglish": [
+        "List khali ho toh ruko. Ek hi node ho toh use delete karo.",
+        "Doosre aakhri node tak chalo.",
+        "Aakhri node delete karo.",
+        "Doosre aakhri node ko head pe point karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "14": {
+        "en": "Is there only one node?",
+        "hinglish": "Kya sirf ek node hai?"
+      },
+      "15": {
+        "en": "Free that only node.",
+        "hinglish": "Wahi akela node free karo."
+      },
+      "18": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "19": {
+        "en": "Stop when the node after next is the head.",
+        "hinglish": "Jab agle ka next head ho, ruk jao."
+      },
+      "20": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "22": {
+        "en": "Free the last node.",
+        "hinglish": "Aakhri node free karo."
+      },
+      "23": {
+        "en": "This node is now last, so it points to head.",
+        "hinglish": "Ab yeh aakhri hai, toh head ko point karta hai."
+      },
+      "24": {
+        "en": "The head did not change.",
+        "hinglish": "head nahi badla."
+      },
+      "28": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "29": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "33": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "35": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "36": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/27_circular_delete_position.cpp": {
+    "idea": {
+      "en": [
+        "Walk to the node just before the position.",
+        "Point it past the node to be removed.",
+        "Delete the removed node."
+      ],
+      "hinglish": [
+        "Position se theek pehle wale node tak chalo.",
+        "Use hatne wale node ke paar point karo.",
+        "Hataya node delete karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Start at the first node.",
+        "hinglish": "Pehle node se shuru karo."
+      },
+      "12": {
+        "en": "Walk to the node before position ({pos}).",
+        "hinglish": "Position ({pos}) se pehle wale node tak chalo."
+      },
+      "13": {
+        "en": "Move one node forward.",
+        "hinglish": "Ek node aage jao."
+      },
+      "15": {
+        "en": "This is the node to remove.",
+        "hinglish": "Yeh hatane wala node hai."
+      },
+      "16": {
+        "en": "Point past it.",
+        "hinglish": "Uske paar point karo."
+      },
+      "17": {
+        "en": "Free its memory.",
+        "hinglish": "Uski memory free karo."
+      },
+      "21": {
+        "en": "The first node.",
+        "hinglish": "Pehla node."
+      },
+      "22": {
+        "en": "20 and 30 follow, and 30 points back to 10.",
+        "hinglish": "20 aur 30 aate hain, aur 30 wapas 10 ko point karta hai."
+      },
+      "26": {
+        "en": "Start printing at the head.",
+        "hinglish": "head se print shuru karo."
+      },
+      "28": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "29": {
+        "en": "Go to the next node.",
+        "hinglish": "Agle node pe jao."
+      }
+    }
+  },
+  "ch06/28_circular_doubly.cpp": {
+    "idea": {
+      "en": [
+        "Make the new node.",
+        "If the list is empty, point both of its arrows at itself.",
+        "Otherwise the last node is head.prev.",
+        "Link the new node between the last node and the head: four arrows."
+      ],
+      "hinglish": [
+        "Naya node banao.",
+        "List khali ho toh uske dono arrows khud pe lagao.",
+        "Warna aakhri node head.prev hai.",
+        "Naye node ko aakhri node aur head ke beech jodo: chaar arrows."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make the new node ({value}).",
+        "hinglish": "Naya node ({value}) banao."
+      },
+      "13": {
+        "en": "Is the list empty?",
+        "hinglish": "Kya list khali hai?"
+      },
+      "14": {
+        "en": "Backwards, it points to itself.",
+        "hinglish": "Peeche ki taraf khud ko point karta hai."
+      },
+      "15": {
+        "en": "Forwards too.",
+        "hinglish": "Aage ki taraf bhi."
+      },
+      "18": {
+        "en": "The head already knows the last node.",
+        "hinglish": "head ko aakhri node pehle se pata hai."
+      },
+      "19": {
+        "en": "Arrow 1: new node back to last.",
+        "hinglish": "Arrow 1: naya node peeche last pe."
+      },
+      "20": {
+        "en": "Arrow 2: new node on to head.",
+        "hinglish": "Arrow 2: naya node aage head pe."
+      },
+      "21": {
+        "en": "Arrow 3: old last on to the new node.",
+        "hinglish": "Arrow 3: purana last aage naye node pe."
+      },
+      "22": {
+        "en": "Arrow 4: head back to the new node.",
+        "hinglish": "Arrow 4: head peeche naye node pe."
+      },
+      "34": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "35": {
+        "en": "Go forwards.",
+        "hinglish": "Aage jao."
+      },
+      "38": {
+        "en": "Start at the last node.",
+        "hinglish": "Aakhri node se shuru karo."
+      },
+      "40": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "41": {
+        "en": "Go backwards.",
+        "hinglish": "Peeche jao."
+      }
+    }
+  }
+}

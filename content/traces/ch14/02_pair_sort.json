@@ -1,0 +1,200 @@
+{
+ "file": "02_pair_sort.cpp",
+ "steps": [
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\"), (91:\"Asha\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\"), (91:\"Asha\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\"), (91:\"Asha\"), (85:\"Meena\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(72:\"Ravi\"), (91:\"Asha\"), (85:\"Meena\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(91:\"Asha\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(91:\"Asha\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(85:\"Meena\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(85:\"Meena\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(72:\"Ravi\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "p": "(72:\"Ravi\")",
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\nRavi 72\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\nRavi 72\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\nRavi 72\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(91:\"Asha\"), (85:\"Meena\"), (72:\"Ravi\")}"
+   },
+   "out": "Asha 91\nMeena 85\nRavi 72\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "result": "{(15288848:), (-17891602:), (-17891602:)}"
+   },
+   "out": "Asha 91\nMeena 85\nRavi 72\n"
+  }
+ ],
+ "truncated": false,
+ "output": "Asha 91\nMeena 85\nRavi 72\n"
+}

@@ -1,0 +1,141 @@
+/* Print styles for the PDF edition: the website's "depot board" look (see DESIGN.md) on paper. */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --depot: #0e3a2e; --depot-deep: #082a20; --legend: #ffd200; --turn: #fff0a3;
+  --calico: #f2efe6; --calico-bright: #fbf9f3; --ink: #14211c; --ink-2: #47554e; --rule: #c8c4b4;
+  --head: 'Archivo', 'Arial Narrow', sans-serif; --mono: 'JetBrains Mono', Consolas, monospace;
+}
+
+@page {
+  size: A4;
+  margin: 17mm 17mm 20mm;
+  @bottom-left { content: 'DSA with C++ for Beginners'; font: 700 8pt 'Archivo', sans-serif; color: #47554e; }
+  @bottom-right { content: counter(page); font: 900 12pt 'Archivo', sans-serif; color: #0e3a2e; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-size: 10.5pt; }
+body { margin: 0; padding: 0; max-width: none; font-family: 'Literata', Georgia, serif; line-height: 1.55; color: var(--ink); }
+p, li { orphans: 3; widows: 3; }
+/* a closing one-line note ("Hints are in Appendix B") never sits alone on a new page */
+p:has(> em:only-child) { break-before: avoid; }
+pre:has(+ p > em:only-child) { break-after: avoid; }
+li { margin: .15rem 0; }
+li::marker { color: var(--depot); font-weight: 700; }
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3 { font-family: var(--head); font-stretch: 68%; font-weight: 900; line-height: 1.05; color: var(--depot); word-spacing: .08em; page-break-after: avoid; }
+h2 { display: flex; align-items: center; gap: .6rem; margin: 2rem 0 .7rem; font-size: 1.75rem; text-transform: uppercase; letter-spacing: .01em; }
+h2 .sec { flex: none; padding: .2rem .5rem; background: var(--legend); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+h3 { margin: 1.5rem 0 .5rem; font-size: 1.3rem; letter-spacing: .01em; }
+.level { margin-left: .5rem; padding: .1rem .45rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; vertical-align: middle; border: 1.5pt solid var(--depot); }
+.level-easy { background: var(--calico-bright); }
+.level-medium { background: var(--legend); }
+
+/* Small label above a code block, list or example ("The idea", "Algorithm", "Input") */
+.lbl { margin: 1.1rem 0 .35rem; font: 900 .95rem var(--head); font-stretch: 75%; text-transform: uppercase; letter-spacing: .06em; color: var(--depot); page-break-after: avoid; }
+.lbl span { padding-bottom: .1rem; border-bottom: 3pt solid var(--legend); }
+
+/* ---------- Cover ---------- */
+.cover { position: relative; width: 210mm; height: 296.5mm; overflow: hidden; background: var(--depot); color: var(--calico-bright); page-break-after: always; }
+.cover svg { position: absolute; left: 0; bottom: 0; width: 210mm; height: 150mm; }
+.cover-words { padding: 24mm 18mm 0; }
+.cover-big { display: block; font: 900 150pt/.82 var(--head); font-stretch: 62%; color: var(--legend); }
+.cover-mid { display: block; font: 900 58pt/1 var(--head); font-stretch: 68%; text-transform: uppercase; }
+.cover-sub { max-width: 150mm; margin: 6mm 0 0; font-size: 14pt; line-height: 1.45; }
+.cover-edition { position: absolute; right: 0; top: 24mm; padding: 3mm 12mm 3mm 9mm; background: var(--legend); color: var(--depot); font: 900 13pt var(--head); font-stretch: 75%; text-transform: uppercase; letter-spacing: .08em; clip-path: polygon(5mm 0, 100% 0, 100% 100%, 0 100%); }
+
+/* ---------- Contents: the route ---------- */
+.contents { page-break-after: always; }
+.contents h1 { margin: 0 0 5mm; font-size: 3.2rem; text-transform: uppercase; }
+.route { margin: 0; padding: 0; list-style: none; }
+.route li { margin: 0; }
+.route a { display: grid; grid-template-columns: 15mm 1fr; align-items: stretch; margin-bottom: 1.6mm; background: var(--calico); page-break-inside: avoid; }
+.route .num { display: grid; place-items: center; background: var(--depot); color: var(--legend); font: 900 20pt var(--head); font-stretch: 62%; }
+.route .stop { padding: 1.8mm 4mm; }
+.route b { display: block; word-spacing: .12em; font: 900 14pt/1.1 var(--head); font-stretch: 68%; text-transform: uppercase; color: var(--depot); }
+.route small { font-size: 9pt; color: var(--ink-2); }
+.contents h2 { margin: 5mm 0 2mm; font-size: 1.25rem; }
+.soon { display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 6mm; margin: 0; padding: 0; list-style: none; font: 700 10pt var(--head); font-stretch: 80%; color: var(--ink-2); }
+.soon li { margin: 0; }
+.soon b { display: inline-block; min-width: 7mm; color: var(--depot); }
+.legend { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3mm; }
+.legend div { padding: 2mm 3mm; font-size: 8.5pt; }
+.legend b { display: block; font: 900 10pt var(--head); font-stretch: 75%; text-transform: uppercase; letter-spacing: .05em; }
+.legend .l-define { border: 1.5pt solid var(--depot); background: var(--calico-bright); }
+.legend .l-watch { background: var(--turn); }
+.legend .l-try { border: 1.5pt dashed var(--depot); }
+.legend .l-pattern { background: var(--depot); color: var(--calico-bright); }
+.legend .l-pattern b { color: var(--legend); }
+
+/* ---------- Chapter opener ---------- */
+.opener { display: grid; grid-template-columns: 34mm 1fr; min-height: 44mm; margin: 0 0 7mm; background: var(--depot); page-break-before: always; page-break-after: avoid; clip-path: polygon(0 0, 100% 0, 100% 82%, 0 100%); }
+.opener .num { display: grid; place-items: center; padding-bottom: 5mm; background: var(--legend); color: var(--depot); font: 900 76pt var(--head); font-stretch: 62%; }
+.opener h1 { align-self: center; margin: 0; padding: 0 7mm 5mm; font-size: 3.3rem; line-height: .95; text-transform: uppercase; color: var(--calico-bright); }
+
+/* ---------- Boxes ---------- */
+blockquote { margin: 1rem 0; padding: .7rem .95rem; background: var(--calico); page-break-inside: avoid; }
+blockquote p { margin: .25rem 0; }
+.tag { display: table; margin-bottom: .35rem; padding: .15rem .5rem; font: 900 .78rem var(--head); font-stretch: 75%; text-transform: uppercase; letter-spacing: .08em; }
+blockquote:has(.k-define) { border: 1.5pt solid var(--depot); background: var(--calico-bright); }
+blockquote:has(.k-define) .tag { background: var(--depot); color: var(--legend); }
+blockquote:has(.k-watch) { background: var(--turn); }
+blockquote:has(.k-watch) p > strong:first-of-type { display: block; margin-bottom: .2rem; font: 900 1.12rem var(--head); font-stretch: 75%; color: var(--depot); }
+blockquote:has(.k-try) { border: 1.5pt dashed var(--depot); background: #fff; }
+blockquote:has(.k-pattern) { background: var(--depot); color: var(--calico-bright); }
+blockquote:has(.k-pattern) .tag { background: var(--legend); color: var(--depot); }
+blockquote:has(.k-pattern) code { background: var(--depot-deep); color: var(--legend); }
+
+/* ---------- Code ---------- */
+/* No ligatures: beginners must see << and != exactly as they type them */
+code, pre { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+code { padding: .05em .3em; background: var(--calico); font-family: var(--mono); font-size: .86em; }
+pre { margin: .5rem 0 .9rem; padding: .75rem .95rem; overflow: hidden; white-space: pre-wrap; background: var(--calico); page-break-inside: avoid; }
+pre code, pre code.hljs { display: block; padding: 0; background: none; color: var(--ink); font-size: .8rem; line-height: 1.5; }
+/* C++ programs: light text on depot green, like the website */
+pre:has(code.cpp) { border-top: 4pt solid var(--legend); background: var(--depot); }
+pre code.hljs.cpp { color: #e9e5d8; }
+code.cpp .hljs-keyword, code.cpp .hljs-type, code.cpp .hljs-built_in, code.cpp .hljs-literal { color: #ffd200; font-weight: 700; }
+code.cpp .hljs-string, code.cpp .hljs-number { color: #9fe3b8; }
+code.cpp .hljs-comment { color: #8fab9d; }
+code.cpp .hljs-meta, code.cpp .hljs-meta .hljs-keyword, code.cpp .hljs-meta .hljs-string { color: #b9d6c8; font-weight: 400; }
+code.cpp .hljs-title, code.cpp .hljs-function, code.cpp .hljs-params, code.cpp .hljs-symbol { color: #e9e5d8; }
+code.cpp .hljs-title.function_, code.cpp .hljs-title.class_ { color: #fff; font-weight: 700; }
+/* Pseudocode: ruled like a notice */
+pre:has(code.text) { border: 1.5pt solid var(--depot); background: var(--calico-bright); }
+
+/* ---------- Tables ---------- */
+table { width: 100%; margin: .8rem 0; border-collapse: collapse; font-size: .9rem; page-break-inside: auto; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { padding: .4rem .6rem; background: var(--depot); color: var(--legend); font: 900 .9rem var(--head); font-stretch: 75%; text-transform: uppercase; letter-spacing: .05em; text-align: left; }
+td { padding: .32rem .6rem; border-bottom: .6pt solid var(--rule); text-align: left; vertical-align: top; }
+tbody tr:nth-child(even) { background: var(--calico); }
+td:first-child { font-weight: 700; color: var(--depot); font-variant-numeric: tabular-nums; }
+td:empty::after { content: '\00a0'; display: inline-block; min-width: 2.5em; }
+
+/* Flowcharts: centred, never taller than a page */
+.flow { margin: .8rem 0; padding: 3mm; border: .8pt solid var(--rule); background: #fbf9f3; text-align: center; page-break-inside: avoid; }
+.flow svg { max-width: 100%; max-height: 225mm; width: auto; height: auto; }
+
+/* fourteen chapters and two appendices: two columns keep the contents on one page */
+.route.is-long { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(8, auto); grid-auto-flow: column; column-gap: 3mm; }
+.route.is-long li { display: grid; }
+.route.is-long a { grid-template-columns: 11mm 1fr; margin-bottom: 1.4mm; }
+.route.is-long .num { font-size: 16pt; }
+.route.is-long .stop { padding: 1.4mm 2.5mm; }
+.route.is-long b { font-size: 11pt; }
+.route.is-long small { display: block; font-size: 7.5pt; line-height: 1.3; }
+
+/* page numbers on the contents page */
+.route a, .route.is-long a { grid-template-columns: 11mm 1fr auto; }
+.route .page { align-self: center; padding-right: 2.5mm; font: 900 11pt var(--head); color: var(--depot); }
+
+/* index at the back */
+.book-index { break-before: page; }
+.book-index ul { columns: 2; column-gap: 9mm; margin: 0; padding: 0; list-style: none; font-size: 9pt; }
+.book-index li { display: flex; justify-content: space-between; gap: 3mm; margin: 0 0 0.6mm; border-bottom: 0.5pt dotted var(--ink-2); break-inside: avoid; }
+.book-index li b { white-space: nowrap; }
+.book-index li.letter { display: block; margin-top: 2.5mm; border-bottom: 1.5pt solid var(--depot); font: 900 13pt var(--head); color: var(--depot); break-after: avoid; }

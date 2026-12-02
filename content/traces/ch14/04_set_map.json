@@ -1,0 +1,304 @@
+{
+ "file": "04_set_map.cpp",
+ "steps": [
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "10",
+    "seen": "{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "20",
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "30",
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"pen\": 0}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"pen\": 12}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"pen\": 12}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 0, \"pen\": 12}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 12}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 12}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens 17\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens 17\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens 17\nitems "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens 17\nitems 2\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "{\"bag\": 3, \"pen\": 17}"
+   },
+   "out": "10 20 30 \npens 17\nitems 2\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "{10, 20, 30}",
+    "stock": "std::map with 2 elements<error reading variable: Cannot access memory at address 0xfeeefeeefeeefefe>"
+   },
+   "out": "10 20 30 \npens 17\nitems 2\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seen": "std::set with 3 elements<error reading variable: Cannot access memory at address 0xfeeefeeefeeefefe>",
+    "stock": "std::map with 2 elements<error reading variable: Cannot access memory at address 0xfeeefeeefeeefefe>"
+   },
+   "out": "10 20 30 \npens 17\nitems 2\n"
+  }
+ ],
+ "truncated": false,
+ "output": "10 20 30 \npens 17\nitems 2\n"
+}

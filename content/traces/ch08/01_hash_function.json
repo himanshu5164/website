@@ -1,0 +1,236 @@
+{
+ "file": "01_hash_function.cpp",
+ "steps": [
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "25",
+    "size": "7"
+   },
+   "out": "25 goes to box "
+  },
+  {
+   "line": 7,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "25",
+    "size": "7"
+   },
+   "out": "25 goes to box "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n"
+  },
+  {
+   "line": 6,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "37",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box "
+  },
+  {
+   "line": 7,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "37",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n"
+  },
+  {
+   "line": 6,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "18",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box "
+  },
+  {
+   "line": 7,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "18",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n"
+  },
+  {
+   "line": 6,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "55",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box "
+  },
+  {
+   "line": 7,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "55",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n"
+  },
+  {
+   "line": 6,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "49",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box "
+  },
+  {
+   "line": 7,
+   "fn": "slot_of",
+   "depth": 1,
+   "vars": {
+    "key": "49",
+    "size": "7"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box 0\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box 0\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{25, 37, 18, 55, 49}"
+   },
+   "out": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box 0\n"
+  }
+ ],
+ "truncated": false,
+ "output": "25 goes to box 4\n37 goes to box 2\n18 goes to box 4\n55 goes to box 6\n49 goes to box 0\n"
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p09_inorder",
+    "chapter": 9,
+    "level": "easy",
+    "title": {
+      "en": "Sorted by the tree",
+      "hinglish": "Tree se sorted"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 1000). Second line: n different integers. Insert them into a binary search tree and print them in inorder.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 1000). Doosri line: n alag integers. Inhe binary search tree mein daalo aur inorder mein print karo."
+    },
+    "plain": {
+      "en": "A family of numbers arranged as a tree can be read out in order.",
+      "hinglish": "Tree mein jame numbers order mein padhe ja sakte hain."
+    },
+    "examples": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "20 30 40 50 70\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "20 30 40 50 70\n"
+      },
+      {
+        "input": "1\n9\n",
+        "output": "9\n"
+      },
+      {
+        "input": "4\n1 2 3 4\n",
+        "output": "1 2 3 4\n"
+      },
+      {
+        "input": "3\n0 -5 5\n",
+        "output": "-5 0 5\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which traversal gives sorted order?",
+        "hinglish": "Kaunsa traversal sorted order deta hai?"
+      },
+      {
+        "en": "Visit left, then the node, then right.",
+        "hinglish": "Pehle left, phir node, phir right."
+      },
+      {
+        "en": "void inorder(Node* root) {\n    if (root != nullptr) {\n        inorder(root->left);\n        cout << root->value << \" \";\n        inorder(root->right);\n    }\n}",
+        "hinglish": "void inorder(Node* root) {\n    if (root != nullptr) {\n        inorder(root->left);\n        cout << root->value << \" \";\n        inorder(root->right);\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p09_inorder.cpp"
+  },
+  {
+    "id": "p09_depth",
+    "chapter": 9,
+    "level": "easy",
+    "title": {
+      "en": "How deep is it?",
+      "hinglish": "Kitna gehra hai?"
+    },
+    "statement": {
+      "en": "First line: n and k. Second line: n different integers inserted into a binary search tree. Print the depth of k (the root has depth 0), or -1.",
+      "hinglish": "Pehli line: n aur k. Doosri line: BST mein daale jaane wale n alag integers. k ki depth print karo (root ki depth 0), ya -1."
+    },
+    "plain": {
+      "en": "How many folders do you open to reach one file?",
+      "hinglish": "Ek file tak pahunchne ke liye kitne folders kholne padte hain?"
+    },
+    "examples": [
+      {
+        "input": "5 40\n50 30 70 20 40\n",
+        "output": "2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 40\n50 30 70 20 40\n",
+        "output": "2\n"
+      },
+      {
+        "input": "3 9\n5 3 8\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "1 7\n7\n",
+        "output": "0\n"
+      },
+      {
+        "input": "4 4\n1 2 3 4\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Search the tree and count the steps.",
+        "hinglish": "Tree mein search karo aur steps gino."
+      },
+      {
+        "en": "Each time you move down, add 1 to depth.",
+        "hinglish": "Har baar neeche jaane pe depth mein 1 jodo."
+      },
+      {
+        "en": "int depth = 0;\nwhile (curr != nullptr && curr->value != k) {\n    curr = k < curr->value ? curr->left : curr->right;\n    depth++;\n}\ncout << (curr == nullptr ? -1 : depth) << \"\\n\";",
+        "hinglish": "int depth = 0;\nwhile (curr != nullptr && curr->value != k) {\n    curr = k < curr->value ? curr->left : curr->right;\n    depth++;\n}\ncout << (curr == nullptr ? -1 : depth) << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p09_depth.cpp"
+  },
+  {
+    "id": "p09_height",
+    "chapter": 9,
+    "level": "easy",
+    "title": {
+      "en": "Height of the tree",
+      "hinglish": "Tree ki height"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 1000). Second line: n different integers inserted into a binary search tree. Print its height (a single node has height 0).",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 1000). Doosri line: BST mein daale jaane wale n alag integers. Uski height print karo (akele node ki height 0)."
+    },
+    "plain": {
+      "en": "Count the longest chain of parents in a family tree.",
+      "hinglish": "Family tree mein parents ki sabse lambi chain gino."
+    },
+    "examples": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "2\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "0\n"
+      },
+      {
+        "input": "4\n1 2 3 4\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3\n2 1 3\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The height depends on the two sides.",
+        "hinglish": "Height dono sides pe depend karti hai."
+      },
+      {
+        "en": "Return -1 for empty, otherwise 1 + the larger side.",
+        "hinglish": "Khali ke liye -1, warna 1 + badi side."
+      },
+      {
+        "en": "int height(Node* root) {\n    if (root == nullptr) {\n        return -1;\n    }\n    return 1 + max(height(root->left), height(root->right));\n}",
+        "hinglish": "int height(Node* root) {\n    if (root == nullptr) {\n        return -1;\n    }\n    return 1 + max(height(root->left), height(root->right));\n}"
+      }
+    ],
+    "solution": "code/practice/p09_height.cpp"
+  },
+  {
+    "id": "p09_leaves",
+    "chapter": 9,
+    "level": "medium",
+    "title": {
+      "en": "Only the leaves",
+      "hinglish": "Sirf leaves"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 1000). Second line: n different integers inserted into a binary search tree. Print the leaves from left to right.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 1000). Doosri line: BST mein daale jaane wale n alag integers. Leaves ko left se right print karo."
+    },
+    "plain": {
+      "en": "List the members of a family tree who have no children.",
+      "hinglish": "Family tree ke un members ki list jinke bachche nahi."
+    },
+    "examples": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "20 40 70\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n50 30 70 20 40\n",
+        "output": "20 40 70\n"
+      },
+      {
+        "input": "1\n4\n",
+        "output": "4\n"
+      },
+      {
+        "input": "3\n1 2 3\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3\n2 1 3\n",
+        "output": "1 3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "A leaf has no left and no right child.",
+        "hinglish": "Leaf ka na left bachcha hota hai na right."
+      },
+      {
+        "en": "Walk in inorder and print only leaves.",
+        "hinglish": "Inorder mein chalo aur sirf leaves print karo."
+      },
+      {
+        "en": "leaves(root->left);\nif (root->left == nullptr && root->right == nullptr) {\n    cout << root->value << \" \";\n}\nleaves(root->right);",
+        "hinglish": "leaves(root->left);\nif (root->left == nullptr && root->right == nullptr) {\n    cout << root->value << \" \";\n}\nleaves(root->right);"
+      }
+    ],
+    "solution": "code/practice/p09_leaves.cpp"
+  },
+  {
+    "id": "p09_kth",
+    "chapter": 9,
+    "level": "medium",
+    "title": {
+      "en": "The k-th smallest",
+      "hinglish": "k-va sabse chhota"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ k ≤ n ≤ 1000). Second line: n different integers inserted into a binary search tree. Print the k-th smallest.",
+      "hinglish": "Pehli line: n aur k (1 ≤ k ≤ n ≤ 1000). Doosri line: BST mein daale jaane wale n alag integers. k-va sabse chhota print karo."
+    },
+    "plain": {
+      "en": "Who finished third? The tree already keeps them in order.",
+      "hinglish": "Teesre number pe kaun aaya? Tree unhe order mein rakhta hai."
+    },
+    "examples": [
+      {
+        "input": "5 2\n50 30 70 20 40\n",
+        "output": "30\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 2\n50 30 70 20 40\n",
+        "output": "30\n"
+      },
+      {
+        "input": "1 1\n8\n",
+        "output": "8\n"
+      },
+      {
+        "input": "4 4\n4 3 2 1\n",
+        "output": "4\n"
+      },
+      {
+        "input": "3 1\n2 1 3\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Inorder visits values from smallest to largest.",
+        "hinglish": "Inorder values ko chhote se bade dekhta hai."
+      },
+      {
+        "en": "Count down k while walking inorder.",
+        "hinglish": "Inorder chalte hue k ko ghatao."
+      },
+      {
+        "en": "walk(root->left, left_to_skip, answer);\nif (left_to_skip > 0) {\n    left_to_skip--;\n    if (left_to_skip == 0) {\n        answer = root->value;\n    }\n}\nwalk(root->right, left_to_skip, answer);",
+        "hinglish": "walk(root->left, left_to_skip, answer);\nif (left_to_skip > 0) {\n    left_to_skip--;\n    if (left_to_skip == 0) {\n        answer = root->value;\n    }\n}\nwalk(root->right, left_to_skip, answer);"
+      }
+    ],
+    "solution": "code/practice/p09_kth.cpp"
+  },
+  {
+    "id": "p09_ancestor",
+    "chapter": 9,
+    "level": "medium",
+    "title": {
+      "en": "Where the paths split",
+      "hinglish": "Raaste kahan alag hote hain"
+    },
+    "statement": {
+      "en": "First line: n, a and b. Second line: n different integers inserted into a binary search tree; a and b are among them. Print their lowest common ancestor.",
+      "hinglish": "Pehli line: n, a aur b. Doosri line: BST mein daale jaane wale n alag integers; a aur b unme hain. Unka lowest common ancestor print karo."
+    },
+    "plain": {
+      "en": "Find the closest relative that two cousins share.",
+      "hinglish": "Do cousins ka sabse paas wala shared rishtedaar dhoondho."
+    },
+    "examples": [
+      {
+        "input": "5 20 40\n50 30 70 20 40\n",
+        "output": "30\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 20 40\n50 30 70 20 40\n",
+        "output": "30\n"
+      },
+      {
+        "input": "5 20 70\n50 30 70 20 40\n",
+        "output": "50\n"
+      },
+      {
+        "input": "3 1 2\n1 2 3\n",
+        "output": "1\n"
+      },
+      {
+        "input": "3 3 3\n2 1 3\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Both values smaller means go left.",
+        "hinglish": "Dono values chhoti ho toh left jao."
+      },
+      {
+        "en": "Walk down until a and b are on different sides, or one equals the node.",
+        "hinglish": "Neeche chalo jab tak a aur b alag sides pe na ho, ya koi node ke barabar ho."
+      },
+      {
+        "en": "while (curr != nullptr) {\n    if (a < curr->value && b < curr->value) {\n        curr = curr->left;\n    } else if (a > curr->value && b > curr->value) {\n        curr = curr->right;\n    } else {\n        break;\n    }\n}",
+        "hinglish": "while (curr != nullptr) {\n    if (a < curr->value && b < curr->value) {\n        curr = curr->left;\n    } else if (a > curr->value && b > curr->value) {\n        curr = curr->right;\n    } else {\n        break;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p09_ancestor.cpp"
+  }
+]

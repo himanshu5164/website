@@ -1,0 +1,245 @@
+{
+ "file": "04_fractional_knapsack.cpp",
+ "steps": [
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "50",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "50",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "50",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "50",
+    "total": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "40",
+    "total": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "40",
+    "total": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "40",
+    "total": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "40",
+    "total": "160"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "20",
+    "total": "160"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "20",
+    "total": "160"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "20",
+    "total": "160"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "20",
+    "total": "240"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "0",
+    "total": "240"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "0",
+    "total": "240"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "0",
+    "total": "240"
+   },
+   "out": "value 240\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{10, 20, 30}",
+    "value": "{60, 100, 120}",
+    "room": "0",
+    "total": "240"
+   },
+   "out": "value 240\n"
+  }
+ ],
+ "truncated": false,
+ "output": "value 240\n"
+}

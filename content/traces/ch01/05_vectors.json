@@ -1,0 +1,262 @@
+{
+ "file": "05_vectors.cpp",
+ "steps": [
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4"
+   },
+   "out": "items: 4\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4"
+   },
+   "out": "items: 4\nfirst: "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4"
+   },
+   "out": "items: 4\nfirst: 120, last: "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "0"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "0"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "120"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "120"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "165"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "165"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "465"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "465"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300, 80}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\nafter pop: "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\nafter pop: 3 items\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{120, 45, 300}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\nafter pop: 3 items\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cart": "{17058192, 0, 17048592}",
+    "n": "4",
+    "total": "545"
+   },
+   "out": "items: 4\nfirst: 120, last: 80\ntotal: 545\nafter pop: 3 items\n"
+  }
+ ],
+ "truncated": false,
+ "output": "items: 4\nfirst: 120, last: 80\ntotal: 545\nafter pop: 3 items\n"
+}

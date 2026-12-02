@@ -1,0 +1,154 @@
+{
+ "file": "03_algorithms.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max "
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max 9\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max 9\nsum "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max 9\nsum 32\n"
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max 9\nsum 32\nnines "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{4, 9, 2, 9, 7, 1}"
+   },
+   "out": "max 9\nsum 32\nnines 2\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 4, 7, 9, 9}"
+   },
+   "out": "max 9\nsum 32\nnines 2\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 4, 7, 9, 9}"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 4, 7, 9, 9}"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 4, 7, 9, 9}",
+    "spot": "3"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 4, 7, 9, 9}",
+    "spot": "3"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\nfirst >= 5 is 7\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{9, 9, 7, 4, 2, 1}",
+    "spot": "3"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\nfirst >= 5 is 7\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{9, 9, 7, 4, 2, 1}",
+    "spot": "3"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\nfirst >= 5 is 7\nbiggest first: 9\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{9, 9, 7, 4, 2, 1}",
+    "spot": "3"
+   },
+   "out": "max 9\nsum 32\nnines 2\nhas 7: 1\nfirst >= 5 is 7\nbiggest first: 9\n"
+  }
+ ],
+ "truncated": false,
+ "output": "max 9\nsum 32\nnines 2\nhas 7: 1\nfirst >= 5 is 7\nbiggest first: 9\n"
+}

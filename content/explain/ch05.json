@@ -1,0 +1,844 @@
+{
+  "ch05/01_bubble_sort.cpp": {
+    "idea": {
+      "en": [
+        "Compare two neighbours. If the left one is bigger, swap them.",
+        "Do that along the whole array: the biggest value floats to the end.",
+        "Repeat, each time stopping one box earlier, because the end is already in place.",
+        "If a whole pass makes no swap, the array is sorted: stop."
+      ],
+      "hinglish": [
+        "Do padosi compare karo. Left wala bada ho toh swap karo.",
+        "Poore array pe aisa karo: sabse badi value tairkar end mein pahunch jaati hai.",
+        "Repeat karo, har baar ek dabba pehle ruko, kyunki end wale apni jagah pe hain.",
+        "Poore pass mein ek bhi swap nahi hua toh array sorted hai: ruk jao."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "13": {
+        "en": "One pass for each position at the end: up to n - 1 passes.",
+        "hinglish": "End ki har position ke liye ek pass: n - 1 passes tak."
+      },
+      "14": {
+        "en": "Pass {pass}: no swap seen yet.",
+        "hinglish": "Pass {pass}: abhi koi swap nahi.",
+        "print": {
+          "en": "Start the pass: no swap seen yet.",
+          "hinglish": "Pass shuru: abhi koi swap nahi."
+        }
+      },
+      "15": {
+        "en": "Walk the neighbours, stopping before the {pass} boxes already in place.",
+        "hinglish": "Padosiyon pe chalo, jo {pass} dabbe apni jagah pe hain unse pehle ruko.",
+        "print": {
+          "en": "Walk the neighbours, stopping before the boxes already in place.",
+          "hinglish": "Padosiyon pe chalo, aur jo dabbe apni jagah pe hain unse pehle ruko."
+        }
+      },
+      "16": {
+        "en": "Is a[{i}] ({a[i]}) bigger than its right neighbour?",
+        "hinglish": "Kya a[{i}] ({a[i]}) apne right padosi se bada hai?"
+      },
+      "17": {
+        "en": "Wrong order. Keep {a[i]} safe in temp.",
+        "hinglish": "Order galat. {a[i]} ko temp mein bacha ke rakho."
+      },
+      "18": {
+        "en": "Move the smaller value into a[{i}].",
+        "hinglish": "Chhoti value a[{i}] mein lao."
+      },
+      "19": {
+        "en": "Put {temp} to the right of it: the swap is done.",
+        "hinglish": "{temp} ko uske right mein rakho: swap ho gaya."
+      },
+      "20": {
+        "en": "Remember that something moved.",
+        "hinglish": "Yaad rakho ki kuch hila."
+      },
+      "23": {
+        "en": "Print the array after pass {pass}.",
+        "hinglish": "Pass {pass} ke baad array print karo.",
+        "print": {
+          "en": "Print the array after this pass.",
+          "hinglish": "Is pass ke baad array print karo."
+        }
+      },
+      "24": {
+        "en": "Did anything move in this pass? swapped = {swapped}.",
+        "hinglish": "Is pass mein kuch hila? swapped = {swapped}.",
+        "print": {
+          "en": "Did anything move in this pass?",
+          "hinglish": "Is pass mein kuch hila?"
+        }
+      },
+      "25": {
+        "en": "Nothing moved: sorted, stop early.",
+        "hinglish": "Kuch nahi hila: sorted, jaldi ruko."
+      },
+      "31": {
+        "en": "Five cards, out of order.",
+        "hinglish": "Paanch patte, bina order."
+      },
+      "32": {
+        "en": "Sort them.",
+        "hinglish": "Unhe sort karo."
+      }
+    }
+  },
+  "ch05/02_selection_sort.cpp": {
+    "idea": {
+      "en": [
+        "Find the smallest value in the unsorted part.",
+        "Swap it into the first unsorted position.",
+        "The sorted part grows by one box. Repeat until one box is left."
+      ],
+      "hinglish": [
+        "Unsorted hisse mein sabse chhoti value dhoondo.",
+        "Use pehli unsorted position mein swap karo.",
+        "Sorted hissa ek dabba badhta hai. Ek dabba bachne tak repeat karo."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "13": {
+        "en": "Fill the positions one after another.",
+        "hinglish": "Positions ek ke baad ek bharo."
+      },
+      "14": {
+        "en": "Fill position {i}. For now, call a[{i}] ({a[i]}) the smallest.",
+        "hinglish": "Position {i} bharni hai. Abhi a[{i}] ({a[i]}) ko sabse chhota maano."
+      },
+      "15": {
+        "en": "Look at every box after position {i}.",
+        "hinglish": "Position {i} ke baad ka har dabba dekho."
+      },
+      "16": {
+        "en": "Is a[{j}] ({a[j]}) smaller than a[{smallest}] ({a[smallest]})?",
+        "hinglish": "Kya a[{j}] ({a[j]}), a[{smallest}] ({a[smallest]}) se chhota hai?"
+      },
+      "17": {
+        "en": "Yes: the smallest is now at index {j}.",
+        "hinglish": "Haan: ab sabse chhota index {j} pe hai."
+      },
+      "20": {
+        "en": "Keep a[{i}] ({a[i]}) safe in temp.",
+        "hinglish": "a[{i}] ({a[i]}) ko temp mein bacha lo."
+      },
+      "21": {
+        "en": "Bring the smallest, {a[smallest]}, into position {i}.",
+        "hinglish": "Sabse chhoti value {a[smallest]} ko position {i} mein lao."
+      },
+      "22": {
+        "en": "Put {temp} where the smallest was.",
+        "hinglish": "{temp} ko wahan rakho jahan sabse chhota tha."
+      },
+      "23": {
+        "en": "Print the array: positions 0 to {i} are sorted.",
+        "hinglish": "Array print karo: position 0 se {i} tak sorted."
+      },
+      "28": {
+        "en": "Five heights to sort.",
+        "hinglish": "Sort karne ke liye paanch heights."
+      },
+      "29": {
+        "en": "Sort them.",
+        "hinglish": "Unhe sort karo."
+      }
+    }
+  },
+  "ch05/03_insertion_sort.cpp": {
+    "idea": {
+      "en": [
+        "The left part is your hand: it is always sorted.",
+        "Take the next card.",
+        "Slide every bigger card one step right.",
+        "Drop the new card into the gap."
+      ],
+      "hinglish": [
+        "Left hissa tumhara haath hai: hamesha sorted.",
+        "Agla patta uthao.",
+        "Har bade patte ko ek step right khiskao.",
+        "Naya patta gap mein rakho."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "13": {
+        "en": "The first card alone is sorted, so start from the second.",
+        "hinglish": "Akela pehla patta sorted hai, isliye doosre se shuru."
+      },
+      "14": {
+        "en": "Pick up the new card: a[{i}] = {a[i]}.",
+        "hinglish": "Naya patta uthao: a[{i}] = {a[i]}.",
+        "print": {
+          "en": "Pick up a[i] as the new card.",
+          "hinglish": "a[i] ko naya patta banake uthao."
+        }
+      },
+      "15": {
+        "en": "Start comparing with the card just left of it.",
+        "hinglish": "Uske theek left wale patte se compare shuru karo."
+      },
+      "16": {
+        "en": "Is there a card at j = {j} bigger than {card}?",
+        "hinglish": "Kya j = {j} pe {card} se bada patta hai?",
+        "print": {
+          "en": "Is there a card at j that is bigger than card?",
+          "hinglish": "Kya j pe aisa patta hai jo card se bada hai?"
+        }
+      },
+      "17": {
+        "en": "Yes: slide {a[j]} one step right.",
+        "hinglish": "Haan: {a[j]} ko ek step right khiskao."
+      },
+      "18": {
+        "en": "Look one more to the left.",
+        "hinglish": "Ek aur left mein dekho."
+      },
+      "20": {
+        "en": "Drop {card} into the gap after index {j}.",
+        "hinglish": "{card} ko index {j} ke baad wale gap mein rakho."
+      },
+      "21": {
+        "en": "Print the array: positions 0 to {i} are sorted.",
+        "hinglish": "Array print karo: position 0 se {i} tak sorted."
+      },
+      "26": {
+        "en": "Your hand of five cards.",
+        "hinglish": "Haath ke paanch patte."
+      },
+      "27": {
+        "en": "Arrange them.",
+        "hinglish": "Unhe jamao."
+      }
+    }
+  },
+  "ch05/04_merge_sort.cpp": {
+    "idea": {
+      "en": [
+        "Cut the array into two halves, again and again, until each piece has one value.",
+        "One value is already sorted.",
+        "Merge two sorted pieces: keep taking the smaller front value.",
+        "Merging on the way back up builds the whole sorted array."
+      ],
+      "hinglish": [
+        "Array ko baar baar do hisson mein kaato, jab tak har tukde mein ek value na ho.",
+        "Ek value pehle se sorted hai.",
+        "Do sorted tukde merge karo: aage wali chhoti value lete raho.",
+        "Wapas upar aate hue merge karne se poora sorted array banta hai."
+      ]
+    },
+    "lines": {
+      "9": {
+        "en": "i points at the first card of the left half, index {low}.",
+        "hinglish": "i left half ke pehle patte pe, index {low}."
+      },
+      "10": {
+        "en": "j points at the first card of the right half.",
+        "hinglish": "j right half ke pehle patte pe."
+      },
+      "11": {
+        "en": "k is the next free place in temp.",
+        "hinglish": "k temp mein agli khaali jagah hai."
+      },
+      "12": {
+        "en": "Do both halves still have cards? i = {i}, j = {j}.",
+        "hinglish": "Kya dono halves mein patte bache hain? i = {i}, j = {j}.",
+        "print": {
+          "en": "Do both halves still have cards left, at i and at j?",
+          "hinglish": "Kya dono halves mein, i aur j pe, abhi patte bache hain?"
+        }
+      },
+      "13": {
+        "en": "Which is smaller: a[{i}] ({a[i]}) or a[{j}] ({a[j]})?",
+        "hinglish": "Chhota kaun: a[{i}] ({a[i]}) ya a[{j}] ({a[j]})?"
+      },
+      "14": {
+        "en": "Take {a[i]} from the left half.",
+        "hinglish": "Left half se {a[i]} lo."
+      },
+      "15": {
+        "en": "Move on in the left half.",
+        "hinglish": "Left half mein aage badho."
+      },
+      "17": {
+        "en": "Take {a[j]} from the right half.",
+        "hinglish": "Right half se {a[j]} lo."
+      },
+      "18": {
+        "en": "Move on in the right half.",
+        "hinglish": "Right half mein aage badho."
+      },
+      "20": {
+        "en": "temp[{k}] is filled.",
+        "hinglish": "temp[{k}] bhar gaya."
+      },
+      "22": {
+        "en": "Any cards left over on the left?",
+        "hinglish": "Kya left mein patte bache?"
+      },
+      "23": {
+        "en": "Copy the leftover {a[i]}.",
+        "hinglish": "Bacha hua {a[i]} copy karo."
+      },
+      "27": {
+        "en": "Any cards left over on the right?",
+        "hinglish": "Kya right mein patte bache?"
+      },
+      "28": {
+        "en": "Copy the leftover {a[j]}.",
+        "hinglish": "Bacha hua {a[j]} copy karo."
+      },
+      "32": {
+        "en": "Copy the merged part, index {low} to {high}, back.",
+        "hinglish": "Merge hua hissa, index {low} se {high}, wapas copy karo."
+      },
+      "33": {
+        "en": "a[{p}] gets its sorted value.",
+        "hinglish": "a[{p}] ko uski sorted value milti hai."
+      },
+      "38": {
+        "en": "Only one card between {low} and {high}?",
+        "hinglish": "Kya {low} aur {high} ke beech ek hi patta hai?"
+      },
+      "39": {
+        "en": "One card is sorted already: go back.",
+        "hinglish": "Ek patta pehle se sorted: wapas jao."
+      },
+      "41": {
+        "en": "Cut index {low} to {high} in the middle.",
+        "hinglish": "Index {low} se {high} ko beech se kaato."
+      },
+      "42": {
+        "en": "Sort the left half: {low} to {mid}.",
+        "hinglish": "Left half sort karo: {low} se {mid}."
+      },
+      "43": {
+        "en": "Sort the right half, after index {mid}.",
+        "hinglish": "Right half sort karo, index {mid} ke baad."
+      },
+      "44": {
+        "en": "Both halves are sorted: merge them.",
+        "hinglish": "Dono halves sorted: merge karo."
+      },
+      "48": {
+        "en": "Six numbers to sort.",
+        "hinglish": "Sort karne ke liye chhah numbers."
+      },
+      "49": {
+        "en": "Sort index 0 to 5.",
+        "hinglish": "Index 0 se 5 sort karo."
+      },
+      "51": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      }
+    }
+  },
+  "ch05/05_count_comparisons.cpp": {
+    "idea": {
+      "en": [
+        "Fill an array in the worst order: biggest first.",
+        "Sort it with bubble sort and count every comparison.",
+        "Fill it again, sort with merge sort, and count again.",
+        "Do this for bigger and bigger sizes and compare the two counts."
+      ],
+      "hinglish": [
+        "Array ko sabse bure order mein bharo: bada pehle.",
+        "Bubble sort se sort karo aur har comparison gino.",
+        "Phir se bharo, merge sort se sort karo, aur phir gino.",
+        "Bade se bade size pe karo aur dono ginti compare karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "a[{i}] gets {n} - {i}: bigger numbers first.",
+        "hinglish": "a[{i}] mein {n} - {i}: bade numbers pehle."
+      },
+      "18": {
+        "en": "Bubble sort: count this comparison.",
+        "hinglish": "Bubble sort: yeh comparison gino."
+      },
+      "19": {
+        "en": "Compare the neighbours at {i}.",
+        "hinglish": "Index {i} ke padosi compare karo."
+      },
+      "40": {
+        "en": "Merge sort: count this comparison.",
+        "hinglish": "Merge sort: yeh comparison gino."
+      },
+      "41": {
+        "en": "Take from the left half if its card is smaller.",
+        "hinglish": "Left half ka patta chhota ho toh wahan se lo."
+      },
+      "57": {
+        "en": "The sizes to test.",
+        "hinglish": "Test karne wale sizes."
+      },
+      "59": {
+        "en": "Next size from the list.",
+        "hinglish": "List se agla size."
+      },
+      "60": {
+        "en": "Fill {n} numbers, biggest first.",
+        "hinglish": "{n} numbers bharo, bada pehle."
+      },
+      "62": {
+        "en": "Bubble sort them.",
+        "hinglish": "Unhe bubble sort karo."
+      },
+      "63": {
+        "en": "Print bubble sort's count.",
+        "hinglish": "Bubble sort ki ginti print karo."
+      },
+      "66": {
+        "en": "Merge sort the same {n} numbers.",
+        "hinglish": "Wahi {n} numbers merge sort karo."
+      },
+      "67": {
+        "en": "Print merge sort's count.",
+        "hinglish": "Merge sort ki ginti print karo."
+      }
+    }
+  },
+  "ch05/06_std_sort.cpp": {
+    "idea": {
+      "en": [
+        "C++ already has a fast sort in <algorithm>.",
+        "sort(a, a + n) sorts n boxes, smallest first.",
+        "Add greater<int>() to get biggest first.",
+        "The same call sorts strings in dictionary order."
+      ],
+      "hinglish": [
+        "C++ mein <algorithm> mein tez sort pehle se hai.",
+        "sort(a, a + n) n dabbe sort karta hai, chhota pehle.",
+        "Bada pehle chahiye toh greater<int>() jodo.",
+        "Wahi call strings ko dictionary order mein sort karta hai."
+      ]
+    },
+    "lines": {
+      "9": {
+        "en": "Five marks in a plain array.",
+        "hinglish": "Normal array mein paanch marks."
+      },
+      "10": {
+        "en": "Sort all 5, smallest first.",
+        "hinglish": "Paanchon sort karo, chhota pehle."
+      },
+      "12": {
+        "en": "Print marks[{i}] ({marks[i]}).",
+        "hinglish": "marks[{i}] ({marks[i]}) print karo."
+      },
+      "16": {
+        "en": "Sort again, biggest first.",
+        "hinglish": "Phir sort karo, bada pehle."
+      },
+      "18": {
+        "en": "Print marks[{i}] ({marks[i]}).",
+        "hinglish": "marks[{i}] ({marks[i]}) print karo."
+      },
+      "22": {
+        "en": "Three names.",
+        "hinglish": "Teen naam."
+      },
+      "23": {
+        "en": "Sort the names in dictionary order.",
+        "hinglish": "Naam dictionary order mein sort karo."
+      },
+      "25": {
+        "en": "Print names[{i}] ({names[i]}).",
+        "hinglish": "names[{i}] ({names[i]}) print karo."
+      }
+    }
+  },
+  "ch05/07_quick_sort.cpp": {
+    "idea": {
+      "en": [
+        "Pick the last value as the pivot.",
+        "Move every smaller value to the left, then put the pivot right after them.",
+        "The pivot is now in its final place.",
+        "Sort the left side and the right side the same way."
+      ],
+      "hinglish": [
+        "Aakhri value ko pivot chuno.",
+        "Har chhoti value ko left le jao, phir pivot ko unke theek baad rakho.",
+        "Pivot ab apni final jagah pe hai.",
+        "Left aur right side ko isi tarah sort karo."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The pivot is a[{high}] ({a[high]}).",
+        "hinglish": "Pivot a[{high}] ({a[high]}) hai."
+      },
+      "7": {
+        "en": "The next box for a smaller value starts at {low}.",
+        "hinglish": "Chhoti value ka agla dabba {low} se shuru."
+      },
+      "8": {
+        "en": "Look at every value from box {low} up to the pivot.",
+        "hinglish": "Dabbe {low} se pivot tak har value dekho."
+      },
+      "9": {
+        "en": "Is a[{i}] ({a[i]}) smaller than the pivot {pivot}?",
+        "hinglish": "Kya a[{i}] ({a[i]}) pivot {pivot} se chhota hai?",
+        "print": {
+          "en": "Is a[i] smaller than the pivot?",
+          "hinglish": "Kya a[i] pivot se chhota hai?"
+        }
+      },
+      "10": {
+        "en": "Yes. Swap it into box {spot}.",
+        "hinglish": "Haan. Use dabbe {spot} mein swap karo."
+      },
+      "11": {
+        "en": "The next smaller value goes one box further than {spot}.",
+        "hinglish": "Agli chhoti value {spot} se ek aage jaayegi."
+      },
+      "14": {
+        "en": "Put the pivot into box {spot}, between the two sides.",
+        "hinglish": "Pivot ko dabbe {spot} mein rakho, dono sides ke beech."
+      },
+      "15": {
+        "en": "The pivot's final box is {spot}.",
+        "hinglish": "Pivot ka final dabba {spot} hai."
+      },
+      "19": {
+        "en": "Does the part {low} to {high} have 0 or 1 value?",
+        "hinglish": "Kya hisse {low} se {high} mein 0 ya 1 value hai?"
+      },
+      "20": {
+        "en": "Yes: it is already sorted.",
+        "hinglish": "Haan: pehle se sorted hai."
+      },
+      "22": {
+        "en": "Place one pivot in the part {low} to {high}.",
+        "hinglish": "Hisse {low} se {high} mein ek pivot ko jagah do."
+      },
+      "23": {
+        "en": "Sort the side left of box {p}.",
+        "hinglish": "Dabbe {p} ke left wali side sort karo."
+      },
+      "24": {
+        "en": "Sort the side right of box {p}.",
+        "hinglish": "Dabbe {p} ke right wali side sort karo."
+      },
+      "28": {
+        "en": "Six unsorted numbers.",
+        "hinglish": "Chhe bina sort ke numbers."
+      },
+      "29": {
+        "en": "Sort boxes 0 to 5.",
+        "hinglish": "Dabbe 0 se 5 sort karo."
+      },
+      "30": {
+        "en": "Print every box.",
+        "hinglish": "Har dabba print karo."
+      },
+      "31": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "33": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "34": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch05/08_shell_sort.cpp": {
+    "idea": {
+      "en": [
+        "Insertion sort moves a value only one box at a time.",
+        "Shell sort first compares values that are a big gap apart, so small values jump left quickly.",
+        "Then it halves the gap and repeats.",
+        "The last pass, with gap 1, is a normal insertion sort on almost sorted data."
+      ],
+      "hinglish": [
+        "Insertion sort value ko ek baar mein ek hi dabba hilata hai.",
+        "Shell sort pehle bade gap wali values compare karta hai, toh chhoti values jaldi left aati hain.",
+        "Phir gap aadha karke dobara karta hai.",
+        "Aakhri pass, gap 1 wala, lagbhag sorted data pe normal insertion sort hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Choose the gap: start at half of {n}, then halve it.",
+        "hinglish": "Gap chuno: {n} ke aadhe se shuru, phir aadha karte jao."
+      },
+      "7": {
+        "en": "Take each value from box {gap} onwards.",
+        "hinglish": "Dabbe {gap} se aage ki har value lo."
+      },
+      "8": {
+        "en": "Hold a[{i}] ({a[i]}) as the new card.",
+        "hinglish": "a[{i}] ({a[i]}) ko naya patta banake pakdo."
+      },
+      "9": {
+        "en": "Start at box {i}.",
+        "hinglish": "Dabbe {i} se shuru."
+      },
+      "10": {
+        "en": "Is the value {gap} boxes to the left bigger than {card}?",
+        "hinglish": "Kya {gap} dabbe left wali value {card} se badi hai?"
+      },
+      "11": {
+        "en": "Yes: move it {gap} boxes right, into box {j}.",
+        "hinglish": "Haan: use {gap} dabbe right, dabbe {j} mein le jao."
+      },
+      "12": {
+        "en": "Jump {gap} boxes left from {j}.",
+        "hinglish": "{j} se {gap} dabbe left kudo."
+      },
+      "14": {
+        "en": "Drop {card} into box {j}.",
+        "hinglish": "{card} ko dabbe {j} mein rakho."
+      },
+      "16": {
+        "en": "Show the array after gap {gap}.",
+        "hinglish": "Gap {gap} ke baad array dikhao.",
+        "print": {
+          "en": "Show the array after this gap.",
+          "hinglish": "Is gap ke baad array dikhao."
+        }
+      },
+      "17": {
+        "en": "Print every box.",
+        "hinglish": "Har dabba print karo."
+      },
+      "18": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "20": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "25": {
+        "en": "Six unsorted numbers.",
+        "hinglish": "Chhe bina sort ke numbers."
+      },
+      "26": {
+        "en": "Shell sort them.",
+        "hinglish": "Inhe shell sort karo."
+      },
+      "27": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch05/09_heap_sort.cpp": {
+    "idea": {
+      "en": [
+        "Read the array as a tree: box i has children in boxes 2i + 1 and 2i + 2.",
+        "Make every parent at least as big as its children. That is a max-heap, with the biggest value on top.",
+        "Swap the top with the last box of the heap: the biggest value is now in place.",
+        "Shrink the heap, repair it, and repeat."
+      ],
+      "hinglish": [
+        "Array ko tree ki tarah padho: dabbe i ke bachche dabbe 2i + 1 aur 2i + 2 mein hain.",
+        "Har parent ko apne bachchon se bada ya barabar banao. Yeh max-heap hai, sabse badi value sabse upar.",
+        "Top ko heap ke aakhri dabbe se swap karo: sabse badi value apni jagah pe.",
+        "Heap chhota karo, theek karo, aur dobara."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Does box {i} have a child inside the first {n} boxes?",
+        "hinglish": "Kya dabbe {i} ka pehle {n} dabbon mein koi bachcha hai?"
+      },
+      "7": {
+        "en": "Start with the left child of box {i}.",
+        "hinglish": "Dabbe {i} ke left bachche se shuru."
+      },
+      "8": {
+        "en": "Is there a right child that is bigger than a[{child}] ({a[child]})?",
+        "hinglish": "Kya right bachcha a[{child}] ({a[child]}) se bada hai?"
+      },
+      "9": {
+        "en": "Yes: use the right child.",
+        "hinglish": "Haan: right bachcha lo."
+      },
+      "11": {
+        "en": "Is the parent a[{i}] ({a[i]}) already at least a[{child}] ({a[child]})?",
+        "hinglish": "Kya parent a[{i}] ({a[i]}) pehle se a[{child}] ({a[child]}) jitna bada hai?"
+      },
+      "12": {
+        "en": "Yes: this heap is fine.",
+        "hinglish": "Haan: heap theek hai."
+      },
+      "14": {
+        "en": "Swap the parent with the bigger child.",
+        "hinglish": "Parent ko bade bachche se swap karo."
+      },
+      "15": {
+        "en": "Follow the value down to box {child}.",
+        "hinglish": "Value ke saath dabbe {child} tak neeche jao."
+      },
+      "20": {
+        "en": "Build the heap, starting at the last parent.",
+        "hinglish": "Aakhri parent se shuru karke heap banao."
+      },
+      "21": {
+        "en": "Fix the small heap under box {i}.",
+        "hinglish": "Dabbe {i} ke neeche wala chhota heap theek karo."
+      },
+      "23": {
+        "en": "Take the biggest value out, one at a time.",
+        "hinglish": "Sabse badi values ek ek karke bahar nikalo."
+      },
+      "24": {
+        "en": "Move the top ({a[0]}) to box {last}.",
+        "hinglish": "Top ({a[0]}) ko dabbe {last} mein le jao."
+      },
+      "25": {
+        "en": "Repair the heap made of the first {last} boxes.",
+        "hinglish": "Pehle {last} dabbon wala heap theek karo.",
+        "print": {
+          "en": "Repair the heap made of the boxes before last.",
+          "hinglish": "last se pehle wale dabbon ka heap theek karo."
+        }
+      },
+      "30": {
+        "en": "Five unsorted numbers.",
+        "hinglish": "Paanch bina sort ke numbers."
+      },
+      "31": {
+        "en": "Heap sort them.",
+        "hinglish": "Inhe heap sort karo."
+      },
+      "32": {
+        "en": "Print every box.",
+        "hinglish": "Har dabba print karo."
+      },
+      "33": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "35": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "36": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch05/10_radix_sort.cpp": {
+    "idea": {
+      "en": [
+        "Radix sort never compares two numbers.",
+        "It sorts by the ones digit, then the tens digit, then the hundreds digit.",
+        "For each digit, count how many numbers have 0, 1, 2 and so on, then place them.",
+        "Numbers with the same digit keep their old order. That is why the earlier work is not lost."
+      ],
+      "hinglish": [
+        "Radix sort do numbers ko kabhi compare nahi karta.",
+        "Pehle ones digit se sort karta hai, phir tens, phir hundreds.",
+        "Har digit ke liye ginta hai kitne numbers mein 0, 1, 2 wagairah hai, phir unhe rakhta hai.",
+        "Same digit wale numbers apna purana order rakhte hain. Isi liye pehle ka kaam nahi khota."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Ten counters, one for each digit.",
+        "hinglish": "Das counters, har digit ke liye ek."
+      },
+      "9": {
+        "en": "Look at every number.",
+        "hinglish": "Har number dekho."
+      },
+      "10": {
+        "en": "Count the digit of a[{i}] ({a[i]}) at place {place}.",
+        "hinglish": "a[{i}] ({a[i]}) ka place {place} wala digit gino.",
+        "print": {
+          "en": "Count the digit of a[i] at the current place.",
+          "hinglish": "a[i] ka abhi wale place ka digit gino."
+        }
+      },
+      "12": {
+        "en": "Turn the counts into end positions.",
+        "hinglish": "Counts ko end positions mein badlo."
+      },
+      "13": {
+        "en": "Add the count before digit {d}.",
+        "hinglish": "Digit {d} se pehle wala count jodo."
+      },
+      "15": {
+        "en": "Place the numbers, from the last one to the first.",
+        "hinglish": "Numbers ko aakhri se pehle tak rakho."
+      },
+      "16": {
+        "en": "Take the digit of a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) ka digit lo."
+      },
+      "17": {
+        "en": "One fewer slot is left for digit {d}.",
+        "hinglish": "Digit {d} ke liye ek slot kam bacha."
+      },
+      "18": {
+        "en": "Put a[{i}] ({a[i]}) into its slot.",
+        "hinglish": "a[{i}] ({a[i]}) ko uske slot mein rakho."
+      },
+      "20": {
+        "en": "Copy the result back.",
+        "hinglish": "Result wapas copy karo."
+      },
+      "21": {
+        "en": "Copy into a[{i}].",
+        "hinglish": "a[{i}] mein copy karo."
+      },
+      "26": {
+        "en": "Five unsorted numbers.",
+        "hinglish": "Paanch bina sort ke numbers."
+      },
+      "27": {
+        "en": "The biggest has three digits.",
+        "hinglish": "Sabse bade mein teen digits hain."
+      },
+      "28": {
+        "en": "Do the ones, tens, then hundreds.",
+        "hinglish": "Ones, tens, phir hundreds."
+      },
+      "29": {
+        "en": "Sort by the digit at place {place}.",
+        "hinglish": "Place {place} wale digit se sort karo.",
+        "print": {
+          "en": "Sort by the digit at the current place.",
+          "hinglish": "Abhi wale place ke digit se sort karo."
+        }
+      },
+      "30": {
+        "en": "Print every box.",
+        "hinglish": "Har dabba print karo."
+      },
+      "31": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "33": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "35": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

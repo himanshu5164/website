@@ -1,0 +1,496 @@
+{
+  "ch03/01_basics.cpp": {
+    "idea": {
+      "en": [
+        "A string is a row of characters, like an array of letters.",
+        "size() tells how many there are; name[i] reads one of them, counting from 0.",
+        "You can change one character, or join two strings with +."
+      ],
+      "hinglish": [
+        "String characters ki line hai, letters ke array jaisi.",
+        "size() batata hai kitne hain; name[i] ek letter padhta hai, 0 se ginke.",
+        "Ek character badal sakte ho, ya + se do strings jod sakte ho."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Make a string with 4 letters: R, i, y, a.",
+        "hinglish": "4 letters ki string banao: R, i, y, a."
+      },
+      "8": {
+        "en": "n = how many characters {name} has.",
+        "hinglish": "n = {name} mein kitne characters hain.",
+        "print": {
+          "en": "Store in n how many characters name has.",
+          "hinglish": "n mein rakho ki name mein kitne characters hain."
+        }
+      },
+      "9": {
+        "en": "Print the length: {n}.",
+        "hinglish": "Length print karo: {n}.",
+        "print": {
+          "en": "Print the length, n.",
+          "hinglish": "Length n print karo."
+        }
+      },
+      "10": {
+        "en": "The first character is name[0]: {name[0]}.",
+        "hinglish": "Pehla character name[0] hai: {name[0]}.",
+        "print": {
+          "en": "Print name[0], the first character.",
+          "hinglish": "name[0] print karo, yaani pehla character."
+        }
+      },
+      "11": {
+        "en": "The last character is name[n - 1], not name[n]. Here that is name[3].",
+        "hinglish": "Aakhri character name[n - 1] hai, name[n] nahi. Yahan name[3]."
+      },
+      "13": {
+        "en": "Visit every index: i = 0, 1, ... up to n - 1 = {n} - 1.",
+        "hinglish": "Har index pe jao: i = 0, 1, ... n - 1 = {n} - 1 tak.",
+        "print": {
+          "en": "Visit every index i from 0 to n - 1.",
+          "hinglish": "Har index i pe jao, 0 se n - 1 tak."
+        }
+      },
+      "14": {
+        "en": "Print index {i} and its letter {name[i]}.",
+        "hinglish": "Index {i} aur uska letter {name[i]} print karo."
+      },
+      "16": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "18": {
+        "en": "Overwrite the first letter of {name} with 'P'.",
+        "hinglish": "{name} ka pehla letter 'P' se badlo."
+      },
+      "19": {
+        "en": "Print the changed string: {name}.",
+        "hinglish": "Badli hui string print karo: {name}.",
+        "print": {
+          "en": "Print the changed name.",
+          "hinglish": "Badla hua name print karo."
+        }
+      },
+      "21": {
+        "en": "+ joins {name} and \" Sharma\" into a new string.",
+        "hinglish": "+ {name} aur \" Sharma\" ko jod ke nayi string banata hai."
+      },
+      "22": {
+        "en": "Print it: {full}.",
+        "hinglish": "Print karo: {full}.",
+        "print": {
+          "en": "Print full.",
+          "hinglish": "full print karo."
+        }
+      }
+    }
+  },
+  "ch03/02_chars_numbers.cpp": {
+    "idea": {
+      "en": [
+        "Inside the computer, every character is a small number: 'A' is 65, 'a' is 97.",
+        "So you can do maths on characters: 'A' + 1 is 'B'.",
+        "Small and capital letters are the same distance apart, so x - 'a' + 'A' turns small into capital."
+      ],
+      "hinglish": [
+        "Computer ke andar har character ek chhota number hai: 'A' 65 hai, 'a' 97.",
+        "Isliye characters pe maths kar sakte ho: 'A' + 1 'B' hai.",
+        "Chhote aur capital letters mein same doori hai, isliye x - 'a' + 'A' chhote ko capital banata hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "c holds the character 'A'.",
+        "hinglish": "c mein character 'A' hai."
+      },
+      "8": {
+        "en": "Store c ({c}) in an int: you get its number.",
+        "hinglish": "c ({c}) ko int mein rakho: uska number milta hai."
+      },
+      "9": {
+        "en": "Print the letter and its number: {c} = {code}.",
+        "hinglish": "Letter aur uska number print karo: {c} = {code}.",
+        "print": {
+          "en": "Print the letter c and its number, code.",
+          "hinglish": "Letter c aur uska number code print karo."
+        }
+      },
+      "11": {
+        "en": "{c} + 1 is the next number, which is the next letter.",
+        "hinglish": "{c} + 1 agla number hai, yaani agla letter."
+      },
+      "12": {
+        "en": "Print it: {next}.",
+        "hinglish": "Print karo: {next}.",
+        "print": {
+          "en": "Print next.",
+          "hinglish": "next print karo."
+        }
+      },
+      "15": {
+        "en": "The word to turn into capitals.",
+        "hinglish": "Woh word jise capital banana hai."
+      },
+      "16": {
+        "en": "n = how many letters in {word}.",
+        "hinglish": "n = {word} mein kitne letters."
+      },
+      "17": {
+        "en": "Go through every letter of {word}: i = 0, 1, ... n - 1.",
+        "hinglish": "{word} ke har letter pe chalo: i = 0, 1, ... n - 1."
+      },
+      "18": {
+        "en": "Is word[{i}] ({word[i]}) a small letter, between 'a' and 'z'?",
+        "hinglish": "Kya word[{i}] ({word[i]}) chhota letter hai, 'a' aur 'z' ke beech?"
+      },
+      "19": {
+        "en": "Yes: {word[i]} - 'a' + 'A' gives its capital.",
+        "hinglish": "Haan: {word[i]} - 'a' + 'A' uska capital deta hai."
+      },
+      "22": {
+        "en": "Print the new word: {word}.",
+        "hinglish": "Naya word print karo: {word}.",
+        "print": {
+          "en": "Print the new word.",
+          "hinglish": "Naya word print karo."
+        }
+      },
+      "25": {
+        "en": "d holds the letter 'd'.",
+        "hinglish": "d mein letter 'd' hai."
+      },
+      "26": {
+        "en": "'d' - 'a' is 100 - 97 = 3: its place in the alphabet, counting from 0.",
+        "hinglish": "'d' - 'a' = 100 - 97 = 3: alphabet mein uski jagah, 0 se ginke."
+      }
+    }
+  },
+  "ch03/03_palindrome.cpp": {
+    "idea": {
+      "en": [
+        "Put one finger on the first letter and one on the last.",
+        "If the two letters differ, it is not a palindrome. Stop.",
+        "If they match, move both fingers one step inwards.",
+        "When the fingers meet, every pair matched: it is a palindrome."
+      ],
+      "hinglish": [
+        "Ek ungli pehle letter pe rakho aur ek aakhri pe.",
+        "Dono letters alag hain toh palindrome nahi. Ruk jao.",
+        "Match karte hain toh dono ungliyan ek step andar le aao.",
+        "Ungliyan mil gayi toh har jodi match hui: palindrome hai."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Left finger on the first letter of {s}.",
+        "hinglish": "Left ungli {s} ke pehle letter pe."
+      },
+      "9": {
+        "en": "Right finger on the last letter.",
+        "hinglish": "Right ungli aakhri letter pe."
+      },
+      "10": {
+        "en": "Have the fingers met yet? i = {i}, j = {j}.",
+        "hinglish": "Kya ungliyan mil gayi? i = {i}, j = {j}.",
+        "print": {
+          "en": "Have the two fingers, i and j, met yet?",
+          "hinglish": "Kya dono ungliyan, i aur j, mil gayi?"
+        }
+      },
+      "11": {
+        "en": "Does s[{i}] ({s[i]}) match s[{j}] ({s[j]})?",
+        "hinglish": "Kya s[{i}] ({s[i]}) aur s[{j}] ({s[j]}) match karte hain?"
+      },
+      "12": {
+        "en": "{s[i]} and {s[j]} differ: {s} is not a palindrome.",
+        "hinglish": "{s[i]} aur {s[j]} alag hain: {s} palindrome nahi hai."
+      },
+      "14": {
+        "en": "They matched: left finger moves right.",
+        "hinglish": "Match hue: left ungli right khiski."
+      },
+      "15": {
+        "en": "Right finger moves left.",
+        "hinglish": "Right ungli left khiski."
+      },
+      "17": {
+        "en": "The fingers met: {s} is a palindrome.",
+        "hinglish": "Ungliyan mil gayi: {s} palindrome hai."
+      },
+      "21": {
+        "en": "An array of 3 names to check.",
+        "hinglish": "Check karne ke liye 3 naamon ka array."
+      },
+      "22": {
+        "en": "Go through the 3 names: k = 0, 1, 2.",
+        "hinglish": "3 naamon pe chalo: k = 0, 1, 2."
+      },
+      "23": {
+        "en": "Check names[{k}] ({names[k]}).",
+        "hinglish": "names[{k}] ({names[k]}) check karo."
+      },
+      "24": {
+        "en": "It is a palindrome: print yes.",
+        "hinglish": "Palindrome hai: yes print karo."
+      },
+      "26": {
+        "en": "Not a palindrome: print no.",
+        "hinglish": "Palindrome nahi: no print karo."
+      }
+    }
+  },
+  "ch03/04_anagram.cpp": {
+    "idea": {
+      "en": [
+        "Keep 26 counters, one for each letter a to z.",
+        "Each letter of the first word adds 1 to its counter; each letter of the second word takes 1 away.",
+        "If every counter ends at 0, both words used the same letters: anagrams."
+      ],
+      "hinglish": [
+        "26 counters rakho, a se z tak har letter ka ek.",
+        "Pehle word ka har letter apne counter mein 1 jodta hai; doosre word ka har letter 1 ghatata hai.",
+        "Agar har counter 0 pe khatam ho, dono words ne same letters use kiye: anagram."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Different lengths can never be anagrams. {a} and {b}?",
+        "hinglish": "Alag length wale kabhi anagram nahi ho sakte. {a} aur {b}?",
+        "print": {
+          "en": "If a and b have different lengths, they can never be anagrams.",
+          "hinglish": "a aur b ki length alag ho toh woh anagrams ho hi nahi sakte."
+        }
+      },
+      "9": {
+        "en": "Lengths differ: not anagrams.",
+        "hinglish": "Length alag: anagram nahi."
+      },
+      "11": {
+        "en": "26 counters, all starting at 0.",
+        "hinglish": "26 counters, sab 0 se shuru."
+      },
+      "12": {
+        "en": "n = how many letters in each word.",
+        "hinglish": "n = har word mein kitne letters."
+      },
+      "13": {
+        "en": "Go through both words together, one position at a time.",
+        "hinglish": "Dono words pe saath chalo, ek ek position."
+      },
+      "14": {
+        "en": "a[{i}] is {a[i]}: its counter goes up by 1.",
+        "hinglish": "a[{i}] {a[i]} hai: uska counter 1 badhta hai.",
+        "print": {
+          "en": "Add 1 to the counter of the letter a[i].",
+          "hinglish": "Letter a[i] ke counter mein 1 jodo."
+        }
+      },
+      "15": {
+        "en": "b[{i}] is {b[i]}: its counter goes down by 1.",
+        "hinglish": "b[{i}] {b[i]} hai: uska counter 1 ghatta hai.",
+        "print": {
+          "en": "Take 1 from the counter of the letter b[i].",
+          "hinglish": "Letter b[i] ke counter se 1 ghatao."
+        }
+      },
+      "17": {
+        "en": "Now check all 26 counters, k = 0 to 25.",
+        "hinglish": "Ab saare 26 counters check karo, k = 0 se 25."
+      },
+      "18": {
+        "en": "Is count[{k}] ({count[k]}) still not 0?",
+        "hinglish": "Kya count[{k}] ({count[k]}) abhi bhi 0 nahi hai?"
+      },
+      "19": {
+        "en": "A letter did not balance: not anagrams.",
+        "hinglish": "Ek letter balance nahi hua: anagram nahi."
+      },
+      "22": {
+        "en": "Every counter is 0: anagrams.",
+        "hinglish": "Har counter 0 hai: anagram."
+      },
+      "26": {
+        "en": "Are {a} and {b} anagrams?",
+        "hinglish": "Kya {a} aur {b} anagram hain?"
+      },
+      "27": {
+        "en": "Yes: print it.",
+        "hinglish": "Haan: print karo."
+      },
+      "29": {
+        "en": "No: print it.",
+        "hinglish": "Nahi: print karo."
+      },
+      "34": {
+        "en": "Check listen and silent.",
+        "hinglish": "listen aur silent check karo."
+      },
+      "35": {
+        "en": "Check rat and car.",
+        "hinglish": "rat aur car check karo."
+      }
+    }
+  },
+  "ch03/05_compress.cpp": {
+    "idea": {
+      "en": [
+        "Walk through the string from left to right.",
+        "At each new letter, count how many times it repeats in a row.",
+        "Write the letter, then the count, and carry on after the run.",
+        "i only ever moves forward, so even with two loops this is O(n)."
+      ],
+      "hinglish": [
+        "String mein left se right chalo.",
+        "Har naye letter pe gino woh lagaataar kitni baar aaya.",
+        "Letter likho, phir ginti, aur run ke baad aage badho.",
+        "i sirf aage badhta hai, isliye do loops ke saath bhi yeh O(n) hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Start with an empty answer.",
+        "hinglish": "Khaali answer se shuru."
+      },
+      "8": {
+        "en": "n = how many letters in {s}.",
+        "hinglish": "n = {s} mein kitne letters."
+      },
+      "9": {
+        "en": "i starts at the first letter.",
+        "hinglish": "i pehle letter pe shuru."
+      },
+      "10": {
+        "en": "Any letters left? i = {i}, n = {n}.",
+        "hinglish": "Koi letter bacha? i = {i}, n = {n}.",
+        "print": {
+          "en": "Are any letters left, from position i onwards?",
+          "hinglish": "Kya position i se aage abhi letters bache hain?"
+        }
+      },
+      "11": {
+        "en": "The new letter is s[{i}] ({s[i]}).",
+        "hinglish": "Naya letter s[{i}] ({s[i]}) hai."
+      },
+      "12": {
+        "en": "Start counting this run of {c} from 0.",
+        "hinglish": "{c} ke is run ko 0 se gino."
+      },
+      "13": {
+        "en": "Is s[{i}] still {c}?",
+        "hinglish": "Kya s[{i}] abhi bhi {c} hai?"
+      },
+      "14": {
+        "en": "Yes: run = {run} + 1.",
+        "hinglish": "Haan: run = {run} + 1."
+      },
+      "15": {
+        "en": "Move past it: i = {i} + 1.",
+        "hinglish": "Aage badho: i = {i} + 1."
+      },
+      "17": {
+        "en": "The run is over. Add the letter {c} to {result}.",
+        "hinglish": "Run khatam. Letter {c} ko {result} mein jodo."
+      },
+      "18": {
+        "en": "Then add the count, {run}.",
+        "hinglish": "Phir ginti jodo, {run}."
+      },
+      "20": {
+        "en": "Done: the answer is {result}.",
+        "hinglish": "Ho gaya: answer {result} hai.",
+        "print": {
+          "en": "Done: result holds the answer.",
+          "hinglish": "Ho gaya: result mein answer hai."
+        }
+      },
+      "24": {
+        "en": "Compress aaabcc.",
+        "hinglish": "aaabcc compress karo."
+      },
+      "25": {
+        "en": "Compress ten w's and a b. The count 10 takes two digits.",
+        "hinglish": "Das w aur ek b compress karo. Ginti 10 do digits leti hai."
+      },
+      "26": {
+        "en": "Compress abc: no repeats, so the answer is longer than the input.",
+        "hinglish": "abc compress karo: koi repeat nahi, isliye answer input se lamba hai."
+      }
+    }
+  },
+  "ch03/06_find_word.cpp": {
+    "idea": {
+      "en": [
+        "Try every place in the text where the word could start.",
+        "At each place, compare letter by letter until one differs or the whole word matched.",
+        "If all m letters matched, return that place. If no place works, return -1.",
+        "Up to n places × m letters each: O(n × m)."
+      ],
+      "hinglish": [
+        "Text mein har woh jagah try karo jahan word shuru ho sakta hai.",
+        "Har jagah, letter by letter compare karo jab tak koi alag na ho ya poora word match na ho jaaye.",
+        "Saare m letters match hue toh woh jagah return karo. Koi jagah na chale toh -1.",
+        "n jagah tak × har baar m letters: O(n × m)."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "n = length of the text.",
+        "hinglish": "n = text ki length."
+      },
+      "9": {
+        "en": "m = length of {word}.",
+        "hinglish": "m = {word} ki length."
+      },
+      "10": {
+        "en": "Try each starting place in turn. The word must fit: start + m <= n.",
+        "hinglish": "Har starting jagah baari baari try karo. Word fit hona chahiye: start + m <= n."
+      },
+      "11": {
+        "en": "No letters matched yet at this place.",
+        "hinglish": "Is jagah abhi tak koi letter match nahi hua."
+      },
+      "12": {
+        "en": "Does text[{start} + {k}] match word[{k}] ({word[k]})?",
+        "hinglish": "Kya text[{start} + {k}], word[{k}] ({word[k]}) se match karta hai?"
+      },
+      "13": {
+        "en": "Yes: one more letter matched, k = {k} + 1.",
+        "hinglish": "Haan: ek aur letter match, k = {k} + 1."
+      },
+      "15": {
+        "en": "Did all {m} letters match? k = {k}.",
+        "hinglish": "Kya saare {m} letters match hue? k = {k}.",
+        "print": {
+          "en": "Did all m letters match, so that k reached m?",
+          "hinglish": "Kya saare m letters match hue, yaani k m tak pahuncha?"
+        }
+      },
+      "16": {
+        "en": "Found {word} at index {start}.",
+        "hinglish": "{word} index {start} pe mila."
+      },
+      "19": {
+        "en": "Tried every place: {word} is not in the text.",
+        "hinglish": "Har jagah try kar li: {word} text mein nahi hai."
+      },
+      "23": {
+        "en": "The text to search in.",
+        "hinglish": "Jis text mein dhoondhna hai."
+      },
+      "24": {
+        "en": "Search for cat.",
+        "hinglish": "cat dhoondo."
+      },
+      "25": {
+        "en": "Search for mat, near the end.",
+        "hinglish": "mat dhoondo, end ke paas."
+      },
+      "26": {
+        "en": "Search for dog, which is not there.",
+        "hinglish": "dog dhoondo, jo hai hi nahi."
+      }
+    }
+  }
+}

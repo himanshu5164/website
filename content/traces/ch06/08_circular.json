@@ -1,0 +1,368 @@
+{
+ "file": "08_circular.cpp",
+ "steps": [
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1}",
+    "second": "\u2192{2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1}",
+    "second": "\u2192{2}",
+    "third": "\u2192{3, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2}",
+    "second": "\u2192{2}",
+    "third": "\u2192{3, 1, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "0",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "0",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "1",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "1",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "2",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "2",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "3",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "3",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "4",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "4",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "5",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "5",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{3, 1, 2, \u21ba 3}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "6",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "turn": "6",
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{1, 2, 3, \u21ba 1}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\nplayer 1\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3, \u21ba 1}",
+    "second": "\u2192{2, 3, 1, \u21ba 2}",
+    "third": "\u2192{3, 1, 2, \u21ba 3}",
+    "curr": "\u2192{2, 3, 1, \u21ba 2}"
+   },
+   "out": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\nplayer 1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "player 1\nplayer 2\nplayer 3\nplayer 1\nplayer 2\nplayer 3\nplayer 1\n"
+}

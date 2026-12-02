@@ -1,0 +1,169 @@
+{
+ "file": "09_deque.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\", \"Ravi\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\", \"Ravi\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "person": "\"Elder\"",
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "person": "\"Elder\"",
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "person": "\"Asha\"",
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "person": "\"Asha\"",
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\nAsha\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\nAsha\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\nAsha\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Elder\", \"Asha\"}"
+   },
+   "out": "Elder\nAsha\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "Elder\nAsha\n"
+  }
+ ],
+ "truncated": false,
+ "output": "Elder\nAsha\n"
+}

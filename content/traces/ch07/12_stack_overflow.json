@@ -1,0 +1,459 @@
+{
+ "file": "12_stack_overflow.cpp",
+ "steps": [
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{0, 0, 0}",
+    "top": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{0, 0, 0}",
+    "top": "-1",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{0, 0, 0}",
+    "top": "-1",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{0, 0, 0}",
+    "top": "0",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 0, 0}",
+    "top": "0",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 0, 0}",
+    "top": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 0, 0}",
+    "top": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 0, 0}",
+    "top": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 0, 0}",
+    "top": "1",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 0}",
+    "top": "1",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 0}",
+    "top": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 0}",
+    "top": "1",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 0}",
+    "top": "1",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 0}",
+    "top": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2",
+    "value": "40"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 14,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2",
+    "value": "40"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 17,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 21,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 22,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "2"
+   },
+   "out": "overflow: 40 not added\npopped 30\n"
+  },
+  {
+   "line": 23,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "1"
+   },
+   "out": "overflow: 40 not added\npopped 30\n"
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "1"
+   },
+   "out": "overflow: 40 not added\npopped 30\n"
+  },
+  {
+   "line": 17,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "1"
+   },
+   "out": "overflow: 40 not added\npopped 30\n"
+  },
+  {
+   "line": 21,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "1"
+   },
+   "out": "overflow: 40 not added\npopped 30\n"
+  },
+  {
+   "line": 22,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\n"
+  },
+  {
+   "line": 23,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "0"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "0"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\n"
+  },
+  {
+   "line": 17,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "0"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\n"
+  },
+  {
+   "line": 21,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "0"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\n"
+  },
+  {
+   "line": 22,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "0"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\n"
+  },
+  {
+   "line": 23,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\n"
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\n"
+  },
+  {
+   "line": 17,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\n"
+  },
+  {
+   "line": 18,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\n"
+  },
+  {
+   "line": 19,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\nunderflow\n"
+  },
+  {
+   "line": 23,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\nunderflow\n"
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\nunderflow\n"
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "s": "{10, 20, 30}",
+    "top": "-1"
+   },
+   "out": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\nunderflow\n"
+  }
+ ],
+ "truncated": false,
+ "output": "overflow: 40 not added\npopped 30\npopped 20\npopped 10\nunderflow\n"
+}

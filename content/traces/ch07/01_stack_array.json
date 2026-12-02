@@ -1,0 +1,371 @@
+{
+ "file": "01_stack_array.cpp",
+ "steps": [
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"\", \"\", \"\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"\", \"\", \"\"}",
+    "top": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"\", \"\", \"\"}",
+    "top": "-1",
+    "page": "\"home\""
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"\", \"\", \"\"}",
+    "top": "0",
+    "page": "\"home\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"\", \"\"}",
+    "top": "0",
+    "page": "\"home\""
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"\", \"\"}",
+    "top": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"\", \"\"}",
+    "top": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"\", \"\"}",
+    "top": "0",
+    "page": "\"search\""
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"\", \"\"}",
+    "top": "1",
+    "page": "\"search\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"\"}",
+    "top": "1",
+    "page": "\"search\""
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"\"}",
+    "top": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"\"}",
+    "top": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"\"}",
+    "top": "1",
+    "page": "\"video\""
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"\"}",
+    "top": "2",
+    "page": "\"video\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "push",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "2",
+    "page": "\"video\""
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "2"
+   },
+   "out": "back from "
+  },
+  {
+   "line": 13,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "2",
+    "page": "\"video\""
+   },
+   "out": "back from "
+  },
+  {
+   "line": 15,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "1",
+    "page": "\"video\""
+   },
+   "out": "back from "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "1"
+   },
+   "out": "back from video\n"
+  },
+  {
+   "line": 12,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "1"
+   },
+   "out": "back from video\nback from "
+  },
+  {
+   "line": 13,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "1",
+    "page": "\"search\""
+   },
+   "out": "back from video\nback from "
+  },
+  {
+   "line": 15,
+   "fn": "pop",
+   "depth": 1,
+   "vars": {
+    "s": "{\"home\", \"search\", \"video\"}",
+    "top": "0",
+    "page": "\"search\""
+   },
+   "out": "back from video\nback from "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "back from video\nback from search\nnow on home\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "history": "{\"home\", \"search\", \"video\"}",
+    "top": "0"
+   },
+   "out": "back from video\nback from search\nnow on home\n"
+  }
+ ],
+ "truncated": false,
+ "output": "back from video\nback from search\nnow on home\n"
+}

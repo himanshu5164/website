@@ -1,0 +1,447 @@
+{
+ "file": "03_remove_top.cpp",
+ "steps": [
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 40, 30, 10, 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 40, 30, 10, 20}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 40, 30, 10, 20}",
+    "n": "5"
+   },
+   "out": "took "
+  },
+  {
+   "line": 7,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 40, 30, 10, 20}",
+    "n": "5",
+    "top": "50"
+   },
+   "out": "took "
+  },
+  {
+   "line": 8,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50"
+   },
+   "out": "took "
+  },
+  {
+   "line": 9,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50"
+   },
+   "out": "took "
+  },
+  {
+   "line": 10,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 11,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 12,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 15,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 18,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{20, 40, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 19,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "0"
+   },
+   "out": "took "
+  },
+  {
+   "line": 10,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 11,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 12,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "3",
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 15,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "3",
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 16,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "3",
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 21,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 22,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "50",
+    "i": "1"
+   },
+   "out": "took "
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4"
+   },
+   "out": "took 50\n"
+  },
+  {
+   "line": 6,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 7,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "4",
+    "top": "40"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 8,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{40, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 9,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 10,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 11,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 12,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 13,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "1",
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 15,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "2",
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 18,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "2",
+    "a": "{10, 20, 30, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 19,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "child": "2",
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "0"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 10,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "2"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 21,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "2"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 22,
+   "fn": "remove_top",
+   "depth": 1,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3",
+    "top": "40",
+    "i": "2"
+   },
+   "out": "took 50\ntook "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3"
+   },
+   "out": "took 50\ntook 40\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3"
+   },
+   "out": "took 50\ntook 40\ntop is now 30\n"
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{30, 20, 10, 10, 20}",
+    "n": "3"
+   },
+   "out": "took 50\ntook 40\ntop is now 30\n"
+  }
+ ],
+ "truncated": false,
+ "output": "took 50\ntook 40\ntop is now 30\n"
+}

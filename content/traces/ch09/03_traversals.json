@@ -1,0 +1,1301 @@
+{
+ "file": "03_traversals.cpp",
+ "steps": [
+  {
+   "line": 43,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 44,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "preorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "preorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 19,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 20,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 19,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 20,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 21,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 21,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 19,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 "
+  },
+  {
+   "line": 20,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 21,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 21,
+   "fn": "preorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 19,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 "
+  },
+  {
+   "line": 20,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 21,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 16,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 17,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 22,
+   "fn": "preorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 45,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 "
+  },
+  {
+   "line": 46,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 28,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 28,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 28,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 29,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n"
+  },
+  {
+   "line": 30,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 29,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 "
+  },
+  {
+   "line": 30,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 28,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 29,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 "
+  },
+  {
+   "line": 30,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 29,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 "
+  },
+  {
+   "line": 30,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 28,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 29,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 "
+  },
+  {
+   "line": 30,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 25,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 26,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 31,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 47,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 "
+  },
+  {
+   "line": 48,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 37,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 37,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 37,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 38,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 39,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n"
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 38,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 37,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 38,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 39,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 "
+  },
+  {
+   "line": 39,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 38,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 37,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 38,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 35,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 39,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 "
+  },
+  {
+   "line": 39,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 "
+  },
+  {
+   "line": 40,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 50 "
+  },
+  {
+   "line": 49,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 50 "
+  },
+  {
+   "line": 50,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 50 \n"
+  },
+  {
+   "line": 51,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 50 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "50 30 20 40 70 \n20 30 40 50 70 \n20 40 30 70 50 \n"
+}

@@ -1,0 +1,821 @@
+{
+ "file": "10_priority_queue.cpp",
+ "steps": [
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5",
+    "best": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 9, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "5"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 6,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "0"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "0"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "0"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "0"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 9,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "0"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "2"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "2"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 9,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "2"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "3"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 12,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "3"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 13,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4",
+    "best": "3"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "4"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 6,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "0"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "0"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "0"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "0"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 9,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "0"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "2"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 12,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "2"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 13,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3",
+    "best": "2"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "3"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 6,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2",
+    "best": "0"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 8,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2",
+    "best": "0"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2",
+    "best": "0"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 12,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2",
+    "best": "0"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 13,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2",
+    "best": "0"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{2, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "2"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 6,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 7,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1",
+    "best": "0"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 12,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1",
+    "best": "0"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 13,
+   "fn": "most_urgent",
+   "depth": 1,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1",
+    "best": "0"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 1 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "1"
+   },
+   "out": "9 7 4 2 1 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "0"
+   },
+   "out": "9 7 4 2 1 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "0"
+   },
+   "out": "9 7 4 2 1 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "0"
+   },
+   "out": "9 7 4 2 1 \n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "urgency": "{1, 1, 4, 7, 1}",
+    "n": "0"
+   },
+   "out": "9 7 4 2 1 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "9 7 4 2 1 \n"
+}

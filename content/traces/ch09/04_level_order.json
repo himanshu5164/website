@@ -1,0 +1,639 @@
+{
+ "file": "04_level_order.cpp",
+ "steps": [
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{-, -, -, -, -, -, -, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{-, -, -, -, -, -, -, -}",
+    "front": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{-, -, -, -, -, -, -, -}",
+    "front": "0",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, -, -, -, -, -, -, -}",
+    "front": "0",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, -, -, -, -, -, -, -}",
+    "front": "0",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, -, -, -, -, -, -, -}",
+    "front": "1",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, -, -, -, -, -, -, -}",
+    "front": "1",
+    "rear": "1"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, -, -, -, -, -, -, -}",
+    "front": "1",
+    "rear": "1"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, -, -, -, -, -, -}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, -, -, -, -, -, -}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, -, -, -, -, -}",
+    "front": "1",
+    "rear": "3"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, -, -, -, -, -}",
+    "front": "1",
+    "rear": "3"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, -, -, -, -, -}",
+    "front": "2",
+    "rear": "3"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, -, -, -, -, -}",
+    "front": "2",
+    "rear": "3"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, -, -, -, -, -}",
+    "front": "2",
+    "rear": "3"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, -, -, -, -}",
+    "front": "2",
+    "rear": "4"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, -, -, -, -}",
+    "front": "2",
+    "rear": "4"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "2",
+    "rear": "5"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "2",
+    "rear": "5"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"70\", null, [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "3",
+    "rear": "5"
+   },
+   "out": "50 30 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"70\", null, [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "3",
+    "rear": "5"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"70\", null, [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "3",
+    "rear": "5"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"70\", null, [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, -, -, -}",
+    "front": "3",
+    "rear": "5"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "3",
+    "rear": "6"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "3",
+    "rear": "6"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"20\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "4",
+    "rear": "6"
+   },
+   "out": "50 30 70 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"20\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "4",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"20\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "4",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "4",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "4",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"40\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "5",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"40\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "5",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"40\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "5",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "5",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "5",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"80\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"80\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "tree[\"80\", null, null]",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 "
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 "
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 \n"
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "q": "{50, 30, 70, 20, 40, 80, -, -}",
+    "front": "6",
+    "rear": "6"
+   },
+   "out": "50 30 70 20 40 80 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "50 30 70 20 40 80 \n"
+}

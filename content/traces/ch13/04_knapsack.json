@@ -1,0 +1,497 @@
+{
+ "file": "04_knapsack.cpp",
+ "steps": [
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "5",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "3",
+    "room": "5",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "4",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "3",
+    "room": "4",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 0, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "3",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "3",
+    "room": "3",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 0, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "2",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "3",
+    "room": "2",
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 0, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "5",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "7",
+    "room": "5",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "4",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "4",
+    "room": "4",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 3, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "3",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "4",
+    "room": "3",
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 3, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "5",
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "6",
+    "room": "5",
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "room": "4",
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "with_item": "6",
+    "room": "4",
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 4, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 6, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 6, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 6, 7}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 6, 7}"
+   },
+   "out": "best value: 7\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "weight": "{2, 3, 4}",
+    "value": "{3, 4, 6}",
+    "best": "{0, 0, 3, 4, 6, 7}"
+   },
+   "out": "best value: 7\n"
+  }
+ ],
+ "truncated": false,
+ "output": "best value: 7\n"
+}

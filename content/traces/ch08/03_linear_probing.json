@@ -1,0 +1,652 @@
+{
+ "file": "03_linear_probing.cpp",
+ "steps": [
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{-1, -1, -1, -1, -1, -1, -1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, -1, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, -1, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "50",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, -1, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "50",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "50",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{-1, 50, -1, -1, -1, -1, -1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "700"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "700",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-1, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "700",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "700",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, -1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "76"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "76",
+    "i": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, -1}",
+    "size": "7",
+    "key": "76",
+    "i": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "76",
+    "i": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, -1, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, -1, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "92",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "1"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 16,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "1"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 19,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "1"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 16,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 17,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 22,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "85",
+    "i": "2"
+   },
+   "out": "85 is in box "
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}"
+   },
+   "out": "85 is in box 2\n"
+  },
+  {
+   "line": 14,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "1"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 16,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "1"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 19,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "1"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "2"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 16,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "2"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 19,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "2"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "3"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 16,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "3"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 19,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "3"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 15,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "4"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 21,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "4"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 22,
+   "fn": "find",
+   "depth": 1,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}",
+    "size": "7",
+    "key": "99",
+    "i": "4"
+   },
+   "out": "85 is in box 2\n99 is in box "
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}"
+   },
+   "out": "85 is in box 2\n99 is in box -1\n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{700, 50, 85, 92, -1, -1, 76}"
+   },
+   "out": "85 is in box 2\n99 is in box -1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "85 is in box 2\n99 is in box -1\n"
+}

@@ -1,0 +1,320 @@
+{
+  "ch04/01_countdown.cpp": {
+    "idea": {
+      "en": [
+        "To count down from n: print n, then count down from n - 1.",
+        "That second part is the same job, one smaller, so the function calls itself.",
+        "At 0 there is nothing left to count: print Liftoff! and stop. That stop is the base case."
+      ],
+      "hinglish": [
+        "n se countdown: n print karo, phir n - 1 se countdown karo.",
+        "Woh doosra hissa wahi kaam hai, ek chhota, isliye function khud ko call karta hai.",
+        "0 pe ginne ko kuch nahi bacha: Liftoff! print karo aur ruko. Yahi base case hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Base case check: is n ({n}) zero yet?",
+        "hinglish": "Base case check: kya n ({n}) zero ho gaya?"
+      },
+      "7": {
+        "en": "n is 0: print Liftoff!",
+        "hinglish": "n 0 hai: Liftoff! print karo."
+      },
+      "8": {
+        "en": "Stop here. No more calls.",
+        "hinglish": "Yahin ruko. Aur calls nahi."
+      },
+      "10": {
+        "en": "Print {n}.",
+        "hinglish": "{n} print karo."
+      },
+      "11": {
+        "en": "Same job, one smaller: call countdown({n} - 1). This call waits until it finishes.",
+        "hinglish": "Wahi kaam, ek chhota: countdown({n} - 1) call karo. Yeh call uske khatam hone tak rukti hai."
+      },
+      "15": {
+        "en": "Start the countdown from 3.",
+        "hinglish": "3 se countdown shuru."
+      }
+    }
+  },
+  "ch04/02_factorial.cpp": {
+    "idea": {
+      "en": [
+        "n! = n × (n - 1)!, so factorial(n) can ask factorial(n - 1) for the smaller answer.",
+        "Each call waits while the smaller call works it out.",
+        "factorial(1) knows its answer straight away: 1. That is the base case.",
+        "Then the answers come back up: each waiting call multiplies by its own n and returns."
+      ],
+      "hinglish": [
+        "n! = n × (n - 1)!, isliye factorial(n), factorial(n - 1) se chhota answer maang sakta hai.",
+        "Har call rukti hai jab tak chhoti call answer nikaal rahi hai.",
+        "factorial(1) ko answer turant pata hai: 1. Yahi base case hai.",
+        "Phir answers upar wapas aate hain: har rukhi hui call apne n se multiply karke return karti hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Is n ({n}) small enough to answer directly?",
+        "hinglish": "Kya n ({n}) itna chhota hai ki seedha answer de sakein?"
+      },
+      "7": {
+        "en": "Base case: factorial({n}) is 1.",
+        "hinglish": "Base case: factorial({n}) 1 hai."
+      },
+      "9": {
+        "en": "Ask for factorial({n} - 1) and wait. A new call goes on top of the stack.",
+        "hinglish": "factorial({n} - 1) maango aur ruko. Nayi call stack ke upar aati hai."
+      },
+      "10": {
+        "en": "The smaller answer came back: {smaller}. Return {n} × {smaller}.",
+        "hinglish": "Chhota answer wapas aaya: {smaller}. {n} × {smaller} return karo.",
+        "print": {
+          "en": "The smaller answer came back. Multiply it by n and return.",
+          "hinglish": "Chhota answer wapas aaya. Use n se guna karke lautao."
+        }
+      },
+      "14": {
+        "en": "Print factorial(4).",
+        "hinglish": "factorial(4) print karo."
+      },
+      "15": {
+        "en": "Print factorial(10).",
+        "hinglish": "factorial(10) print karo."
+      },
+      "16": {
+        "en": "Print factorial(20), which only fits because the type is long long.",
+        "hinglish": "factorial(20) print karo, jo sirf long long hone ki wajah se fit hota hai."
+      }
+    }
+  },
+  "ch04/03_sum_array.cpp": {
+    "idea": {
+      "en": [
+        "The sum of n boxes = the sum of the first n - 1 boxes + the last box.",
+        "So sum(a, n) asks sum(a, n - 1) for the smaller sum and adds a[n - 1].",
+        "With 0 boxes the sum is 0. That is the base case."
+      ],
+      "hinglish": [
+        "n dabbon ka sum = pehle n - 1 dabbon ka sum + aakhri dabba.",
+        "Isliye sum(a, n), sum(a, n - 1) se chhota sum maangta hai aur a[n - 1] jodta hai.",
+        "0 dabbe hon toh sum 0 hai. Yahi base case hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Any boxes left? n = {n}.",
+        "hinglish": "Koi dabba bacha? n = {n}.",
+        "print": {
+          "en": "Are there any boxes left, that is, is n more than 0?",
+          "hinglish": "Kya koi dabba bacha hai, yaani n 0 se bada hai?"
+        }
+      },
+      "8": {
+        "en": "No boxes: the sum is 0.",
+        "hinglish": "Koi dabba nahi: sum 0 hai."
+      },
+      "10": {
+        "en": "Sum of the first {n} - 1 boxes, plus the last one, a[{n} - 1].",
+        "hinglish": "Pehle {n} - 1 dabbon ka sum, plus aakhri, a[{n} - 1]."
+      },
+      "14": {
+        "en": "Five marks in a plain array.",
+        "hinglish": "Ek normal array mein paanch marks."
+      },
+      "15": {
+        "en": "Print the sum of all 5 boxes.",
+        "hinglish": "Saare 5 dabbon ka sum print karo."
+      }
+    }
+  },
+  "ch04/04_power.cpp": {
+    "idea": {
+      "en": [
+        "a^b = a^(b/2) × a^(b/2), with one extra a when b is odd.",
+        "So work out a^(b/2) once, by calling power with half the exponent, and square it.",
+        "b halves on every call, so it reaches 0 after about log₂ b calls: O(log b)."
+      ],
+      "hinglish": [
+        "a^b = a^(b/2) × a^(b/2), aur b odd ho toh ek extra a.",
+        "Toh a^(b/2) ek baar nikaalo, aadhe exponent ke saath power call karke, aur uska square karo.",
+        "Har call pe b aadha hota hai, isliye lagbhag log₂ b calls mein 0 pe pahunchta hai: O(log b)."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Count this call.",
+        "hinglish": "Is call ko gino."
+      },
+      "9": {
+        "en": "Base case check: is b ({b}) zero?",
+        "hinglish": "Base case check: kya b ({b}) zero hai?"
+      },
+      "10": {
+        "en": "{a} to the power 0 is 1.",
+        "hinglish": "{a} ki power 0 = 1."
+      },
+      "12": {
+        "en": "Call power({a}, {b} / 2) and wait for the half answer.",
+        "hinglish": "power({a}, {b} / 2) call karo aur aadhe answer ka intezaar karo."
+      },
+      "13": {
+        "en": "half = {half}. Is b ({b}) even?",
+        "hinglish": "half = {half}. Kya b ({b}) even hai?",
+        "print": {
+          "en": "The half answer is now in half. Is b even?",
+          "hinglish": "Aadha answer ab half mein hai. Kya b even hai?"
+        }
+      },
+      "14": {
+        "en": "Even: return {half} × {half}.",
+        "hinglish": "Even: {half} × {half} return karo."
+      },
+      "16": {
+        "en": "Odd: return {half} × {half} × {a}.",
+        "hinglish": "Odd: {half} × {half} × {a} return karo."
+      },
+      "21": {
+        "en": "2 to the power 10.",
+        "hinglish": "2 ki power 10."
+      },
+      "22": {
+        "en": "Reset the call counter.",
+        "hinglish": "Call counter wapas 0."
+      },
+      "23": {
+        "en": "3 to the power 13.",
+        "hinglish": "3 ki power 13."
+      },
+      "24": {
+        "en": "Reset the call counter.",
+        "hinglish": "Call counter wapas 0."
+      },
+      "25": {
+        "en": "2 to the power 62: still only a handful of calls.",
+        "hinglish": "2 ki power 62: phir bhi bas kuch calls."
+      }
+    }
+  },
+  "ch04/05_fibonacci.cpp": {
+    "idea": {
+      "en": [
+        "Each Fibonacci number is the sum of the two before it: fib(n) = fib(n - 1) + fib(n - 2).",
+        "Written directly as recursion, every call makes two more calls.",
+        "The same small values get worked out again and again, so the number of calls roughly doubles each time n grows by 1."
+      ],
+      "hinglish": [
+        "Har Fibonacci number pichhle do ka sum hai: fib(n) = fib(n - 1) + fib(n - 2).",
+        "Seedha recursion mein likho toh har call do aur calls banati hai.",
+        "Wahi chhoti values baar baar nikaali jaati hain, isliye n mein 1 badhne pe calls lagbhag double ho jaati hain."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Count this call of fib({n}).",
+        "hinglish": "fib({n}) ki is call ko gino."
+      },
+      "9": {
+        "en": "Is n ({n}) 0 or 1?",
+        "hinglish": "Kya n ({n}) 0 ya 1 hai?"
+      },
+      "10": {
+        "en": "Base case: fib({n}) is {n}.",
+        "hinglish": "Base case: fib({n}) = {n}."
+      },
+      "12": {
+        "en": "Two calls: fib({n} - 1), then fib({n} - 2). Add them.",
+        "hinglish": "Do calls: fib({n} - 1), phir fib({n} - 2). Dono jodo."
+      },
+      "16": {
+        "en": "Try n = 1, 2, 3, 4, 5.",
+        "hinglish": "n = 1, 2, 3, 4, 5 try karo."
+      },
+      "17": {
+        "en": "Reset the call counter.",
+        "hinglish": "Call counter wapas 0."
+      },
+      "18": {
+        "en": "Work out fib({n}) the slow way.",
+        "hinglish": "fib({n}) slow tareeke se nikaalo."
+      },
+      "19": {
+        "en": "Print fib({n}) = {answer} and how many calls it took.",
+        "hinglish": "fib({n}) = {answer} aur kitni calls lagi, print karo.",
+        "print": {
+          "en": "Print the Fibonacci number and how many calls it took.",
+          "hinglish": "Fibonacci number aur kitni calls lagi, print karo."
+        }
+      }
+    }
+  },
+  "ch04/06_palindrome_rec.cpp": {
+    "idea": {
+      "en": [
+        "A word is a palindrome if its first and last letters match and the part inside is a palindrome too.",
+        "So check the outer pair, then call the same function on the inside: i + 1 to j - 1.",
+        "When 0 or 1 letters are left (i >= j), it is a palindrome. That is the base case."
+      ],
+      "hinglish": [
+        "Word palindrome hai agar pehla aur aakhri letter match karein aur andar wala hissa bhi palindrome ho.",
+        "Toh bahar ki jodi check karo, phir andar pe wahi function call karo: i + 1 se j - 1.",
+        "Jab 0 ya 1 letter bache (i >= j), toh palindrome hai. Yahi base case hai."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Base case check: i = {i}, j = {j}. Have they met?",
+        "hinglish": "Base case check: i = {i}, j = {j}. Kya mil gaye?",
+        "print": {
+          "en": "Base case check: have i and j met?",
+          "hinglish": "Base case check: kya i aur j mil gaye?"
+        }
+      },
+      "9": {
+        "en": "Nothing left to compare: palindrome.",
+        "hinglish": "Compare karne ko kuch nahi bacha: palindrome."
+      },
+      "11": {
+        "en": "Does s[{i}] ({s[i]}) match s[{j}] ({s[j]})?",
+        "hinglish": "Kya s[{i}] ({s[i]}) aur s[{j}] ({s[j]}) match karte hain?"
+      },
+      "12": {
+        "en": "They differ: not a palindrome.",
+        "hinglish": "Alag hain: palindrome nahi."
+      },
+      "14": {
+        "en": "Outer pair matched. Check the inside: is_pal(s, {i} + 1, {j} - 1).",
+        "hinglish": "Bahar ki jodi match hui. Andar check karo: is_pal(s, {i} + 1, {j} - 1)."
+      },
+      "18": {
+        "en": "Three words to check.",
+        "hinglish": "Check karne ke liye teen words."
+      },
+      "19": {
+        "en": "Go through the 3 words: k = 0, 1, 2.",
+        "hinglish": "3 words pe chalo: k = 0, 1, 2."
+      },
+      "20": {
+        "en": "Take words[{k}] ({words[k]}).",
+        "hinglish": "words[{k}] ({words[k]}) lo."
+      },
+      "21": {
+        "en": "last = the index of the last letter of {w}.",
+        "hinglish": "last = {w} ke aakhri letter ka index."
+      },
+      "22": {
+        "en": "Check all of {w}: from index 0 to {last}.",
+        "hinglish": "Poora {w} check karo: index 0 se {last} tak."
+      },
+      "23": {
+        "en": "{w} is a palindrome.",
+        "hinglish": "{w} palindrome hai."
+      },
+      "25": {
+        "en": "{w} is not a palindrome.",
+        "hinglish": "{w} palindrome nahi hai."
+      }
+    }
+  }
+}

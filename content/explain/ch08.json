@@ -1,0 +1,464 @@
+{
+  "ch08/01_hash_function.cpp": {
+    "idea": {
+      "en": [
+        "A hash function turns a key into a box number.",
+        "Here the box is the remainder after dividing by the table size.",
+        "The answer is always between 0 and size - 1.",
+        "Two keys can get the same box: that is a collision."
+      ],
+      "hinglish": [
+        "Hash function key ko dabba number mein badalta hai.",
+        "Yahan dabba table size se bhaag dene ka remainder hai.",
+        "Answer hamesha 0 se size - 1 ke beech hota hai.",
+        "Do keys ko same dabba mil sakta hai: yahi collision hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The remainder of {key} divided by {size}.",
+        "hinglish": "{key} ko {size} se bhaag dene ka remainder."
+      },
+      "10": {
+        "en": "Five keys.",
+        "hinglish": "Paanch keys."
+      },
+      "11": {
+        "en": "Take each key.",
+        "hinglish": "Har key lo."
+      },
+      "12": {
+        "en": "Work out the box for keys[{i}] ({keys[i]}).",
+        "hinglish": "keys[{i}] ({keys[i]}) ka dabba nikalo."
+      },
+      "14": {
+        "en": "Done. Keys 25 and 18 got the same box.",
+        "hinglish": "Ho gaya. Keys 25 aur 18 ko ek hi dabba mila."
+      }
+    }
+  },
+  "ch08/02_chaining.cpp": {
+    "idea": {
+      "en": [
+        "Each box of the table holds the head of a linked list.",
+        "To insert, add the key at the front of its box.",
+        "To search, walk only the list in that one box.",
+        "Colliding keys simply share a list."
+      ],
+      "hinglish": [
+        "Table ka har dabba ek linked list ka head rakhta hai.",
+        "Insert ke liye key ko uske dabbe ke aage jodo.",
+        "Search ke liye sirf usi dabbe ki list pe chalo.",
+        "Takrane wali keys bas ek list share karti hain."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "The box for key ({key}) is its remainder by 5.",
+        "hinglish": "Key ({key}) ka dabba 5 se remainder hai."
+      },
+      "12": {
+        "en": "Put a new node in front of box {i}.",
+        "hinglish": "Dabbe {i} ke aage naya node lagao."
+      },
+      "16": {
+        "en": "Start at the list of the one box where the key can be.",
+        "hinglish": "Us ek dabbe ki list se shuru karo jahan key ho sakti hai."
+      },
+      "17": {
+        "en": "Is there a node left?",
+        "hinglish": "Kya node bacha hai?"
+      },
+      "18": {
+        "en": "Is this the key ({key})?",
+        "hinglish": "Kya yeh key ({key}) hai?"
+      },
+      "19": {
+        "en": "Found it.",
+        "hinglish": "Mil gayi."
+      },
+      "21": {
+        "en": "Move along the list.",
+        "hinglish": "List mein aage badho."
+      },
+      "23": {
+        "en": "The list ended: not in the table.",
+        "hinglish": "List khatam: table mein nahi."
+      },
+      "27": {
+        "en": "Five empty boxes.",
+        "hinglish": "Paanch khali dabbe."
+      },
+      "28": {
+        "en": "Insert 12.",
+        "hinglish": "12 daalo."
+      },
+      "29": {
+        "en": "Insert 7. It collides with 12.",
+        "hinglish": "7 daalo. Yeh 12 se takrati hai."
+      },
+      "30": {
+        "en": "Insert 25.",
+        "hinglish": "25 daalo."
+      },
+      "31": {
+        "en": "Insert 3.",
+        "hinglish": "3 daalo."
+      },
+      "32": {
+        "en": "Insert 18. It collides with 3.",
+        "hinglish": "18 daalo. Yeh 3 se takrati hai."
+      },
+      "33": {
+        "en": "Search for 7. 1 means found.",
+        "hinglish": "7 dhoondho. 1 matlab mil gayi."
+      },
+      "34": {
+        "en": "Search for 8. 0 means not found.",
+        "hinglish": "8 dhoondho. 0 matlab nahi mili."
+      },
+      "35": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch08/03_linear_probing.cpp": {
+    "idea": {
+      "en": [
+        "All keys live inside the table itself.",
+        "If the box is taken, try the next one, wrapping round.",
+        "To search, follow the same path until you find the key or an empty box.",
+        "This works only while the table has an empty box."
+      ],
+      "hinglish": [
+        "Saari keys table ke andar hi rehti hain.",
+        "Dabba bhara ho toh agla try karo, ghoom ke wapas.",
+        "Search mein wahi raasta chalo jab tak key ya khali dabba mile.",
+        "Yeh tabhi chalta hai jab table mein khali dabba ho."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The home box of key ({key}).",
+        "hinglish": "Key ({key}) ka apna dabba."
+      },
+      "7": {
+        "en": "Is box {i} taken?",
+        "hinglish": "Kya dabba {i} bhara hai?"
+      },
+      "8": {
+        "en": "Try the next box.",
+        "hinglish": "Agla dabba try karo."
+      },
+      "10": {
+        "en": "Box {i} is free: put {key} there.",
+        "hinglish": "Dabba {i} khali hai: {key} wahan rakho."
+      },
+      "14": {
+        "en": "Start the search at the home box of {key}.",
+        "hinglish": "{key} ke apne dabbe se search shuru karo."
+      },
+      "15": {
+        "en": "Is box {i} filled?",
+        "hinglish": "Kya dabba {i} bhara hai?"
+      },
+      "16": {
+        "en": "Is table[{i}] ({table[i]}) the key {key}?",
+        "hinglish": "Kya table[{i}] ({table[i]}), key {key} hai?"
+      },
+      "17": {
+        "en": "Found in box {i}.",
+        "hinglish": "Dabbe {i} mein mili."
+      },
+      "19": {
+        "en": "Probe the next box.",
+        "hinglish": "Agla dabba dekho."
+      },
+      "21": {
+        "en": "An empty box: the key was never stored.",
+        "hinglish": "Khali dabba: key kabhi rakhi hi nahi gayi."
+      },
+      "25": {
+        "en": "Seven empty boxes, marked -1.",
+        "hinglish": "Saat khali dabbe, -1 se nishaan."
+      },
+      "26": {
+        "en": "Insert 50.",
+        "hinglish": "50 daalo."
+      },
+      "27": {
+        "en": "Insert 700.",
+        "hinglish": "700 daalo."
+      },
+      "28": {
+        "en": "Insert 76.",
+        "hinglish": "76 daalo."
+      },
+      "29": {
+        "en": "Insert 85. Its box is taken, so it moves on.",
+        "hinglish": "85 daalo. Uska dabba bhara hai, toh aage jaati hai."
+      },
+      "30": {
+        "en": "Insert 92. It has to step past two boxes.",
+        "hinglish": "92 daalo. Ise do dabbe aage jaana padta hai."
+      },
+      "31": {
+        "en": "Find 85.",
+        "hinglish": "85 dhoondho."
+      },
+      "32": {
+        "en": "Find 99, which is not there.",
+        "hinglish": "99 dhoondho, jo hai hi nahi."
+      },
+      "33": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch08/04_count_votes.cpp": {
+    "idea": {
+      "en": [
+        "unordered_map stores a value for each key.",
+        "Here the key is a name and the value is its vote count.",
+        "Adding one to a missing name creates it with 0 first.",
+        "Each lookup takes O(1) time on average."
+      ],
+      "hinglish": [
+        "unordered_map har key ke liye ek value rakhta hai.",
+        "Yahan key naam hai aur value uske votes ki ginti.",
+        "Naam na ho aur 1 jodo, toh pehle 0 se banta hai.",
+        "Har lookup average mein O(1) time leta hai."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Six votes.",
+        "hinglish": "Chhe votes."
+      },
+      "9": {
+        "en": "A map from name to number of votes.",
+        "hinglish": "Naam se votes ki ginti ka map."
+      },
+      "10": {
+        "en": "Read each vote.",
+        "hinglish": "Har vote padho."
+      },
+      "11": {
+        "en": "Add one vote for ballot[{i}] ({ballot[i]}).",
+        "hinglish": "ballot[{i}] ({ballot[i]}) ko ek vote jodo."
+      },
+      "13": {
+        "en": "Guess that the first name wins.",
+        "hinglish": "Maano pehla naam jeet raha hai."
+      },
+      "14": {
+        "en": "Check the other votes.",
+        "hinglish": "Baaki votes check karo."
+      },
+      "15": {
+        "en": "Does ballot[{i}] ({ballot[i]}) have more votes than the winner so far?",
+        "hinglish": "Kya ballot[{i}] ({ballot[i]}) ke votes ab tak ke winner se zyaada hain?"
+      },
+      "16": {
+        "en": "Remember the new leader.",
+        "hinglish": "Naya leader yaad rakho."
+      },
+      "19": {
+        "en": "How many different names?",
+        "hinglish": "Kitne alag naam?"
+      },
+      "20": {
+        "en": "Print the winner.",
+        "hinglish": "Winner print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch08/05_pair_sum.cpp": {
+    "idea": {
+      "en": [
+        "For each value, the partner you need is target minus that value.",
+        "Look for the partner among the values already seen.",
+        "A hash map answers that question at once.",
+        "One pass: O(n) instead of O(n²)."
+      ],
+      "hinglish": [
+        "Har value ke liye zaroori saathi target minus woh value hai.",
+        "Saathi ko pehle dekhi values mein dhoondho.",
+        "Hash map yeh sawaal turant hal karta hai.",
+        "Ek pass: O(n²) ki jagah O(n)."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Five numbers.",
+        "hinglish": "Paanch numbers."
+      },
+      "8": {
+        "en": "We want two that add to 9.",
+        "hinglish": "Do chahiye jinka jod 9 ho."
+      },
+      "9": {
+        "en": "Remember each value and where it was.",
+        "hinglish": "Har value aur uski jagah yaad rakho."
+      },
+      "10": {
+        "en": "Walk the array once.",
+        "hinglish": "Array pe ek baar chalo."
+      },
+      "11": {
+        "en": "The partner of a[{i}] ({a[i]}) is target minus it.",
+        "hinglish": "a[{i}] ({a[i]}) ka saathi target minus woh hai."
+      },
+      "12": {
+        "en": "Have we seen {need} before?",
+        "hinglish": "Kya {need} pehle dekha hai?"
+      },
+      "13": {
+        "en": "Yes: print both boxes.",
+        "hinglish": "Haan: dono dabbe print karo."
+      },
+      "14": {
+        "en": "One pair is enough.",
+        "hinglish": "Ek jodi kaafi hai."
+      },
+      "16": {
+        "en": "Remember a[{i}] ({a[i]}) for later.",
+        "hinglish": "a[{i}] ({a[i]}) baad ke liye yaad rakho."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch08/06_sparse_index.cpp": {
+    "idea": {
+      "en": [
+        "The records are sorted by roll number.",
+        "The index keeps only the first roll number of each block.",
+        "Search the small index to pick the block.",
+        "Then look through that one block."
+      ],
+      "hinglish": [
+        "Records roll number se sorted hain.",
+        "Index har block ka sirf pehla roll number rakhta hai.",
+        "Chhote index mein dhoondh ke block chuno.",
+        "Phir sirf usi block mein dekho."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Twelve records, sorted.",
+        "hinglish": "Barah records, sorted."
+      },
+      "7": {
+        "en": "An index with one entry per block.",
+        "hinglish": "Har block ke liye ek entry wala index."
+      },
+      "8": {
+        "en": "Go through the four blocks.",
+        "hinglish": "Chaaron blocks pe chalo."
+      },
+      "9": {
+        "en": "Note the first roll number of block {b}.",
+        "hinglish": "Block {b} ka pehla roll number likho."
+      },
+      "11": {
+        "en": "We want roll number 34.",
+        "hinglish": "Humein roll number 34 chahiye."
+      },
+      "12": {
+        "en": "Start at block 0.",
+        "hinglish": "Block 0 se shuru."
+      },
+      "13": {
+        "en": "Does the next block also start at or below {target}?",
+        "hinglish": "Kya agla block bhi {target} ya usse kam se shuru hota hai?"
+      },
+      "14": {
+        "en": "Move to the next block.",
+        "hinglish": "Agle block pe jao."
+      },
+      "16": {
+        "en": "Search only the 3 records of block {block}.",
+        "hinglish": "Sirf block {block} ke 3 records dekho."
+      },
+      "17": {
+        "en": "Is roll[{i}] ({roll[i]}) the target?",
+        "hinglish": "Kya roll[{i}] ({roll[i]}) target hai?"
+      },
+      "18": {
+        "en": "Found: print its position.",
+        "hinglish": "Mil gaya: position print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch08/07_sequential_search.cpp": {
+    "idea": {
+      "en": [
+        "Check the boxes in order from the left, the sorted list from smallest to biggest.",
+        "If a box holds the target, return its index.",
+        "If a box holds a bigger value, stop and return -1: the list is sorted, so the target cannot come later.",
+        "If you reach the end, return -1."
+      ],
+      "hinglish": [
+        "Left se dabbe order mein check karo, sorted list chhote se bade tak.",
+        "Agar dabbe mein target hai, uska index return karo.",
+        "Agar dabbe mein bada value hai, ruko aur -1 return karo: list sorted hai, toh target aage nahi aa sakta.",
+        "End tak pahunch gaye, toh -1 return karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Go through the boxes: i = 0, 1, 2 ... up to n - 1 (n = {n}).",
+        "hinglish": "Dabbon pe chalo: i = 0, 1, 2 ... n - 1 tak (n = {n}).",
+        "print": {
+          "en": "Go through the boxes from i = 0 up to n - 1.",
+          "hinglish": "Dabbon pe i = 0 se n - 1 tak chalo."
+        }
+      },
+      "9": {
+        "en": "Is a[{i}] ({a[i]}) equal to {target}?",
+        "hinglish": "Kya a[{i}] ({a[i]}) barabar hai {target} ke?"
+      },
+      "10": {
+        "en": "Found {target} at index {i}.",
+        "hinglish": "{target} index {i} pe mil gaya."
+      },
+      "12": {
+        "en": "Is a[{i}] ({a[i]}) bigger than {target}?",
+        "hinglish": "Kya a[{i}] ({a[i]}), {target} se bada hai?"
+      },
+      "13": {
+        "en": "{a[i]} is bigger than {target} and the list is sorted: stop, return -1.",
+        "hinglish": "{a[i]}, {target} se bada hai aur list sorted hai: ruko, -1 return karo.",
+        "print": {
+          "en": "A bigger value means the target cannot come later: stop, return -1.",
+          "hinglish": "Bada value matlab target aage nahi aa sakta: ruko, -1 return karo."
+        }
+      },
+      "16": {
+        "en": "Checked every box: {target} is not here, return -1.",
+        "hinglish": "Har dabba dekh liya: {target} nahi hai, -1 return karo."
+      },
+      "21": {
+        "en": "Search for 23.",
+        "hinglish": "23 dhoondo."
+      },
+      "22": {
+        "en": "Search for 20: it is not there, and the search stops early.",
+        "hinglish": "20 dhoondo: woh nahi hai, aur search jaldi ruk jaati hai."
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p11_degrees",
+    "chapter": 11,
+    "level": "easy",
+    "title": {
+      "en": "Count the roads",
+      "hinglish": "Roads gino"
+    },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Then m lines \"a b\": a two-way road between cities a and b (numbered 1 to n). Print the number of roads at every city.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Phir m lines \"a b\": cities a aur b (1 se n) ke beech do-tarfa road. Har city ki roads ki ginti print karo."
+    },
+    "plain": {
+      "en": "How many friends does each person have?",
+      "hinglish": "Har insaan ke kitne dost hain?"
+    },
+    "examples": [
+      {
+        "input": "3 2\n1 2\n1 3\n",
+        "output": "2 1 1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 2\n1 2\n1 3\n",
+        "output": "2 1 1\n"
+      },
+      {
+        "input": "2 0\n",
+        "output": "0 0\n"
+      },
+      {
+        "input": "4 3\n1 4\n2 4\n3 4\n",
+        "output": "1 1 1 3\n"
+      },
+      {
+        "input": "1 0\n",
+        "output": "0\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Each road touches two cities.",
+        "hinglish": "Har road do cities ko chhuti hai."
+      },
+      {
+        "en": "Store neighbour lists and print each size.",
+        "hinglish": "Padosi lists rakho aur har ek ka size print karo."
+      },
+      {
+        "en": "adj[a].push_back(b);\nadj[b].push_back(a);\n// later\ncout << adj[v].size() << \" \";",
+        "hinglish": "adj[a].push_back(b);\nadj[b].push_back(a);\n// later\ncout << adj[v].size() << \" \";"
+      }
+    ],
+    "solution": "code/practice/p11_degrees.cpp"
+  },
+  {
+    "id": "p11_reachable",
+    "chapter": 11,
+    "level": "easy",
+    "title": {
+      "en": "Can you get there?",
+      "hinglish": "Kya pahunch sakte ho?"
+    },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Then m lines \"a b\": a two-way road between cities a and b (numbered 1 to n). Then a line \"s t\". Print Yes if t can be reached from s, otherwise No.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Phir m lines \"a b\": cities a aur b (1 se n) ke beech do-tarfa road. Phir \"s t\" line. s se t pahunch sakte ho toh Yes, warna No."
+    },
+    "plain": {
+      "en": "Is there any chain of roads from home to college?",
+      "hinglish": "Ghar se college tak roads ki koi chain hai?"
+    },
+    "examples": [
+      {
+        "input": "4 2\n1 2\n2 3\n1 3\n",
+        "output": "Yes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4 2\n1 2\n2 3\n1 3\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "4 2\n1 2\n3 4\n1 4\n",
+        "output": "No\n"
+      },
+      {
+        "input": "1 0\n1 1\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "3 3\n1 2\n2 3\n3 1\n3 2\n",
+        "output": "Yes\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Explore everything reachable from s.",
+        "hinglish": "s se jahan tak pahunch sakte ho sab dekho."
+      },
+      {
+        "en": "Run DFS or BFS from s and check whether t was seen.",
+        "hinglish": "s se DFS ya BFS chalao aur dekho t seen hua ya nahi."
+      },
+      {
+        "en": "void dfs(int v) {\n    seen[v] = true;\n    for (int u : adj[v]) {\n        if (!seen[u]) {\n            dfs(u);\n        }\n    }\n}",
+        "hinglish": "void dfs(int v) {\n    seen[v] = true;\n    for (int u : adj[v]) {\n        if (!seen[u]) {\n            dfs(u);\n        }\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p11_reachable.cpp"
+  },
+  {
+    "id": "p11_groups",
+    "chapter": 11,
+    "level": "medium",
+    "title": {
+      "en": "Friend circles",
+      "hinglish": "Dost mandali"
+    },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Then m lines \"a b\": a two-way road between cities a and b (numbered 1 to n). Print the number of connected groups.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Phir m lines \"a b\": cities a aur b (1 se n) ke beech do-tarfa road. Jude hue groups ki ginti print karo."
+    },
+    "plain": {
+      "en": "How many separate friend circles are there?",
+      "hinglish": "Kitni alag dost mandaliyan hain?"
+    },
+    "examples": [
+      {
+        "input": "5 2\n1 2\n3 4\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 2\n1 2\n3 4\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3 0\n",
+        "output": "3\n"
+      },
+      {
+        "input": "4 3\n1 2\n2 3\n3 4\n",
+        "output": "1\n"
+      },
+      {
+        "input": "1 0\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "One search finds one whole group.",
+        "hinglish": "Ek search ek poora group dhoondhti hai."
+      },
+      {
+        "en": "Start a new search from every city not seen yet, and count the starts.",
+        "hinglish": "Har unseen city se nayi search shuru karo aur shuruaat gino."
+      },
+      {
+        "en": "for (int v = 1; v <= n; v++) {\n    if (!seen[v]) {\n        groups++;\n        dfs(v);\n    }\n}",
+        "hinglish": "for (int v = 1; v <= n; v++) {\n    if (!seen[v]) {\n        groups++;\n        dfs(v);\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p11_groups.cpp"
+  },
+  {
+    "id": "p11_hops",
+    "chapter": 11,
+    "level": "medium",
+    "title": {
+      "en": "Fewest roads",
+      "hinglish": "Sabse kam roads"
+    },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Then m lines \"a b\": a two-way road between cities a and b (numbered 1 to n). Then a line \"s t\". Print the smallest number of roads from s to t, or -1.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n ≤ 10^5, 0 ≤ m ≤ 10^5). Phir m lines \"a b\": cities a aur b (1 se n) ke beech do-tarfa road. Phir \"s t\" line. s se t tak sabse kam roads ki ginti print karo, ya -1."
+    },
+    "plain": {
+      "en": "What is the fewest number of metro stops between two stations?",
+      "hinglish": "Do stations ke beech sabse kam metro stops kitne?"
+    },
+    "examples": [
+      {
+        "input": "5 5\n1 2\n1 3\n2 4\n3 4\n4 5\n1 5\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 5\n1 2\n1 3\n2 4\n3 4\n4 5\n1 5\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3 1\n1 2\n1 3\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "2 1\n1 2\n2 2\n",
+        "output": "0\n"
+      },
+      {
+        "input": "3 3\n1 2\n2 3\n1 3\n1 3\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which search visits nearer cities first?",
+        "hinglish": "Kaunsi search paas wali cities pehle dekhti hai?"
+      },
+      {
+        "en": "BFS from s. A city reached for the first time is at its shortest distance.",
+        "hinglish": "s se BFS. Pehli baar mili city apni sabse chhoti distance pe hai."
+      },
+      {
+        "en": "for (int u : adj[v]) {\n    if (hops[u] == -1) {\n        hops[u] = hops[v] + 1;\n        q.push(u);\n    }\n}",
+        "hinglish": "for (int u : adj[v]) {\n    if (hops[u] == -1) {\n        hops[u] = hops[v] + 1;\n        q.push(u);\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p11_hops.cpp"
+  },
+  {
+    "id": "p11_shortest",
+    "chapter": 11,
+    "level": "medium",
+    "title": {
+      "en": "Shortest road trip",
+      "hinglish": "Sabse chhota safar"
+    },
+    "statement": {
+      "en": "First line: n and m. Then m lines \"a b w\": a two-way road of length w (1 ≤ w ≤ 10^6). Print the shortest distance from city 1 to city n, or -1.",
+      "hinglish": "Pehli line: n aur m. Phir m lines \"a b w\": w lambai ki do-tarfa road. City 1 se city n tak sabse chhoti distance print karo, ya -1."
+    },
+    "plain": {
+      "en": "A map app finds the shortest route home.",
+      "hinglish": "Map app ghar ka sabse chhota raasta dhoondhta hai."
+    },
+    "examples": [
+      {
+        "input": "3 3\n1 2 4\n1 3 10\n2 3 1\n",
+        "output": "5\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 3\n1 2 4\n1 3 10\n2 3 1\n",
+        "output": "5\n"
+      },
+      {
+        "input": "2 0\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "1 0\n",
+        "output": "0\n"
+      },
+      {
+        "input": "4 4\n1 2 1\n2 4 7\n1 3 2\n3 4 3\n",
+        "output": "5\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Road lengths differ, so plain BFS is not enough.",
+        "hinglish": "Roads ki lambai alag hai, toh saada BFS kaafi nahi."
+      },
+      {
+        "en": "Dijkstra with a min-heap of (distance, city).",
+        "hinglish": "(distance, city) ke min-heap se Dijkstra."
+      },
+      {
+        "en": "q.push({0, 1});\nwhile (!q.empty()) {\n    long long d = q.top().first;\n    int v = q.top().second;\n    q.pop();\n    if (dist[v] != -1) continue;\n    dist[v] = d;\n    for (pair<int, int> road : adj[v]) {\n        if (dist[road.first] == -1) q.push({d + road.second, road.first});\n    }\n}",
+        "hinglish": "q.push({0, 1});\nwhile (!q.empty()) {\n    long long d = q.top().first;\n    int v = q.top().second;\n    q.pop();\n    if (dist[v] != -1) continue;\n    dist[v] = d;\n    for (pair<int, int> road : adj[v]) {\n        if (dist[road.first] == -1) q.push({d + road.second, road.first});\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p11_shortest.cpp"
+  },
+  {
+    "id": "p11_cables",
+    "chapter": 11,
+    "level": "medium",
+    "title": {
+      "en": "Cheapest network",
+      "hinglish": "Sabse sasta network"
+    },
+    "statement": {
+      "en": "First line: n and m. Then m lines \"a b w\": a cable between a and b costing w. All cities can be connected. Print the smallest total cost that connects every city.",
+      "hinglish": "Pehli line: n aur m. Phir m lines \"a b w\": a aur b ke beech w cost ki cable. Saari cities jud sakti hain. Sabko jodne ka sabse kam total cost print karo."
+    },
+    "plain": {
+      "en": "Lay internet cable to every village for the least money.",
+      "hinglish": "Har gaon tak sabse kam paise mein internet cable bichhao."
+    },
+    "examples": [
+      {
+        "input": "4 5\n1 2 4\n1 3 1\n2 3 2\n2 4 5\n3 4 8\n",
+        "output": "8\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4 5\n1 2 4\n1 3 1\n2 3 2\n2 4 5\n3 4 8\n",
+        "output": "8\n"
+      },
+      {
+        "input": "1 0\n",
+        "output": "0\n"
+      },
+      {
+        "input": "2 2\n1 2 9\n1 2 3\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3 3\n1 2 1\n2 3 1\n1 3 1\n",
+        "output": "2\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You need exactly n - 1 cables and no circle.",
+        "hinglish": "Exactly n - 1 cables chahiye aur koi circle nahi."
+      },
+      {
+        "en": "Kruskal: sort by cost and join groups with a boss array.",
+        "hinglish": "Kruskal: cost se sort karo aur boss array se groups jodo."
+      },
+      {
+        "en": "sort(road, road + m, cheaper);\nfor (int e = 0; e < m; e++) {\n    int a = find_boss(road[e].a);\n    int b = find_boss(road[e].b);\n    if (a != b) {\n        boss[a] = b;\n        total += road[e].cost;\n    }\n}",
+        "hinglish": "sort(road, road + m, cheaper);\nfor (int e = 0; e < m; e++) {\n    int a = find_boss(road[e].a);\n    int b = find_boss(road[e].b);\n    if (a != b) {\n        boss[a] = b;\n        total += road[e].cost;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p11_cables.cpp"
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p14_unique",
+    "chapter": 14,
+    "level": "easy",
+    "title": {
+      "en": "Sorted and single",
+      "hinglish": "Sorted aur ek hi baar"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print each different value once, from smallest to largest.",
+      "hinglish": "Pehli line: n. Doosri line: n integers. Har alag value ek baar, chhoti se badi print karo."
+    },
+    "plain": {
+      "en": "Make a clean, sorted guest list with no repeated names.",
+      "hinglish": "Bina dohraaye, sorted guest list banao."
+    },
+    "examples": [
+      {
+        "input": "6\n3 1 3 2 1 3\n",
+        "output": "1 2 3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n3 1 3 2 1 3\n",
+        "output": "1 2 3\n"
+      },
+      {
+        "input": "1\n9\n",
+        "output": "9\n"
+      },
+      {
+        "input": "4\n5 5 5 5\n",
+        "output": "5\n"
+      },
+      {
+        "input": "3\n0 -2 2\n",
+        "output": "-2 0 2\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which container refuses repeats and stays sorted?",
+        "hinglish": "Kaunsa container repeat mana karta hai aur sorted rehta hai?"
+      },
+      {
+        "en": "Insert everything into a set, then walk it.",
+        "hinglish": "Sab set mein daalo, phir uspe chalo."
+      },
+      {
+        "en": "set<int> values;\nvalues.insert(x);\nfor (int v : values) {\n    cout << v << \" \";\n}",
+        "hinglish": "set<int> values;\nvalues.insert(x);\nfor (int v : values) {\n    cout << v << \" \";\n}"
+      }
+    ],
+    "solution": "code/practice/p14_unique.cpp"
+  },
+  {
+    "id": "p14_ranks",
+    "chapter": 14,
+    "level": "medium",
+    "title": {
+      "en": "The result list",
+      "hinglish": "Result list"
+    },
+    "statement": {
+      "en": "First line: n. Then n lines \"name marks\". Print them with higher marks first; equal marks in name order.",
+      "hinglish": "Pehli line: n. Phir n lines \"naam marks\". Zyaada marks pehle; barabar marks naam ke order mein."
+    },
+    "plain": {
+      "en": "Publish the class result with the topper first.",
+      "hinglish": "Topper pehle, class result nikalo."
+    },
+    "examples": [
+      {
+        "input": "3\nravi 72\nasha 91\nmeena 72\n",
+        "output": "asha 91\nmeena 72\nravi 72\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3\nravi 72\nasha 91\nmeena 72\n",
+        "output": "asha 91\nmeena 72\nravi 72\n"
+      },
+      {
+        "input": "1\nz 0\n",
+        "output": "z 0\n"
+      },
+      {
+        "input": "2\nb 5\na 5\n",
+        "output": "a 5\nb 5\n"
+      },
+      {
+        "input": "2\nx 1\ny 2\n",
+        "output": "y 2\nx 1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You need your own rule for which comes first.",
+        "hinglish": "Kaun pehle aaye, iska apna rule chahiye."
+      },
+      {
+        "en": "Write a comparator for pairs and pass it to sort.",
+        "hinglish": "Pairs ke liye comparator likho aur sort ko do."
+      },
+      {
+        "en": "bool ahead(const pair<string, int>& a, const pair<string, int>& b) {\n    if (a.second != b.second) {\n        return a.second > b.second;\n    }\n    return a.first < b.first;\n}",
+        "hinglish": "bool ahead(const pair<string, int>& a, const pair<string, int>& b) {\n    if (a.second != b.second) {\n        return a.second > b.second;\n    }\n    return a.first < b.first;\n}"
+      }
+    ],
+    "solution": "code/practice/p14_ranks.cpp"
+  },
+  {
+    "id": "p14_words",
+    "chapter": 14,
+    "level": "easy",
+    "title": {
+      "en": "Word counter",
+      "hinglish": "Word counter"
+    },
+    "statement": {
+      "en": "First line: n. Second line: n words in small letters. Print each different word and its count, in dictionary order.",
+      "hinglish": "Pehli line: n. Doosri line: chhote letters ke n words. Har alag word aur uski ginti dictionary order mein print karo."
+    },
+    "plain": {
+      "en": "Count the words of a message, listed alphabetically.",
+      "hinglish": "Message ke words gino, alphabet order mein."
+    },
+    "examples": [
+      {
+        "input": "4\nb a b c\n",
+        "output": "a 1\nb 2\nc 1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4\nb a b c\n",
+        "output": "a 1\nb 2\nc 1\n"
+      },
+      {
+        "input": "1\nhi\n",
+        "output": "hi 1\n"
+      },
+      {
+        "input": "3\nz z z\n",
+        "output": "z 3\n"
+      },
+      {
+        "input": "2\nbb b\n",
+        "output": "b 1\nbb 1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You need counts and alphabetical order together.",
+        "hinglish": "Ginti aur alphabet order dono chahiye."
+      },
+      {
+        "en": "A map keeps its keys sorted.",
+        "hinglish": "Map apni keys sorted rakhta hai."
+      },
+      {
+        "en": "times[word]++;\nfor (pair<string, int> p : times) {\n    cout << p.first << \" \" << p.second << \"\\n\";\n}",
+        "hinglish": "times[word]++;\nfor (pair<string, int> p : times) {\n    cout << p.first << \" \" << p.second << \"\\n\";\n}"
+      }
+    ],
+    "solution": "code/practice/p14_words.cpp"
+  },
+  {
+    "id": "p14_not_smaller",
+    "chapter": 14,
+    "level": "medium",
+    "title": {
+      "en": "Next available size",
+      "hinglish": "Agla available size"
+    },
+    "statement": {
+      "en": "First line: n and q. Second line: n integers. Third line: q integers. For each of the q, print the smallest array value that is at least it, or -1.",
+      "hinglish": "Pehli line: n aur q. Doosri line: n integers. Teesri line: q integers. Har q wale ke liye sabse chhoti value jo usse kam na ho, ya -1."
+    },
+    "plain": {
+      "en": "Find the smallest shoe size in stock that is big enough.",
+      "hinglish": "Stock mein sabse chhota joota size dhoondho jo kaafi bada ho."
+    },
+    "examples": [
+      {
+        "input": "4 3\n8 2 6 4\n3 6 9\n",
+        "output": "4\n6\n-1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4 3\n8 2 6 4\n3 6 9\n",
+        "output": "4\n6\n-1\n"
+      },
+      {
+        "input": "1 1\n5\n5\n",
+        "output": "5\n"
+      },
+      {
+        "input": "3 2\n1 1 1\n0 2\n",
+        "output": "1\n-1\n"
+      },
+      {
+        "input": "2 1\n10 20\n15\n",
+        "output": "20\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Searching the whole array for every question is slow.",
+        "hinglish": "Har sawaal pe poora array dekhna slow hai."
+      },
+      {
+        "en": "Sort once, then use lower_bound.",
+        "hinglish": "Ek baar sort karo, phir lower_bound."
+      },
+      {
+        "en": "sort(a, a + n);\nint spot = lower_bound(a, a + n, x) - a;\ncout << (spot == n ? -1 : a[spot]) << \"\\n\";",
+        "hinglish": "sort(a, a + n);\nint spot = lower_bound(a, a + n, x) - a;\ncout << (spot == n ? -1 : a[spot]) << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p14_not_smaller.cpp"
+  },
+  {
+    "id": "p14_second",
+    "chapter": 14,
+    "level": "easy",
+    "title": {
+      "en": "Second biggest",
+      "hinglish": "Doosra sabse bada"
+    },
+    "statement": {
+      "en": "First line: n. Second line: n integers. Print the second largest different value, or -1 if there is none.",
+      "hinglish": "Pehli line: n. Doosri line: n integers. Doosri sabse badi alag value print karo, na ho toh -1."
+    },
+    "plain": {
+      "en": "Who scored just below the top score?",
+      "hinglish": "Top score ke theek neeche kaun aaya?"
+    },
+    "examples": [
+      {
+        "input": "5\n4 9 2 9 7\n",
+        "output": "7\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n4 9 2 9 7\n",
+        "output": "7\n"
+      },
+      {
+        "input": "1\n3\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "3\n8 8 8\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "2\n1 2\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Repeats of the biggest do not count.",
+        "hinglish": "Sabse badi ke repeats nahi gine jaate."
+      },
+      {
+        "en": "Put values in a set and read from the back.",
+        "hinglish": "Values set mein daalo aur peeche se padho."
+      },
+      {
+        "en": "if (values.size() < 2) {\n    cout << -1 << \"\\n\";\n} else {\n    cout << *next(values.rbegin()) << \"\\n\";\n}",
+        "hinglish": "if (values.size() < 2) {\n    cout << -1 << \"\\n\";\n} else {\n    cout << *next(values.rbegin()) << \"\\n\";\n}"
+      }
+    ],
+    "solution": "code/practice/p14_second.cpp"
+  },
+  {
+    "id": "p14_next_order",
+    "chapter": 14,
+    "level": "medium",
+    "title": {
+      "en": "The next arrangement",
+      "hinglish": "Agli arrangement"
+    },
+    "statement": {
+      "en": "One word of up to 8 small letters. Print the next arrangement of its letters in dictionary order, or last if there is none.",
+      "hinglish": "8 tak chhote letters ka ek word. Uske letters ki dictionary order mein agli arrangement print karo, na ho toh last."
+    },
+    "plain": {
+      "en": "Try the next password made from the same letters.",
+      "hinglish": "Usi letters se agla password try karo."
+    },
+    "examples": [
+      {
+        "input": "abc\n",
+        "output": "acb\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "abc\n",
+        "output": "acb\n"
+      },
+      {
+        "input": "cba\n",
+        "output": "last\n"
+      },
+      {
+        "input": "aab\n",
+        "output": "aba\n"
+      },
+      {
+        "input": "a\n",
+        "output": "last\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The library already has this job.",
+        "hinglish": "Library mein yeh kaam pehle se hai."
+      },
+      {
+        "en": "next_permutation changes the word and returns false at the end.",
+        "hinglish": "next_permutation word badalta hai aur end pe false deta hai."
+      },
+      {
+        "en": "if (next_permutation(word.begin(), word.end())) {\n    cout << word << \"\\n\";\n} else {\n    cout << \"last\\n\";\n}",
+        "hinglish": "if (next_permutation(word.begin(), word.end())) {\n    cout << word << \"\\n\";\n} else {\n    cout << \"last\\n\";\n}"
+      }
+    ],
+    "solution": "code/practice/p14_next_order.cpp"
+  }
+]

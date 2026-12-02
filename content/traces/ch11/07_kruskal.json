@@ -1,0 +1,922 @@
+{
+ "file": "07_kruskal.cpp",
+ "steps": [
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "0",
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{0, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "0",
+    "b": "2",
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "0",
+    "b": "2",
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{0, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "0",
+    "b": "2",
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "0",
+    "b": "2",
+    "e": "0",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "1",
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 1, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "1",
+    "b": "2",
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "1",
+    "b": "2",
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 1, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "1",
+    "b": "2",
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "1"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "1",
+    "b": "2",
+    "e": "1",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "e": "2",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "0"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 7,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "0"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "e": "2",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 7,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "b": "2",
+    "e": "2",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 7,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "1"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 2, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 2, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "3"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "e": "3",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "e": "4",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 7,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "2"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "3",
+    "e": "4",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 6,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_boss",
+   "depth": 1,
+   "vars": {
+    "boss": "{2, 2, 3, 3}",
+    "v": "3"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "3",
+    "b": "3",
+    "e": "4",
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\nnetwork cost 8\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "from": "{0, 1, 0, 1, 2}",
+    "to": "{2, 2, 1, 3, 3}",
+    "length": "{1, 2, 4, 5, 8}",
+    "boss": "{2, 2, 3, 3}",
+    "total": "8"
+   },
+   "out": "take 0-2\ntake 1-2\ntake 1-3\nnetwork cost 8\n"
+  }
+ ],
+ "truncated": false,
+ "output": "take 0-2\ntake 1-2\ntake 1-3\nnetwork cost 8\n"
+}

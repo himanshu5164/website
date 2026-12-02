@@ -1,0 +1,465 @@
+{
+ "file": "06_std_sort.cpp",
+ "steps": [
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{72, 95, 64, 88, 50}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 88 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 88 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 88 95 "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 88 95 "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{50, 64, 72, 88, 95}"
+   },
+   "out": "50 64 72 88 95 \n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Zoya\", \"Aman\", \"Riya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya "
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{95, 88, 72, 64, 50}",
+    "names": "{\"Aman\", \"Riya\", \"Zoya\"}"
+   },
+   "out": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+  }
+ ],
+ "truncated": false,
+ "output": "50 64 72 88 95 \n95 88 72 64 50 \nAman Riya Zoya \n"
+}

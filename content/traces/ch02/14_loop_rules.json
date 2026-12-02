@@ -1,0 +1,1378 @@
+{
+ "file": "14_loop_rules.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "0",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "1",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "0",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "1",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "0",
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "8"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "1",
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "11"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "11"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "12"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "12"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "12"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "0",
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "12"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "13"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "1",
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "13"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "14"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "14"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "15"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "15"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "1",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "2",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "j": "3",
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "4",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "2",
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 41,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\n"
+  },
+  {
+   "line": 42,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\nin a row 8\n"
+  },
+  {
+   "line": 43,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\nin a row 8\nnested 16\n"
+  },
+  {
+   "line": 44,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\nin a row 8\nnested 16\ntriangle 6\n"
+  },
+  {
+   "line": 45,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\nin a row 8\nnested 16\ntriangle 6\nhalving 2\n"
+  },
+  {
+   "line": 46,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "4",
+    "single": "4",
+    "in_a_row": "8",
+    "nested": "16",
+    "triangle": "6",
+    "halving": "2"
+   },
+   "out": "single 4\nin a row 8\nnested 16\ntriangle 6\nhalving 2\n"
+  }
+ ],
+ "truncated": false,
+ "output": "single 4\nin a row 8\nnested 16\ntriangle 6\nhalving 2\n"
+}

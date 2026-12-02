@@ -1,0 +1,164 @@
+[
+  {
+    "id": "p05_sort_numbers",
+    "chapter": 5,
+    "level": "easy",
+    "title": { "en": "Line them up", "hinglish": "Line mein lagao" },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers (each between -10^9 and 10^9). Print them from smallest to largest.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers (har ek -10^9 se 10^9). Inhe chhote se bade order mein print karo."
+    },
+    "plain": {
+      "en": "Students stand in a random order for the class photo. Arrange their heights from shortest to tallest.",
+      "hinglish": "Class photo ke liye students random order mein khade hain. Heights ko chhote se lambe order mein lagao."
+    },
+    "examples": [{ "input": "5\n5 1 4 2 8\n", "output": "1 2 4 5 8\n" }],
+    "tests": [
+      { "input": "5\n5 1 4 2 8\n", "output": "1 2 4 5 8\n" },
+      { "input": "1\n7\n", "output": "7\n" },
+      { "input": "4\n-3 -9 0 -1\n", "output": "-9 -3 -1 0\n" },
+      { "input": "6\n2 2 1 1 3 3\n", "output": "1 1 2 2 3 3\n" }
+    ],
+    "hints": [
+      { "en": "n can be 10^5, so an O(n²) sort is too slow.", "hinglish": "n 10^5 tak ho sakta hai, isliye O(n²) sort slow hai." },
+      { "en": "Read into an array, then use sort(a, a + n) from <algorithm>. It is O(n log n).", "hinglish": "Array mein padho, phir <algorithm> se sort(a, a + n) use karo. Yeh O(n log n) hai." },
+      { "en": "sort(a, a + n);\nfor (int i = 0; i < n; i++) {\n    cout << a[i] << \" \";\n}\ncout << \"\\n\";", "hinglish": "sort(a, a + n);\nfor (int i = 0; i < n; i++) {\n    cout << a[i] << \" \";\n}\ncout << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_sort_numbers.cpp"
+  },
+  {
+    "id": "p05_rank_list",
+    "chapter": 5,
+    "level": "easy",
+    "title": { "en": "Rank list", "hinglish": "Rank list" },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n marks (0 to 100). Print the marks from highest to lowest.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n marks (0 se 100). Marks ko sabse zyaada se sabse kam order mein print karo."
+    },
+    "plain": {
+      "en": "The notice board shows exam marks with the topper first.",
+      "hinglish": "Notice board pe exam ke marks topper se shuru hote hain."
+    },
+    "examples": [{ "input": "4\n70 95 60 88\n", "output": "95 88 70 60\n" }],
+    "tests": [
+      { "input": "4\n70 95 60 88\n", "output": "95 88 70 60\n" },
+      { "input": "1\n0\n", "output": "0\n" },
+      { "input": "5\n50 50 100 0 50\n", "output": "100 50 50 50 0\n" },
+      { "input": "3\n1 2 3\n", "output": "3 2 1\n" }
+    ],
+    "hints": [
+      { "en": "It is sorting, only in the other direction.", "hinglish": "Yeh sorting hi hai, bas ulti disha mein." },
+      { "en": "sort can take a third argument that says which comes first: greater<int>() from <functional>.", "hinglish": "sort ka teesra argument batata hai kaun pehle aaye: <functional> se greater<int>()." },
+      { "en": "sort(a, a + n, greater<int>());\nfor (int i = 0; i < n; i++) {\n    cout << a[i] << \" \";\n}\ncout << \"\\n\";", "hinglish": "sort(a, a + n, greater<int>());\nfor (int i = 0; i < n; i++) {\n    cout << a[i] << \" \";\n}\ncout << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_rank_list.cpp"
+  },
+  {
+    "id": "p05_median",
+    "chapter": 5,
+    "level": "easy",
+    "title": { "en": "The middle score", "hinglish": "Beech wala score" },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5, n is odd). Second line: n integers. Print the median: the middle value after sorting.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5, n odd hai). Doosri line: n integers. Median print karo: sort karne ke baad beech wali value."
+    },
+    "plain": {
+      "en": "Five friends compare their step counts. Which count has two above it and two below it?",
+      "hinglish": "Paanch dost apne step counts compare karte hain. Kaunsi ginti ke upar do aur neeche do hain?"
+    },
+    "examples": [{ "input": "5\n9 1 7 3 5\n", "output": "5\n" }],
+    "tests": [
+      { "input": "5\n9 1 7 3 5\n", "output": "5\n" },
+      { "input": "1\n4\n", "output": "4\n" },
+      { "input": "3\n-5 -1 -9\n", "output": "-5\n" },
+      { "input": "7\n2 2 2 9 9 1 1\n", "output": "2\n" }
+    ],
+    "hints": [
+      { "en": "Once the values are in order, the middle one is easy to find.", "hinglish": "Values order mein aa jaayein toh beech wali dhoondhna aasaan hai." },
+      { "en": "Sort the array. With n odd, the middle index is n / 2.", "hinglish": "Array sort karo. n odd ho toh beech ka index n / 2 hai." },
+      { "en": "sort(a, a + n);\ncout << a[n / 2] << \"\\n\";", "hinglish": "sort(a, a + n);\ncout << a[n / 2] << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_median.cpp"
+  },
+  {
+    "id": "p05_count_distinct",
+    "chapter": 5,
+    "level": "easy",
+    "title": { "en": "How many different?", "hinglish": "Kitne alag?" },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print how many different values there are.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Batao kitni alag values hain."
+    },
+    "plain": {
+      "en": "A shop notes the shoe size of every customer. How many different sizes were sold?",
+      "hinglish": "Dukaan har customer ka shoe size likhti hai. Kitne alag sizes bike?"
+    },
+    "examples": [{ "input": "6\n4 4 2 7 2 4\n", "output": "3\n" }],
+    "tests": [
+      { "input": "6\n4 4 2 7 2 4\n", "output": "3\n" },
+      { "input": "1\n5\n", "output": "1\n" },
+      { "input": "4\n8 8 8 8\n", "output": "1\n" },
+      { "input": "5\n-1 0 1 -1 0\n", "output": "3\n" }
+    ],
+    "hints": [
+      { "en": "Comparing every pair is O(n²). Think what sorting does to equal values.", "hinglish": "Har jodi compare karna O(n²) hai. Socho sorting barabar values ke saath kya karti hai." },
+      { "en": "After sorting, equal values sit side by side. Start the count at 1 and add 1 every time a value differs from the one before it.", "hinglish": "Sort ke baad barabar values bagal mein aa jaati hain. Ginti 1 se shuru karo aur jab bhi value pichhli se alag ho, 1 jodo." },
+      { "en": "sort(a, a + n);\nint distinct = 1;\nfor (int i = 1; i < n; i++) {\n    if (a[i] != a[i - 1]) {\n        distinct = distinct + 1;\n    }\n}\ncout << distinct << \"\\n\";", "hinglish": "sort(a, a + n);\nint distinct = 1;\nfor (int i = 1; i < n; i++) {\n    if (a[i] != a[i - 1]) {\n        distinct = distinct + 1;\n    }\n}\ncout << distinct << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_count_distinct.cpp"
+  },
+  {
+    "id": "p05_merge_two",
+    "chapter": 5,
+    "level": "medium",
+    "title": { "en": "Merge two queues", "hinglish": "Do lines ko jodo" },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n, m ≤ 10^5). Second line: n integers in increasing order. Third line: m integers in increasing order. Print all n + m values in increasing order.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n, m ≤ 10^5). Doosri line: n integers badhte order mein. Teesri line: m integers badhte order mein. Saari n + m values badhte order mein print karo."
+    },
+    "plain": {
+      "en": "Two lines at the bank are each ordered by token number. Merge them into one line, still in order.",
+      "hinglish": "Bank ki do lines token number ke order mein hain. Unhe ek line mein jodo, order wahi rahe."
+    },
+    "examples": [{ "input": "3 4\n1 5 9\n2 3 7 11\n", "output": "1 2 3 5 7 9 11\n" }],
+    "tests": [
+      { "input": "3 4\n1 5 9\n2 3 7 11\n", "output": "1 2 3 5 7 9 11\n" },
+      { "input": "1 1\n2\n1\n", "output": "1 2\n" },
+      { "input": "3 2\n1 2 3\n4 5\n", "output": "1 2 3 4 5\n" },
+      { "input": "2 3\n5 5\n5 5 5\n", "output": "5 5 5 5 5\n" }
+    ],
+    "hints": [
+      { "en": "Both inputs are already sorted, so you do not need to sort again.", "hinglish": "Dono inputs pehle se sorted hain, dobara sort karne ki zaroorat nahi." },
+      { "en": "Keep one index in each array. Print the smaller front value and move that index. When one array runs out, take from the other. This is the merge step of merge sort, O(n + m).", "hinglish": "Har array mein ek index rakho. Aage wali chhoti value print karo aur woh index badhao. Ek array khatam ho toh doosre se lo. Yahi merge sort ka merge step hai, O(n + m)." },
+      { "en": "int i = 0;\nint j = 0;\nwhile (i < n || j < m) {\n    if (j >= m || (i < n && a[i] <= b[j])) {\n        cout << a[i] << \" \";\n        i = i + 1;\n    } else {\n        cout << b[j] << \" \";\n        j = j + 1;\n    }\n}\ncout << \"\\n\";", "hinglish": "int i = 0;\nint j = 0;\nwhile (i < n || j < m) {\n    if (j >= m || (i < n && a[i] <= b[j])) {\n        cout << a[i] << \" \";\n        i = i + 1;\n    } else {\n        cout << b[j] << \" \";\n        j = j + 1;\n    }\n}\ncout << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_merge_two.cpp"
+  },
+  {
+    "id": "p05_closest_pair",
+    "chapter": 5,
+    "level": "medium",
+    "title": { "en": "Closest two prices", "hinglish": "Sabse paas ke do prices" },
+    "statement": {
+      "en": "First line: n (2 ≤ n ≤ 10^5). Second line: n integers (each between -10^9 and 10^9). Print the smallest difference between any two of them.",
+      "hinglish": "Pehli line: n (2 ≤ n ≤ 10^5). Doosri line: n integers (har ek -10^9 se 10^9). Kisi bhi do ke beech ka sabse chhota fark print karo."
+    },
+    "plain": {
+      "en": "You want two phones whose prices are as close as possible. How far apart are the closest two?",
+      "hinglish": "Tumhe do phones chahiye jinke prices sabse paas hon. Sabse paas wale do mein kitna fark hai?"
+    },
+    "examples": [{ "input": "5\n40 10 33 100 37\n", "output": "3\n" }],
+    "tests": [
+      { "input": "5\n40 10 33 100 37\n", "output": "3\n" },
+      { "input": "2\n-1000000000 1000000000\n", "output": "2000000000\n" },
+      { "input": "4\n7 1 7 3\n", "output": "0\n" },
+      { "input": "3\n-5 -20 -7\n", "output": "2\n" }
+    ],
+    "hints": [
+      { "en": "Checking every pair is too slow. Which two values can be closest after sorting?", "hinglish": "Har jodi check karna slow hai. Sort ke baad kaunsi do values sabse paas ho sakti hain?" },
+      { "en": "After sorting, the closest pair are neighbours. Check a[i] - a[i - 1] for every i. The difference can reach 2 × 10^9, so use long long.", "hinglish": "Sort ke baad sabse paas wali jodi padosi hoti hai. Har i ke liye a[i] - a[i - 1] check karo. Fark 2 × 10^9 tak ho sakta hai, isliye long long use karo." },
+      { "en": "sort(a, a + n);\nlong long best = a[1] - a[0];\nfor (int i = 2; i < n; i++) {\n    if (a[i] - a[i - 1] < best) {\n        best = a[i] - a[i - 1];\n    }\n}\ncout << best << \"\\n\";", "hinglish": "sort(a, a + n);\nlong long best = a[1] - a[0];\nfor (int i = 2; i < n; i++) {\n    if (a[i] - a[i - 1] < best) {\n        best = a[i] - a[i - 1];\n    }\n}\ncout << best << \"\\n\";" }
+    ],
+    "solution": "code/practice/p05_closest_pair.cpp"
+  }
+]

@@ -1,0 +1,495 @@
+{
+ "file": "13_queue_overflow.cpp",
+ "steps": [
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "front": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "front": "0",
+    "rear": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "rear": "-1",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "rear": "-1",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "rear": "0",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 0, 0}",
+    "rear": "0",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 0, 0}",
+    "front": "0",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 0, 0}",
+    "rear": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 0, 0}",
+    "rear": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 0, 0}",
+    "rear": "1",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 0}",
+    "rear": "1",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 0}",
+    "front": "0",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 0}",
+    "rear": "1",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 0}",
+    "rear": "1",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 0}",
+    "rear": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "rear": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "rear": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "rear": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "rear": "2",
+    "value": "40"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 14,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "rear": "2",
+    "value": "40"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 21,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\n"
+  },
+  {
+   "line": 23,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\n"
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\n"
+  },
+  {
+   "line": 21,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "1",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\n"
+  },
+  {
+   "line": 23,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "2",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\n"
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "2",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\n"
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "2",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\n"
+  },
+  {
+   "line": 21,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "2",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "2",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\n"
+  },
+  {
+   "line": 23,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\n"
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\n"
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\n"
+  },
+  {
+   "line": 18,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\n"
+  },
+  {
+   "line": 19,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\nunderflow\n"
+  },
+  {
+   "line": 23,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\nunderflow\n"
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\nunderflow\n"
+  },
+  {
+   "line": 38,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{10, 20, 30}",
+    "front": "3",
+    "rear": "2"
+   },
+   "out": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\nunderflow\n"
+  }
+ ],
+ "truncated": false,
+ "output": "overflow: 40 not added\nremoved 10\nremoved 20\nremoved 30\nunderflow\n"
+}

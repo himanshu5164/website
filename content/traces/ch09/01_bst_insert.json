@@ -1,0 +1,638 @@
+{
+ "file": "01_bst_insert.cpp",
+ "steps": [
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "nullptr",
+    "value": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "nullptr",
+    "value": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "nullptr",
+    "value": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", null, null]",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", null, null]",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", null, null]",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], null]",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], null]",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", null, null], null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", null, null], null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], null]",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], null]",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], null]",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "nullptr",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", null, null]]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "root 50\n"
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "root 50\nleft 30\n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "root 50\nleft 30\nright 70\n"
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "keys": "{50, 30, 70, 20, 40}",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "root 50\nleft 30\nright 70\n"
+  }
+ ],
+ "truncated": false,
+ "output": "root 50\nleft 30\nright 70\n"
+}

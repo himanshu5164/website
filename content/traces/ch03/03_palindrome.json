@@ -1,0 +1,616 @@
+{
+ "file": "03_palindrome.cpp",
+ "steps": [
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "0",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "1",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "2",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"nitin\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "0",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "0",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "1",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\""
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 9,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "0"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "0",
+    "j": "6"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "0",
+    "j": "6"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 14,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "0",
+    "j": "6"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "1",
+    "j": "6"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "1",
+    "j": "5"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "1",
+    "j": "5"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 14,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "1",
+    "j": "5"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "2",
+    "j": "5"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "2",
+    "j": "4"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "2",
+    "j": "4"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 14,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "2",
+    "j": "4"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "3",
+    "j": "4"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "3",
+    "j": "3"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 17,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "3",
+    "j": "3"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 18,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"racecar\"",
+    "i": "3",
+    "j": "3"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "1",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "1",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "2",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\""
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 9,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\"",
+    "i": "0"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 10,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 12,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 18,
+   "fn": "is_palindrome",
+   "depth": 1,
+   "vars": {
+    "s": "\"riya\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "2",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "2",
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "names": "{\"nitin\", \"racecar\", \"riya\"}"
+   },
+   "out": "nitin: yes\nracecar: yes\nriya: no\n"
+  }
+ ],
+ "truncated": false,
+ "output": "nitin: yes\nracecar: yes\nriya: no\n"
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p06_list_sum",
+    "chapter": 6,
+    "level": "easy",
+    "title": {
+      "en": "Total of the bill",
+      "hinglish": "Bill ka total"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers (each between -10^9 and 10^9). Store them in a linked list and print their sum.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers (har ek -10^9 se 10^9). Inhe linked list mein rakho aur sum print karo."
+    },
+    "plain": {
+      "en": "Each item on a bill is a node. Walk the bill and add up the prices.",
+      "hinglish": "Bill ka har item ek node hai. Bill pe chalo aur prices jodo."
+    },
+    "examples": [
+      {
+        "input": "3\n10 20 30\n",
+        "output": "60\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3\n10 20 30\n",
+        "output": "60\n"
+      },
+      {
+        "input": "1\n-5\n",
+        "output": "-5\n"
+      },
+      {
+        "input": "3\n1000000000 1000000000 1000000000\n",
+        "output": "3000000000\n"
+      },
+      {
+        "input": "4\n1 -1 2 -2\n",
+        "output": "0\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The sum can be bigger than an int can hold.",
+        "hinglish": "Sum int se bada ho sakta hai."
+      },
+      {
+        "en": "Walk from head until nullptr, adding curr->value into a long long.",
+        "hinglish": "head se nullptr tak chalo, curr->value ko long long mein jodo."
+      },
+      {
+        "en": "long long sum = 0;\nfor (Node* curr = head; curr != nullptr; curr = curr->next) {\n    sum = sum + curr->value;\n}",
+        "hinglish": "long long sum = 0;\nfor (Node* curr = head; curr != nullptr; curr = curr->next) {\n    sum = sum + curr->value;\n}"
+      }
+    ],
+    "solution": "code/practice/p06_list_sum.cpp"
+  },
+  {
+    "id": "p06_count_value",
+    "chapter": 6,
+    "level": "easy",
+    "title": {
+      "en": "How many times?",
+      "hinglish": "Kitni baar?"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ n ≤ 10^5). Second line: n integers. Print how many nodes hold the value k.",
+      "hinglish": "Pehli line: n aur k (1 ≤ n ≤ 10^5). Doosri line: n integers. Kitne nodes mein value k hai, print karo."
+    },
+    "plain": {
+      "en": "Count how many times one song appears in a playlist.",
+      "hinglish": "Playlist mein ek gaana kitni baar hai, gino."
+    },
+    "examples": [
+      {
+        "input": "5 2\n2 7 2 9 2\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 2\n2 7 2 9 2\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3 4\n1 2 3\n",
+        "output": "0\n"
+      },
+      {
+        "input": "1 5\n5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "4 -1\n-1 -1 -1 -1\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "This is the length walk, but you count only some nodes.",
+        "hinglish": "Yeh length wala walk hai, bas kuch hi nodes ginne hain."
+      },
+      {
+        "en": "Start count at 0 and add 1 when curr->value equals k.",
+        "hinglish": "count 0 se shuru karo, curr->value k ke barabar ho toh 1 jodo."
+      },
+      {
+        "en": "int count = 0;\nfor (Node* curr = head; curr != nullptr; curr = curr->next) {\n    if (curr->value == k) {\n        count++;\n    }\n}",
+        "hinglish": "int count = 0;\nfor (Node* curr = head; curr != nullptr; curr = curr->next) {\n    if (curr->value == k) {\n        count++;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p06_count_value.cpp"
+  },
+  {
+    "id": "p06_queue_jump",
+    "chapter": 6,
+    "level": "easy",
+    "title": {
+      "en": "Front of the line",
+      "hinglish": "Line mein sabse aage"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Insert each one at the front of a linked list, in the order given, then print the list.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Har ek ko diye order mein linked list ke aage daalo, phir list print karo."
+    },
+    "plain": {
+      "en": "Every new person pushes to the front, so the last one to arrive stands first.",
+      "hinglish": "Har naya insaan aage ghus jaata hai, toh aakhri aane wala sabse aage hota hai."
+    },
+    "examples": [
+      {
+        "input": "3\n1 2 3\n",
+        "output": "3 2 1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3\n1 2 3\n",
+        "output": "3 2 1\n"
+      },
+      {
+        "input": "1\n9\n",
+        "output": "9\n"
+      },
+      {
+        "input": "4\n5 5 6 6\n",
+        "output": "6 6 5 5\n"
+      },
+      {
+        "input": "2\n-1 0\n",
+        "output": "0 -1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You do not need to walk the list to add at the front.",
+        "hinglish": "Aage jodne ke liye list pe chalne ki zaroorat nahi."
+      },
+      {
+        "en": "Make a node whose next is the old head, then move head to it.",
+        "hinglish": "Aisa node banao jiska next purana head ho, phir head use banao."
+      },
+      {
+        "en": "Node* head = nullptr;\nfor (int i = 0; i < n; i++) {\n    int x;\n    cin >> x;\n    head = new Node{x, head};\n}",
+        "hinglish": "Node* head = nullptr;\nfor (int i = 0; i < n; i++) {\n    int x;\n    cin >> x;\n    head = new Node{x, head};\n}"
+      }
+    ],
+    "solution": "code/practice/p06_queue_jump.cpp"
+  },
+  {
+    "id": "p06_middle",
+    "chapter": 6,
+    "level": "medium",
+    "title": {
+      "en": "The middle coach",
+      "hinglish": "Beech wala coach"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print the middle value of the list. If n is even, print the second of the two middle values.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. List ki beech wali value print karo. n even ho toh dono beech walon mein se doosri."
+    },
+    "plain": {
+      "en": "Find the middle coach of a train without counting the coaches first.",
+      "hinglish": "Coaches pehle gine bina train ka beech wala coach dhoondo."
+    },
+    "examples": [
+      {
+        "input": "5\n1 2 3 4 5\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n1 2 3 4 5\n",
+        "output": "3\n"
+      },
+      {
+        "input": "4\n1 2 3 4\n",
+        "output": "3\n"
+      },
+      {
+        "input": "1\n8\n",
+        "output": "8\n"
+      },
+      {
+        "input": "2\n6 7\n",
+        "output": "7\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Two people walk the train. One is twice as fast.",
+        "hinglish": "Do log train mein chalte hain. Ek dugna tez hai."
+      },
+      {
+        "en": "slow moves 1 node, fast moves 2. When fast runs out, slow is in the middle.",
+        "hinglish": "slow 1 node chalta hai, fast 2. fast khatam ho toh slow beech mein hai."
+      },
+      {
+        "en": "Node* slow = head;\nNode* fast = head;\nwhile (fast != nullptr && fast->next != nullptr) {\n    slow = slow->next;\n    fast = fast->next->next;\n}\ncout << slow->value << \"\\n\";",
+        "hinglish": "Node* slow = head;\nNode* fast = head;\nwhile (fast != nullptr && fast->next != nullptr) {\n    slow = slow->next;\n    fast = fast->next->next;\n}\ncout << slow->value << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p06_middle.cpp"
+  },
+  {
+    "id": "p06_remove_all",
+    "chapter": 6,
+    "level": "medium",
+    "title": {
+      "en": "Clean the playlist",
+      "hinglish": "Playlist saaf karo"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ n ≤ 10^5). Second line: n integers. Delete every node with value k and print the rest. If nothing is left, print empty.",
+      "hinglish": "Pehli line: n aur k (1 ≤ n ≤ 10^5). Doosri line: n integers. Value k wala har node delete karo aur baaki print karo. Kuch na bache toh empty print karo."
+    },
+    "plain": {
+      "en": "Remove every copy of one song, including copies at the start.",
+      "hinglish": "Ek gaane ki har copy hatao, shuru wali bhi."
+    },
+    "examples": [
+      {
+        "input": "5 2\n1 2 3 2 4\n",
+        "output": "1 3 4\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 2\n1 2 3 2 4\n",
+        "output": "1 3 4\n"
+      },
+      {
+        "input": "3 7\n7 7 7\n",
+        "output": "empty\n"
+      },
+      {
+        "input": "4 1\n1 1 2 3\n",
+        "output": "2 3\n"
+      },
+      {
+        "input": "3 9\n1 2 3\n",
+        "output": "1 2 3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The first node needs its own handling, and there can be several in a row.",
+        "hinglish": "Pehle node ko alag sambhalo, aur lagataar kai ho sakte hain."
+      },
+      {
+        "en": "First move head past every k. Then look one node ahead, and only step forward when you did not delete.",
+        "hinglish": "Pehle head ko saare k ke paar le jao. Phir ek node aage dekho, aur delete na kiya ho tabhi aage badho."
+      },
+      {
+        "en": "while (head != nullptr && head->value == k) {\n    head = head->next;\n}\nNode* before = head;\nwhile (before != nullptr && before->next != nullptr) {\n    if (before->next->value == k) {\n        before->next = before->next->next;\n    } else {\n        before = before->next;\n    }\n}",
+        "hinglish": "while (head != nullptr && head->value == k) {\n    head = head->next;\n}\nNode* before = head;\nwhile (before != nullptr && before->next != nullptr) {\n    if (before->next->value == k) {\n        before->next = before->next->next;\n    } else {\n        before = before->next;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p06_remove_all.cpp"
+  },
+  {
+    "id": "p06_merge_lists",
+    "chapter": 6,
+    "level": "medium",
+    "title": {
+      "en": "Two queues, one line",
+      "hinglish": "Do queues, ek line"
+    },
+    "statement": {
+      "en": "First line: n and m (1 ≤ n, m ≤ 10^5). Second line: n integers in non-decreasing order. Third line: m integers in non-decreasing order. Merge the two linked lists into one sorted list and print it.",
+      "hinglish": "Pehli line: n aur m (1 ≤ n, m ≤ 10^5). Doosri line: n integers sorted order mein. Teesri line: m integers sorted order mein. Dono linked lists ko ek sorted list mein merge karke print karo."
+    },
+    "plain": {
+      "en": "Two token queues, each already in order, join into one queue that stays in order.",
+      "hinglish": "Do token queues, dono order mein, ek queue banti hai jo order mein rahe."
+    },
+    "examples": [
+      {
+        "input": "3 3\n1 3 5\n2 4 6\n",
+        "output": "1 2 3 4 5 6\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 3\n1 3 5\n2 4 6\n",
+        "output": "1 2 3 4 5 6\n"
+      },
+      {
+        "input": "1 4\n9\n1 2 3 4\n",
+        "output": "1 2 3 4 9\n"
+      },
+      {
+        "input": "2 2\n1 1\n1 1\n",
+        "output": "1 1 1 1\n"
+      },
+      {
+        "input": "3 1\n-5 0 5\n-7\n",
+        "output": "-7 -5 0 5\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "This is the merge step of merge sort, but you move arrows instead of copying.",
+        "hinglish": "Yeh merge sort wala merge step hai, bas copy ki jagah arrows hilao."
+      },
+      {
+        "en": "Keep a tail pointer. Hang the smaller front node after it. At the end hang whatever is left.",
+        "hinglish": "Ek tail pointer rakho. Chhota aage wala node uske baad lagao. End mein jo bacha woh jod do."
+      },
+      {
+        "en": "Node* start = new Node{0, nullptr};\nNode* tail = start;\nwhile (a != nullptr && b != nullptr) {\n    if (a->value <= b->value) {\n        tail->next = a;\n        a = a->next;\n    } else {\n        tail->next = b;\n        b = b->next;\n    }\n    tail = tail->next;\n}\ntail->next = (a != nullptr) ? a : b;",
+        "hinglish": "Node* start = new Node{0, nullptr};\nNode* tail = start;\nwhile (a != nullptr && b != nullptr) {\n    if (a->value <= b->value) {\n        tail->next = a;\n        a = a->next;\n    } else {\n        tail->next = b;\n        b = b->next;\n    }\n    tail = tail->next;\n}\ntail->next = (a != nullptr) ? a : b;"
+      }
+    ],
+    "solution": "code/practice/p06_merge_lists.cpp"
+  }
+]

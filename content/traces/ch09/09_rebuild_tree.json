@@ -1,0 +1,1591 @@
+{
+ "file": "09_rebuild_tree.cpp",
+ "steps": [
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 38,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}"
+   },
+   "out": ""
+  },
+  {
+   "line": 39,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "used": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "0",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "0",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "0",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3",
+    "node": "tree[\"50\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "1",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1",
+    "node": "tree[\"30\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "2",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0",
+    "node": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "-1",
+    "value": "1825035952",
+    "mid": "32763",
+    "node": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0",
+    "node": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "1",
+    "high": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "1",
+    "high": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "1",
+    "high": "0",
+    "value": "1825035952",
+    "mid": "32763",
+    "node": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0",
+    "node": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "0",
+    "value": "20",
+    "mid": "0",
+    "node": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1",
+    "node": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "3",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "1",
+    "value": "1825035952",
+    "mid": "32763",
+    "node": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "3",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "3",
+    "high": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 4,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "3",
+    "high": "2",
+    "value": "1825035952",
+    "mid": "32763",
+    "node": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "2",
+    "high": "2",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1",
+    "node": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "2",
+    "value": "30",
+    "mid": "1",
+    "node": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3",
+    "node": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "4",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4",
+    "node": "tree[\"70\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "3",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4",
+    "node": "tree[\"70\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "5",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "5",
+    "high": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 3,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "5",
+    "high": "4",
+    "value": "40",
+    "mid": "2",
+    "node": "tree[\"40\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4",
+    "node": "tree[\"70\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 2,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "4",
+    "high": "4",
+    "value": "70",
+    "mid": "4",
+    "node": "tree[\"70\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3",
+    "node": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "build",
+   "depth": 1,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "used": "5",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "low": "0",
+    "high": "4",
+    "value": "50",
+    "mid": "3",
+    "node": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 41,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "used": "5",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 32,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 31,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 32,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 33,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"40\", null, null]"
+   },
+   "out": "20 40 "
+  },
+  {
+   "line": 33,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "20 40 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 32,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 31,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 32,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 28,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 29,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 33,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "20 40 30 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "20 40 30 70 "
+  },
+  {
+   "line": 33,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 70 "
+  },
+  {
+   "line": 34,
+   "fn": "postorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 70 50 "
+  },
+  {
+   "line": 42,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "used": "5",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 70 50 "
+  },
+  {
+   "line": 43,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "used": "5",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 70 50 \n"
+  },
+  {
+   "line": 44,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "preorder": "{50, 30, 20, 40, 70}",
+    "inorder": "{20, 30, 40, 50, 70}",
+    "used": "5",
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, null]]"
+   },
+   "out": "20 40 30 70 50 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "20 40 30 70 50 \n"
+}

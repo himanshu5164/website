@@ -1,0 +1,5 @@
+fib(1) = 1  calls = 1
+fib(2) = 1  calls = 3
+fib(3) = 2  calls = 5
+fib(4) = 3  calls = 9
+fib(5) = 5  calls = 15

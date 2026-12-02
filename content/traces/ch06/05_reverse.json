@@ -1,0 +1,388 @@
+{
+ "file": "05_reverse.cpp",
+ "steps": [
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1, 2, 3}",
+    "prev": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1, 2, 3}",
+    "prev": "nullptr",
+    "curr": "\u2192{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1, 2, 3}",
+    "prev": "nullptr",
+    "curr": "\u2192{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{2, 3}",
+    "head": "\u2192{1, 2, 3}",
+    "prev": "nullptr",
+    "curr": "\u2192{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{2, 3}",
+    "head": "\u2192{1}",
+    "prev": "nullptr",
+    "curr": "\u2192{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{2, 3}",
+    "head": "\u2192{1}",
+    "prev": "\u2192{1}",
+    "curr": "\u2192{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{1}",
+    "curr": "\u2192{2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{1}",
+    "curr": "\u2192{2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{3}",
+    "head": "\u2192{1}",
+    "prev": "\u2192{1}",
+    "curr": "\u2192{2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{3}",
+    "head": "\u2192{1}",
+    "prev": "\u2192{1}",
+    "curr": "\u2192{2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "\u2192{3}",
+    "head": "\u2192{1}",
+    "prev": "\u2192{2, 1}",
+    "curr": "\u2192{2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{2, 1}",
+    "curr": "\u2192{3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{2, 1}",
+    "curr": "\u2192{3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "nullptr",
+    "head": "\u2192{1}",
+    "prev": "\u2192{2, 1}",
+    "curr": "\u2192{3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "nullptr",
+    "head": "\u2192{1}",
+    "prev": "\u2192{2, 1}",
+    "curr": "\u2192{3, 2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "after": "nullptr",
+    "head": "\u2192{1}",
+    "prev": "\u2192{3, 2, 1}",
+    "curr": "\u2192{3, 2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "reverse_list",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{1}",
+    "prev": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{3, 2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{3, 2, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{3, 2, 1}"
+   },
+   "out": "3 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{2, 1}"
+   },
+   "out": "3 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{2, 1}"
+   },
+   "out": "3 "
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{2, 1}"
+   },
+   "out": "3 2 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{1}"
+   },
+   "out": "3 2 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{1}"
+   },
+   "out": "3 2 "
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "\u2192{1}"
+   },
+   "out": "3 2 1 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": "3 2 1 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": "3 2 1 "
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": "3 2 1 \n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{3, 2, 1}",
+    "curr": "nullptr"
+   },
+   "out": "3 2 1 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "3 2 1 \n"
+}

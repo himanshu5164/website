@@ -1,0 +1,494 @@
+{
+ "file": "05_priority_queue.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "biggest": "{}",
+    "smallest": "{}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "biggest": "{40}",
+    "smallest": "{}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{40}",
+    "smallest": "{40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "biggest": "{40}",
+    "smallest": "{40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "biggest": "{90, 40}",
+    "smallest": "{40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 40}",
+    "smallest": "{40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "biggest": "{90, 40}",
+    "smallest": "{40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "biggest": "{90, 40, 20}",
+    "smallest": "{40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 40, 20}",
+    "smallest": "{20, 90, 40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "biggest": "{90, 40, 20}",
+    "smallest": "{20, 90, 40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "biggest": "{90, 70, 20, 40}",
+    "smallest": "{20, 90, 40}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40}",
+    "smallest": "{20, 70, 40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "biggest": "{90, 70, 20, 40}",
+    "smallest": "{20, 70, 40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 70, 40, 90}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{90, 70, 20, 40, 55}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{70, 55, 20, 40}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{70, 55, 20, 40}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{70, 55, 20, 40}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{55, 40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{55, 40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{55, 40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{40, 20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{20}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 \n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{20, 55, 40, 90, 70}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 \n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{2050576, 0, 2040848, 0, -17891602}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 \n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "biggest": "{}",
+    "smallest": "{2049360, 0, 2040848, 0, -17891602}",
+    "marks": "{40, 90, 20, 70, 55}"
+   },
+   "out": "highest 90\nlowest 20\n90 70 55 40 20 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "highest 90\nlowest 20\n90 70 55 40 20 \n"
+}

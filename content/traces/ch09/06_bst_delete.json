@@ -1,0 +1,805 @@
+{
+ "file": "06_bst_delete.cpp",
+ "steps": [
+  {
+   "line": 51,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 52,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "child": "nullptr",
+    "root": "tree[\"20\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "child": "nullptr",
+    "root": "?",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "?",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 39,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 39,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 53,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "next": "tree[\"70\", [\"60\", null, null], [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "next": "tree[\"70\", [\"60\", null, null], [\"80\", null, null]]",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "next": "tree[\"60\", null, null]",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 36,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "next": "tree[\"60\", null, null]",
+    "root": "tree[\"50\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 37,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "next": "tree[\"60\", null, null]",
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", [\"60\", null, null], [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", [\"60\", null, null], [\"80\", null, null]]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", [\"60\", null, null], [\"80\", null, null]]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", [\"60\", null, null], [\"80\", null, null]]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "child": "nullptr",
+    "root": "tree[\"60\", null, null]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "child": "nullptr",
+    "root": "?",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 3,
+   "vars": {
+    "root": "?",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 39,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]",
+    "target": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 39,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 40,
+   "fn": "remove_value",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]",
+    "target": "50"
+   },
+   "out": ""
+  },
+  {
+   "line": 54,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 44,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 44,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 48,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 45,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]"
+   },
+   "out": ""
+  },
+  {
+   "line": 46,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", null, null]"
+   },
+   "out": "30 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 "
+  },
+  {
+   "line": 48,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 "
+  },
+  {
+   "line": 45,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "30 "
+  },
+  {
+   "line": 46,
+   "fn": "inorder",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 44,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 48,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 45,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "30 60 "
+  },
+  {
+   "line": 46,
+   "fn": "inorder",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"80\", null, null]"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 44,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"80\", null, null]"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 48,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 45,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"80\", null, null]"
+   },
+   "out": "30 60 70 "
+  },
+  {
+   "line": 46,
+   "fn": "inorder",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"80\", null, null]"
+   },
+   "out": "30 60 70 80 "
+  },
+  {
+   "line": 43,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 70 80 "
+  },
+  {
+   "line": 48,
+   "fn": "inorder",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "30 60 70 80 "
+  },
+  {
+   "line": 55,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "30 60 70 80 "
+  },
+  {
+   "line": 56,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "30 60 70 80 \n"
+  },
+  {
+   "line": 57,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"60\", [\"30\", null, null], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "30 60 70 80 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "30 60 70 80 \n"
+}

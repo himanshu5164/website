@@ -1,0 +1,235 @@
+{
+ "file": "03_input_sum.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "-450387952"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4294967366",
+    "i": "0",
+    "n": "5",
+    "sum": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "10",
+    "i": "0",
+    "n": "5",
+    "sum": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "10",
+    "i": "1",
+    "n": "5",
+    "sum": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "20",
+    "i": "1",
+    "n": "5",
+    "sum": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "20",
+    "i": "2",
+    "n": "5",
+    "sum": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "30",
+    "i": "2",
+    "n": "5",
+    "sum": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "30",
+    "i": "3",
+    "n": "5",
+    "sum": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "40",
+    "i": "3",
+    "n": "5",
+    "sum": "60"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "100"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "40",
+    "i": "4",
+    "n": "5",
+    "sum": "100"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "50",
+    "i": "4",
+    "n": "5",
+    "sum": "100"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "150"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "150"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "150"
+   },
+   "out": "150\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "5",
+    "sum": "150"
+   },
+   "out": "150\n"
+  }
+ ],
+ "truncated": false,
+ "output": "150\n"
+}

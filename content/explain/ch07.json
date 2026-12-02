@@ -1,0 +1,1082 @@
+{
+  "ch07/01_stack_array.cpp": {
+    "idea": {
+      "en": [
+        "Keep the pages in an array and remember the index of the top one.",
+        "push moves top up by one and writes there.",
+        "pop reads the top page and moves top down by one.",
+        "The last page pushed is the first one popped."
+      ],
+      "hinglish": [
+        "Pages ko array mein rakho aur top wale ka index yaad rakho.",
+        "push top ko ek upar karke wahan likhta hai.",
+        "pop top wala page padhta hai aur top ko ek neeche karta hai.",
+        "Aakhri push hua page sabse pehle pop hota hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Move the top up by one.",
+        "hinglish": "Top ko ek upar karo."
+      },
+      "8": {
+        "en": "Write the page into the new top box.",
+        "hinglish": "Page ko naye top wale dabbe mein likho."
+      },
+      "12": {
+        "en": "Copy the page that is on top.",
+        "hinglish": "Top wala page copy karo."
+      },
+      "13": {
+        "en": "Move the top down. That page is now gone from the stack.",
+        "hinglish": "Top neeche karo. Woh page ab stack mein nahi."
+      },
+      "14": {
+        "en": "Hand the page back.",
+        "hinglish": "Page wapas do."
+      },
+      "18": {
+        "en": "Room for three pages.",
+        "hinglish": "Teen pages ki jagah."
+      },
+      "19": {
+        "en": "-1 means the stack is empty.",
+        "hinglish": "-1 matlab stack khali hai."
+      },
+      "20": {
+        "en": "Visit home.",
+        "hinglish": "home pe jao."
+      },
+      "21": {
+        "en": "Visit search.",
+        "hinglish": "search pe jao."
+      },
+      "22": {
+        "en": "Visit video.",
+        "hinglish": "video pe jao."
+      },
+      "23": {
+        "en": "Back button: pop the newest page.",
+        "hinglish": "Back button: sabse naya page pop karo."
+      },
+      "24": {
+        "en": "Back again.",
+        "hinglish": "Phir se back."
+      },
+      "25": {
+        "en": "The page left on top is the one you see.",
+        "hinglish": "Jo page top pe bacha, wahi dikhta hai."
+      },
+      "26": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/02_brackets.cpp": {
+    "idea": {
+      "en": [
+        "Every closing bracket must match the most recent open one.",
+        "Push each opening bracket.",
+        "On a closing bracket, pop and check that the pair matches.",
+        "At the end the stack must be empty."
+      ],
+      "hinglish": [
+        "Har closing bracket ko sabse haal ke open bracket se match karna chahiye.",
+        "Har opening bracket push karo.",
+        "Closing bracket aaye toh pop karo aur jodi check karo.",
+        "End mein stack khali hona chahiye."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "A stack for open brackets.",
+        "hinglish": "Open brackets ke liye stack."
+      },
+      "8": {
+        "en": "The stack starts empty.",
+        "hinglish": "Stack khali se shuru."
+      },
+      "9": {
+        "en": "Take the characters one by one.",
+        "hinglish": "Characters ek ek karke lo."
+      },
+      "10": {
+        "en": "Is c ({c}) an opening bracket?",
+        "hinglish": "Kya c ({c}) opening bracket hai?"
+      },
+      "11": {
+        "en": "Yes: make room on top.",
+        "hinglish": "Haan: top pe jagah banao."
+      },
+      "12": {
+        "en": "Push c ({c}).",
+        "hinglish": "c ({c}) push karo."
+      },
+      "14": {
+        "en": "c ({c}) closes something. Is the stack empty?",
+        "hinglish": "c ({c}) kuch band karta hai. Kya stack khali hai?"
+      },
+      "15": {
+        "en": "Nothing to close: not balanced.",
+        "hinglish": "Band karne ko kuch nahi: balanced nahi."
+      },
+      "17": {
+        "en": "Read the most recent open bracket.",
+        "hinglish": "Sabse haal ka open bracket padho."
+      },
+      "18": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "19": {
+        "en": "A round bracket must close a round one.",
+        "hinglish": "Gol bracket gol wale ko hi band kare."
+      },
+      "20": {
+        "en": "Wrong pair: not balanced.",
+        "hinglish": "Galat jodi: balanced nahi."
+      },
+      "22": {
+        "en": "A square bracket must close a square one.",
+        "hinglish": "Square bracket square wale ko hi band kare."
+      },
+      "23": {
+        "en": "Wrong pair: not balanced.",
+        "hinglish": "Galat jodi: balanced nahi."
+      },
+      "27": {
+        "en": "Balanced only if nothing is left open.",
+        "hinglish": "Balanced tabhi jab kuch khula na bache."
+      },
+      "31": {
+        "en": "This one is correct, so it prints 1.",
+        "hinglish": "Yeh sahi hai, toh 1 print hoga."
+      },
+      "32": {
+        "en": "Here the pairs cross, so it prints 0.",
+        "hinglish": "Yahan jodiyan cross karti hain, toh 0 print hoga."
+      },
+      "33": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/03_stack_list.cpp": {
+    "idea": {
+      "en": [
+        "The head of a linked list is the top of the stack.",
+        "push adds a node in front.",
+        "pop removes the front node and frees it.",
+        "The stack never fills up while memory lasts."
+      ],
+      "hinglish": [
+        "Linked list ka head hi stack ka top hai.",
+        "push aage node jodta hai.",
+        "pop aage wala node hatake free karta hai.",
+        "Jab tak memory hai, stack bharta nahi."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Make a node that points at the old top. It is the new top.",
+        "hinglish": "Aisa node banao jo purane top ko point kare. Wahi naya top hai."
+      },
+      "15": {
+        "en": "Remember the node below the top.",
+        "hinglish": "Top ke neeche wala node yaad rakho."
+      },
+      "16": {
+        "en": "Free the old top node.",
+        "hinglish": "Purana top node free karo."
+      },
+      "17": {
+        "en": "The node below becomes the top.",
+        "hinglish": "Neeche wala node top ban jaata hai."
+      },
+      "21": {
+        "en": "An empty stack.",
+        "hinglish": "Khali stack."
+      },
+      "22": {
+        "en": "Push 10.",
+        "hinglish": "10 push karo."
+      },
+      "23": {
+        "en": "Push 20.",
+        "hinglish": "20 push karo."
+      },
+      "24": {
+        "en": "Push 30. It is now on top.",
+        "hinglish": "30 push karo. Ab woh top pe hai."
+      },
+      "25": {
+        "en": "Is there still a node?",
+        "hinglish": "Kya abhi node bacha hai?"
+      },
+      "26": {
+        "en": "Print the top value.",
+        "hinglish": "Top ki value print karo."
+      },
+      "27": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "29": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "30": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/04_two_stacks.cpp": {
+    "idea": {
+      "en": [
+        "One stack starts at the left end, the other at the right end.",
+        "They grow towards each other.",
+        "The array is full only when the two tops are next to each other.",
+        "No box is wasted while one stack is small."
+      ],
+      "hinglish": [
+        "Ek stack left end se shuru hota hai, doosra right end se.",
+        "Dono ek doosre ki taraf badhte hain.",
+        "Array tabhi full hai jab dono top padosi ban jaayein.",
+        "Ek stack chhota ho toh uski jagah waste nahi hoti."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Six boxes, shared by two stacks.",
+        "hinglish": "Chhe dabbe, do stacks ke liye."
+      },
+      "7": {
+        "en": "The left stack is empty.",
+        "hinglish": "Left stack khali."
+      },
+      "8": {
+        "en": "The right stack is empty: its top is just past the end.",
+        "hinglish": "Right stack khali: uska top end ke theek baad."
+      },
+      "9": {
+        "en": "Try to push the numbers 1 to 8.",
+        "hinglish": "1 se 8 tak numbers push karne ki koshish."
+      },
+      "10": {
+        "en": "Do the tops touch? left ({left}), right ({right}).",
+        "hinglish": "Kya top mil gaye? left ({left}), right ({right})."
+      },
+      "11": {
+        "en": "No free box for x ({x}).",
+        "hinglish": "x ({x}) ke liye khali dabba nahi."
+      },
+      "12": {
+        "en": "Is x ({x}) odd?",
+        "hinglish": "Kya x ({x}) odd hai?"
+      },
+      "13": {
+        "en": "Move the left top one step right.",
+        "hinglish": "Left top ko ek step right karo."
+      },
+      "14": {
+        "en": "Push x ({x}) on the left stack.",
+        "hinglish": "x ({x}) left stack pe push karo."
+      },
+      "16": {
+        "en": "Move the right top one step left.",
+        "hinglish": "Right top ko ek step left karo."
+      },
+      "17": {
+        "en": "Push x ({x}) on the right stack.",
+        "hinglish": "x ({x}) right stack pe push karo."
+      },
+      "20": {
+        "en": "Print every box.",
+        "hinglish": "Har dabba print karo."
+      },
+      "21": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "23": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "24": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/05_postfix_value.cpp": {
+    "idea": {
+      "en": [
+        "In postfix the operator comes after its two numbers, so no brackets are needed.",
+        "Read left to right. Push each number.",
+        "On an operator, pop two numbers, work it out and push the answer.",
+        "The last number left is the result."
+      ],
+      "hinglish": [
+        "Postfix mein operator apne do numbers ke baad aata hai, toh brackets nahi chahiye.",
+        "Left se right padho. Har number push karo.",
+        "Operator aaye toh do numbers pop karo, hisaab karo aur answer push karo.",
+        "Aakhri bacha number result hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "The expression 2 * 3 + 4 in postfix.",
+        "hinglish": "2 * 3 + 4 postfix mein."
+      },
+      "8": {
+        "en": "A stack for numbers.",
+        "hinglish": "Numbers ke liye stack."
+      },
+      "9": {
+        "en": "The stack is empty.",
+        "hinglish": "Stack khali."
+      },
+      "10": {
+        "en": "Read one character at a time.",
+        "hinglish": "Ek baar mein ek character padho."
+      },
+      "11": {
+        "en": "Is c ({c}) a digit?",
+        "hinglish": "Kya c ({c}) digit hai?"
+      },
+      "12": {
+        "en": "Make room on top.",
+        "hinglish": "Top pe jagah banao."
+      },
+      "13": {
+        "en": "Push the value of the digit c ({c}).",
+        "hinglish": "Digit c ({c}) ki value push karo."
+      },
+      "15": {
+        "en": "c ({c}) is an operator. The top number is the second one.",
+        "hinglish": "c ({c}) operator hai. Top wala number doosra number hai."
+      },
+      "16": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "17": {
+        "en": "The next one down is the first number.",
+        "hinglish": "Uske neeche wala pehla number hai."
+      },
+      "18": {
+        "en": "Is it a plus?",
+        "hinglish": "Kya plus hai?"
+      },
+      "19": {
+        "en": "Add them and put the answer on top.",
+        "hinglish": "Jodo aur answer top pe rakho."
+      },
+      "20": {
+        "en": "Is it a minus?",
+        "hinglish": "Kya minus hai?"
+      },
+      "21": {
+        "en": "Subtract them.",
+        "hinglish": "Ghatao."
+      },
+      "23": {
+        "en": "Otherwise multiply them.",
+        "hinglish": "Warna guna karo."
+      },
+      "27": {
+        "en": "The only number left is the answer.",
+        "hinglish": "Bacha hua akela number answer hai."
+      },
+      "28": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/06_infix_to_postfix.cpp": {
+    "idea": {
+      "en": [
+        "Numbers go straight to the answer.",
+        "Operators wait on a stack.",
+        "Before pushing an operator, move out the waiting ones that are at least as strong.",
+        "A closing bracket moves out everything back to its opening bracket."
+      ],
+      "hinglish": [
+        "Numbers seedha answer mein jaate hain.",
+        "Operators stack pe intezaar karte hain.",
+        "Operator push karne se pehle, utne ya zyaada strong waale baahar nikalo.",
+        "Closing bracket apne opening bracket tak sab nikaal deta hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Is op ({op}) a times or divide sign?",
+        "hinglish": "Kya op ({op}) guna ya bhaag hai?"
+      },
+      "8": {
+        "en": "These are the strongest: rank 2.",
+        "hinglish": "Yeh sabse strong: rank 2."
+      },
+      "10": {
+        "en": "Is op ({op}) a plus or minus?",
+        "hinglish": "Kya op ({op}) plus ya minus hai?"
+      },
+      "11": {
+        "en": "Rank 1.",
+        "hinglish": "Rank 1."
+      },
+      "13": {
+        "en": "A bracket has rank 0, so nothing pops it by rank.",
+        "hinglish": "Bracket ki rank 0, toh rank se woh pop nahi hota."
+      },
+      "17": {
+        "en": "The normal (infix) way of writing it.",
+        "hinglish": "Likhne ka normal (infix) tareeka."
+      },
+      "18": {
+        "en": "The postfix answer is built here.",
+        "hinglish": "Postfix answer yahan banta hai."
+      },
+      "19": {
+        "en": "A stack for operators.",
+        "hinglish": "Operators ke liye stack."
+      },
+      "20": {
+        "en": "The stack is empty.",
+        "hinglish": "Stack khali."
+      },
+      "21": {
+        "en": "Read one character at a time.",
+        "hinglish": "Ek baar mein ek character padho."
+      },
+      "22": {
+        "en": "Is c ({c}) a number?",
+        "hinglish": "Kya c ({c}) number hai?"
+      },
+      "23": {
+        "en": "Add c ({c}) to the answer.",
+        "hinglish": "c ({c}) ko answer mein jodo."
+      },
+      "24": {
+        "en": "Is c ({c}) an opening bracket?",
+        "hinglish": "Kya c ({c}) opening bracket hai?"
+      },
+      "25": {
+        "en": "Make room on the stack.",
+        "hinglish": "Stack pe jagah banao."
+      },
+      "26": {
+        "en": "Push the bracket.",
+        "hinglish": "Bracket push karo."
+      },
+      "27": {
+        "en": "Is c ({c}) a closing bracket?",
+        "hinglish": "Kya c ({c}) closing bracket hai?"
+      },
+      "28": {
+        "en": "Pop until the opening bracket is on top.",
+        "hinglish": "Opening bracket top pe aane tak pop karo."
+      },
+      "29": {
+        "en": "Move the top operator to the answer.",
+        "hinglish": "Top operator ko answer mein le jao."
+      },
+      "30": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "32": {
+        "en": "Throw away the opening bracket.",
+        "hinglish": "Opening bracket phenk do."
+      },
+      "34": {
+        "en": "Is the top operator at least as strong as c ({c})?",
+        "hinglish": "Kya top operator c ({c}) jitna ya zyaada strong hai?"
+      },
+      "35": {
+        "en": "Move it to the answer.",
+        "hinglish": "Use answer mein le jao."
+      },
+      "36": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "38": {
+        "en": "Make room on the stack.",
+        "hinglish": "Stack pe jagah banao."
+      },
+      "39": {
+        "en": "Push c ({c}).",
+        "hinglish": "c ({c}) push karo."
+      },
+      "42": {
+        "en": "Any operators still waiting?",
+        "hinglish": "Koi operator abhi intezaar mein?"
+      },
+      "43": {
+        "en": "Move it to the answer.",
+        "hinglish": "Use answer mein le jao."
+      },
+      "44": {
+        "en": "Pop it.",
+        "hinglish": "Use pop karo."
+      },
+      "46": {
+        "en": "Print the postfix form.",
+        "hinglish": "Postfix form print karo."
+      },
+      "47": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/07_queue_array.cpp": {
+    "idea": {
+      "en": [
+        "front marks who is served next. rear marks where the next person joins.",
+        "Joining writes at rear and moves rear forward.",
+        "Serving reads at front and moves front forward.",
+        "The first person to join is the first to be served."
+      ],
+      "hinglish": [
+        "front batata hai agla kaun serve hoga. rear batata hai naya insaan kahan judega.",
+        "Judne pe rear pe likho aur rear aage badhao.",
+        "Serve karne pe front padho aur front aage badhao.",
+        "Sabse pehle judne wala sabse pehle serve hota hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Room for five people.",
+        "hinglish": "Paanch logon ki jagah."
+      },
+      "8": {
+        "en": "front starts at box 0.",
+        "hinglish": "front dabbe 0 se shuru."
+      },
+      "9": {
+        "en": "rear starts at box 0 too.",
+        "hinglish": "rear bhi dabbe 0 se."
+      },
+      "10": {
+        "en": "Asha joins at box {rear}.",
+        "hinglish": "Asha dabbe {rear} pe judti hai."
+      },
+      "11": {
+        "en": "Move rear forward.",
+        "hinglish": "rear aage badhao."
+      },
+      "12": {
+        "en": "Ravi joins at the back.",
+        "hinglish": "Ravi peeche judta hai."
+      },
+      "13": {
+        "en": "Move rear forward.",
+        "hinglish": "rear aage badhao."
+      },
+      "14": {
+        "en": "Meena joins at the back.",
+        "hinglish": "Meena peeche judti hai."
+      },
+      "15": {
+        "en": "Move rear forward.",
+        "hinglish": "rear aage badhao."
+      },
+      "16": {
+        "en": "Serve the person at the front.",
+        "hinglish": "Aage wale ko serve karo."
+      },
+      "17": {
+        "en": "That person has left: move front forward.",
+        "hinglish": "Woh chala gaya: front aage badhao."
+      },
+      "18": {
+        "en": "John joins at the back.",
+        "hinglish": "John peeche judta hai."
+      },
+      "19": {
+        "en": "Move rear forward.",
+        "hinglish": "rear aage badhao."
+      },
+      "20": {
+        "en": "Is anyone waiting? front ({front}), rear ({rear}).",
+        "hinglish": "Koi intezaar mein hai? front ({front}), rear ({rear})."
+      },
+      "21": {
+        "en": "Serve the front person.",
+        "hinglish": "Aage wale ko serve karo."
+      },
+      "22": {
+        "en": "Move front forward.",
+        "hinglish": "front aage badhao."
+      },
+      "24": {
+        "en": "The queue is empty.",
+        "hinglish": "Queue khali."
+      }
+    }
+  },
+  "ch07/08_circular_queue.cpp": {
+    "idea": {
+      "en": [
+        "Treat the array as a circle: after the last box comes box 0.",
+        "Keep front and the number of values, count.",
+        "The next free box is (front + count) % size.",
+        "Boxes freed at the front get used again."
+      ],
+      "hinglish": [
+        "Array ko gola maano: aakhri dabbe ke baad dabba 0.",
+        "front aur values ki ginti count rakho.",
+        "Agla khali dabba (front + count) % size hai.",
+        "Aage khali hue dabbe dobara use hote hain."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Are all boxes used? count ({count}), size ({cap}).",
+        "hinglish": "Kya saare dabbe bhare? count ({count}), size ({cap})."
+      },
+      "7": {
+        "en": "No room: say so.",
+        "hinglish": "Jagah nahi: bata do."
+      },
+      "8": {
+        "en": "Leave without adding.",
+        "hinglish": "Bina jode lautao."
+      },
+      "10": {
+        "en": "Find the back box. The % makes it wrap round.",
+        "hinglish": "Peeche wala dabba nikalo. % se gola ghoomta hai."
+      },
+      "11": {
+        "en": "Put x ({x}) in box {rear}.",
+        "hinglish": "x ({x}) ko dabbe {rear} mein rakho."
+      },
+      "12": {
+        "en": "One more value in the queue.",
+        "hinglish": "Queue mein ek value badhi."
+      },
+      "16": {
+        "en": "Read the front value from box {front}.",
+        "hinglish": "Dabbe {front} se aage wali value padho."
+      },
+      "17": {
+        "en": "Move front on, wrapping round after the last box.",
+        "hinglish": "front aage badhao, aakhri dabbe ke baad wapas 0."
+      },
+      "18": {
+        "en": "One value fewer.",
+        "hinglish": "Ek value kam."
+      },
+      "19": {
+        "en": "Hand the value back.",
+        "hinglish": "Value wapas do."
+      },
+      "23": {
+        "en": "A queue with three boxes.",
+        "hinglish": "Teen dabbon ki queue."
+      },
+      "24": {
+        "en": "front at box 0.",
+        "hinglish": "front dabbe 0 pe."
+      },
+      "25": {
+        "en": "Empty.",
+        "hinglish": "Khali."
+      },
+      "26": {
+        "en": "Try to add 1 to 4.",
+        "hinglish": "1 se 4 tak jodne ki koshish."
+      },
+      "27": {
+        "en": "Add x ({x}).",
+        "hinglish": "x ({x}) jodo."
+      },
+      "29": {
+        "en": "Take the front value out.",
+        "hinglish": "Aage wali value nikalo."
+      },
+      "30": {
+        "en": "Add 5. The freed box 0 is used again.",
+        "hinglish": "5 jodo. Khali hua dabba 0 dobara use hota hai."
+      },
+      "31": {
+        "en": "Anything left? count ({count}).",
+        "hinglish": "Kuch bacha? count ({count})."
+      },
+      "32": {
+        "en": "Take the next value out.",
+        "hinglish": "Agli value nikalo."
+      },
+      "34": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/09_deque.cpp": {
+    "idea": {
+      "en": [
+        "A deque lets you add and remove at the front and at the back.",
+        "push_back and push_front add.",
+        "pop_back and pop_front remove.",
+        "It can act as a stack or as a queue."
+      ],
+      "hinglish": [
+        "Deque mein aage aur peeche dono taraf jod aur hata sakte ho.",
+        "push_back aur push_front jodte hain.",
+        "pop_back aur pop_front hatate hain.",
+        "Yeh stack ya queue dono ban sakti hai."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "An empty deque.",
+        "hinglish": "Khali deque."
+      },
+      "9": {
+        "en": "Asha joins at the back.",
+        "hinglish": "Asha peeche judti hai."
+      },
+      "10": {
+        "en": "Ravi joins at the back.",
+        "hinglish": "Ravi peeche judta hai."
+      },
+      "11": {
+        "en": "An elder is let in at the front.",
+        "hinglish": "Ek buzurg ko aage aane diya."
+      },
+      "12": {
+        "en": "The person at the back leaves.",
+        "hinglish": "Peeche wala chala jaata hai."
+      },
+      "13": {
+        "en": "Walk from front to back.",
+        "hinglish": "Aage se peeche chalo."
+      },
+      "14": {
+        "en": "Print this person.",
+        "hinglish": "Is insaan ko print karo."
+      },
+      "16": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/10_priority_queue.cpp": {
+    "idea": {
+      "en": [
+        "Each person has an urgency number.",
+        "Always take out the largest urgency, not the oldest.",
+        "Fill the empty place with the last one and shrink the list.",
+        "This simple version takes O(n) to remove. A heap does it in O(log n)."
+      ],
+      "hinglish": [
+        "Har insaan ka ek urgency number hai.",
+        "Hamesha sabse badi urgency nikalo, sabse purana nahi.",
+        "Khali jagah aakhri wale se bharo aur list chhoti karo.",
+        "Is simple version mein nikaalna O(n) hai. Heap yeh O(log n) mein karta hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Start by guessing box 0 is the most urgent.",
+        "hinglish": "Pehle dabba 0 ko sabse urgent maano."
+      },
+      "7": {
+        "en": "Check the other boxes.",
+        "hinglish": "Baaki dabbe check karo."
+      },
+      "8": {
+        "en": "Is urgency[{i}] ({urgency[i]}) higher than urgency[{best}] ({urgency[best]})?",
+        "hinglish": "Kya urgency[{i}] ({urgency[i]}), urgency[{best}] ({urgency[best]}) se zyaada hai?"
+      },
+      "9": {
+        "en": "Remember this box.",
+        "hinglish": "Yeh dabba yaad rakho."
+      },
+      "12": {
+        "en": "Return the box of the most urgent one.",
+        "hinglish": "Sabse urgent wale ka dabba lautao."
+      },
+      "16": {
+        "en": "Five patients.",
+        "hinglish": "Paanch patients."
+      },
+      "17": {
+        "en": "n counts those still waiting.",
+        "hinglish": "n baaki logon ki ginti hai."
+      },
+      "18": {
+        "en": "Is anyone waiting? n ({n}).",
+        "hinglish": "Koi intezaar mein? n ({n})."
+      },
+      "19": {
+        "en": "Find the most urgent patient.",
+        "hinglish": "Sabse urgent patient dhoondho."
+      },
+      "20": {
+        "en": "Treat that patient.",
+        "hinglish": "Us patient ko dekho."
+      },
+      "21": {
+        "en": "Move the last one into the empty place.",
+        "hinglish": "Aakhri wale ko khali jagah pe lao."
+      },
+      "22": {
+        "en": "One fewer waiting.",
+        "hinglish": "Intezaar mein ek kam."
+      },
+      "24": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "25": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch07/11_queue_list.cpp": {
+    "idea": {
+      "en": [
+        "Keep two pointers: front and rear.",
+        "Enqueue: add a node after rear and move rear to it.",
+        "Dequeue: remove the front node and move front forward.",
+        "If the queue becomes empty, set rear to nullptr too."
+      ],
+      "hinglish": [
+        "Do pointers rakho: front aur rear.",
+        "Enqueue: rear ke baad node jodo aur rear ko us pe le jao.",
+        "Dequeue: front node hatao aur front aage badhao.",
+        "Queue khali ho jaye toh rear bhi nullptr karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "A new node ({value}) for the back of the queue.",
+        "hinglish": "Queue ke peeche ke liye naya node ({value})."
+      },
+      "12": {
+        "en": "Is the queue empty?",
+        "hinglish": "Kya queue khali hai?"
+      },
+      "13": {
+        "en": "It is the front.",
+        "hinglish": "Yahi front hai."
+      },
+      "14": {
+        "en": "And also the rear.",
+        "hinglish": "Aur yahi rear."
+      },
+      "17": {
+        "en": "Link it after the old rear.",
+        "hinglish": "Purane rear ke baad jodo."
+      },
+      "18": {
+        "en": "It is the new rear.",
+        "hinglish": "Yahi naya rear hai."
+      },
+      "22": {
+        "en": "Is there nothing to remove?",
+        "hinglish": "Kya hatane ko kuch nahi?"
+      },
+      "23": {
+        "en": "Report underflow.",
+        "hinglish": "Underflow batao."
+      },
+      "26": {
+        "en": "The front node is leaving.",
+        "hinglish": "Front node ja raha hai."
+      },
+      "27": {
+        "en": "The next one is now first.",
+        "hinglish": "Agla ab pehla hai."
+      },
+      "29": {
+        "en": "Nothing is left.",
+        "hinglish": "Kuch nahi bacha."
+      },
+      "31": {
+        "en": "Free its memory.",
+        "hinglish": "Uski memory free karo."
+      },
+      "39": {
+        "en": "Look at the front without removing it.",
+        "hinglish": "Hataye bina front dekho."
+      },
+      "44": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      }
+    }
+  },
+  "ch07/12_stack_overflow.cpp": {
+    "idea": {
+      "en": [
+        "Before a push, check whether top is at the last box. If it is, report overflow.",
+        "Otherwise move top up and store the value.",
+        "Before a pop, check whether top is -1. If it is, report underflow.",
+        "Otherwise read the top value and move top down."
+      ],
+      "hinglish": [
+        "Push se pehle dekho ki top aakhri dabbe pe hai ya nahi. Hai toh overflow batao.",
+        "Warna top upar karo aur value rakho.",
+        "Pop se pehle dekho ki top -1 hai ya nahi. Hai toh underflow batao.",
+        "Warna top wali value padho aur top neeche karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Is the stack full? top is {top}.",
+        "hinglish": "Kya stack full hai? top {top} hai."
+      },
+      "9": {
+        "en": "Overflow: there is no box for ({value}).",
+        "hinglish": "Overflow: ({value}) ke liye dabba nahi."
+      },
+      "12": {
+        "en": "Make room at the top.",
+        "hinglish": "Upar jagah banao."
+      },
+      "13": {
+        "en": "Store ({value}).",
+        "hinglish": "({value}) rakho."
+      },
+      "17": {
+        "en": "Is the stack empty? top is {top}.",
+        "hinglish": "Kya stack khali hai? top {top} hai."
+      },
+      "18": {
+        "en": "Underflow: there is nothing to remove.",
+        "hinglish": "Underflow: hatane ko kuch nahi."
+      },
+      "21": {
+        "en": "Read the top value.",
+        "hinglish": "Top wali value padho."
+      },
+      "22": {
+        "en": "The top moves down.",
+        "hinglish": "top neeche jaata hai."
+      },
+      "27": {
+        "en": "The stack starts empty.",
+        "hinglish": "Stack khali shuru hota hai."
+      }
+    }
+  },
+  "ch07/13_queue_overflow.cpp": {
+    "idea": {
+      "en": [
+        "Before an enqueue, check whether rear is at the last box. If it is, report overflow.",
+        "Otherwise move rear forward and store the value.",
+        "Before a dequeue, check whether front has passed rear. If it has, report underflow.",
+        "Otherwise read the front value and move front forward."
+      ],
+      "hinglish": [
+        "Enqueue se pehle dekho ki rear aakhri dabbe pe hai ya nahi. Hai toh overflow batao.",
+        "Warna rear aage karo aur value rakho.",
+        "Dequeue se pehle dekho ki front, rear se aage nikal gaya kya. Haan toh underflow batao.",
+        "Warna front wali value padho aur front aage karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Is the queue full? rear is {rear}.",
+        "hinglish": "Kya queue full hai? rear {rear} hai."
+      },
+      "9": {
+        "en": "Overflow: there is no box for ({value}).",
+        "hinglish": "Overflow: ({value}) ke liye dabba nahi."
+      },
+      "12": {
+        "en": "Make room at the back.",
+        "hinglish": "Peeche jagah banao."
+      },
+      "13": {
+        "en": "Store ({value}).",
+        "hinglish": "({value}) rakho."
+      },
+      "17": {
+        "en": "Empty? front is {front}, rear is {rear}.",
+        "hinglish": "Khali? front {front}, rear {rear}."
+      },
+      "18": {
+        "en": "Underflow: there is nothing to remove.",
+        "hinglish": "Underflow: hatane ko kuch nahi."
+      },
+      "21": {
+        "en": "The front value leaves.",
+        "hinglish": "Front wali value jaati hai."
+      },
+      "22": {
+        "en": "The next one is now first.",
+        "hinglish": "Agla ab pehla hai."
+      },
+      "28": {
+        "en": "The queue starts empty.",
+        "hinglish": "Queue khali shuru hoti hai."
+      }
+    }
+  },
+  "ch07/14_infix_rules.cpp": {
+    "idea": {
+      "en": [
+        "Read the expression from left to right. An operand goes straight to the output.",
+        "Push an open bracket. At a close bracket, pop to the output until the open bracket.",
+        "Before pushing an operator, pop every stronger one. Pop an equal one too, unless the operator is ^.",
+        "At the end, pop everything that is left."
+      ],
+      "hinglish": [
+        "Expression left se right padho. Operand seedha output mein.",
+        "Khula bracket push karo. Band bracket pe, khule bracket tak output mein pop karo.",
+        "Operator push karne se pehle har taqatwar operator pop karo. Barabar wala bhi, jab tak operator ^ na ho.",
+        "End mein bacha hua sab pop karo."
+      ]
+    },
+    "lines": {
+      "26": {
+        "en": "Read ({c}). Is it an operand?",
+        "hinglish": "({c}) padha. Kya yeh operand hai?"
+      },
+      "27": {
+        "en": "Operand: write it down at once.",
+        "hinglish": "Operand: turant likh do."
+      },
+      "29": {
+        "en": "Push the open bracket.",
+        "hinglish": "Khula bracket push karo."
+      },
+      "32": {
+        "en": "Pop an operator from inside the brackets.",
+        "hinglish": "Brackets ke andar ka operator pop karo."
+      },
+      "34": {
+        "en": "Throw away the open bracket.",
+        "hinglish": "Khula bracket hata do."
+      },
+      "38": {
+        "en": "A stronger or equal operator leaves first.",
+        "hinglish": "Taqatwar ya barabar operator pehle jaata hai."
+      },
+      "40": {
+        "en": "Now ({c}) waits on the stack.",
+        "hinglish": "Ab ({c}) stack pe wait karta hai."
+      },
+      "44": {
+        "en": "End of input: empty the stack.",
+        "hinglish": "Input khatam: stack khali karo."
+      },
+      "46": {
+        "en": "Print the result.",
+        "hinglish": "Result print karo."
+      }
+    }
+  }
+}

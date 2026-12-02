@@ -1,0 +1,178 @@
+{
+ "file": "06_test_cases.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "-1562681328"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "32759",
+    "b": "-1562664944",
+    "test": "1",
+    "t": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "4",
+    "b": "9",
+    "test": "1",
+    "t": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "4",
+    "b": "9",
+    "test": "1",
+    "t": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": "9\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "4",
+    "b": "9",
+    "test": "2",
+    "t": "3"
+   },
+   "out": "9\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "-2",
+    "b": "-7",
+    "test": "2",
+    "t": "3"
+   },
+   "out": "9\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "-2",
+    "b": "-7",
+    "test": "2",
+    "t": "3"
+   },
+   "out": "9\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": "9\n-2\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "-2",
+    "b": "-7",
+    "test": "3",
+    "t": "3"
+   },
+   "out": "9\n-2\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "5",
+    "b": "5",
+    "test": "3",
+    "t": "3"
+   },
+   "out": "9\n-2\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "5",
+    "b": "5",
+    "test": "3",
+    "t": "3"
+   },
+   "out": "9\n-2\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": "9\n-2\n5\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": "9\n-2\n5\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "t": "3"
+   },
+   "out": "9\n-2\n5\n"
+  }
+ ],
+ "truncated": false,
+ "output": "9\n-2\n5\n"
+}

@@ -1,0 +1,263 @@
+{
+ "file": "11_insert_end.cpp",
+ "steps": [
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{30, 40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "insert_end",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}",
+    "value": "40",
+    "fresh": "\u2192{40}",
+    "curr": "\u2192{30, 40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{10, 20, 30, 40}",
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{20, 30, 40}",
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{30, 40}",
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{40}",
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 40 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 40 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 40 \n"
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, 40}"
+   },
+   "out": "10 20 30 40 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "10 20 30 40 \n"
+}

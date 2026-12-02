@@ -1,0 +1,418 @@
+{
+ "file": "02_chaining.cpp",
+ "steps": [
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{-, -, -, -, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, -, -, -}",
+    "key": "12"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, -, -, -}",
+    "key": "12",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 12, -, -}",
+    "key": "12",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{-, -, 12, -, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 12, -, -}",
+    "key": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 12, -, -}",
+    "key": "7",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 7\u219212, -, -}",
+    "key": "7",
+    "i": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{-, -, 7\u219212, -, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 7\u219212, -, -}",
+    "key": "25"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{-, -, 7\u219212, -, -}",
+    "key": "25",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, -, -}",
+    "key": "25",
+    "i": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, -, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, -, -}",
+    "key": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, -, -}",
+    "key": "3",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 3, -}",
+    "key": "3",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, 3, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 3, -}",
+    "key": "18"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 3, -}",
+    "key": "18",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "insert",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "18",
+    "i": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "7"
+   },
+   "out": "has 7: "
+  },
+  {
+   "line": 17,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "7",
+    "curr": "\u2192{7, 12}"
+   },
+   "out": "has 7: "
+  },
+  {
+   "line": 18,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "7",
+    "curr": "\u2192{7, 12}"
+   },
+   "out": "has 7: "
+  },
+  {
+   "line": 19,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "7",
+    "curr": "\u2192{7, 12}"
+   },
+   "out": "has 7: "
+  },
+  {
+   "line": 24,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "7",
+    "curr": "\u2192{7, 12}"
+   },
+   "out": "has 7: "
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}"
+   },
+   "out": "has 7: 1\n"
+  },
+  {
+   "line": 16,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 17,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{18, 3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 18,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{18, 3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 21,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{18, 3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 17,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 18,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 21,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "\u2192{3}"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 17,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "nullptr"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "nullptr"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 24,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}",
+    "key": "8",
+    "curr": "nullptr"
+   },
+   "out": "has 7: 1\nhas 8: "
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}"
+   },
+   "out": "has 7: 1\nhas 8: 0\n"
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "table": "{25, -, 7\u219212, 18\u21923, -}"
+   },
+   "out": "has 7: 1\nhas 8: 0\n"
+  }
+ ],
+ "truncated": false,
+ "output": "has 7: 1\nhas 8: 0\n"
+}

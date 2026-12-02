@@ -1,0 +1,1304 @@
+{
+ "file": "02_factorial.cpp",
+ "steps": [
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "1",
+    "smaller": "140694538682368"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "10"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "10"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "9"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "9"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "8"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "8"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "7"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "7"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "6"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "6"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "5"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "5"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "4"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "4"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "3"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "3"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "2"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "2"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "1"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 7,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "1"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "1",
+    "smaller": "16991408"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "5",
+    "smaller": "24"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "5",
+    "smaller": "24"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "6",
+    "smaller": "120"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "6",
+    "smaller": "120"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "7",
+    "smaller": "720"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "7",
+    "smaller": "720"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "8",
+    "smaller": "5040"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "8",
+    "smaller": "5040"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "9",
+    "smaller": "40320"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "9",
+    "smaller": "40320"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "10",
+    "smaller": "362880"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "10",
+    "smaller": "362880"
+   },
+   "out": "24\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "20"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "20"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "19"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "19"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "18"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "18"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "17"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "17"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "16"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "16"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "15"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "15"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "14"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "14"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "13"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "13"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "12"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "12"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "11"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "11"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 11,
+   "vars": {
+    "n": "10"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 11,
+   "vars": {
+    "n": "10"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 12,
+   "vars": {
+    "n": "9"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 12,
+   "vars": {
+    "n": "9"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 13,
+   "vars": {
+    "n": "8"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 13,
+   "vars": {
+    "n": "8"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 14,
+   "vars": {
+    "n": "7"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 14,
+   "vars": {
+    "n": "7"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 15,
+   "vars": {
+    "n": "6"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 15,
+   "vars": {
+    "n": "6"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 16,
+   "vars": {
+    "n": "5"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 16,
+   "vars": {
+    "n": "5"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 17,
+   "vars": {
+    "n": "4"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 17,
+   "vars": {
+    "n": "4"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 18,
+   "vars": {
+    "n": "3"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 18,
+   "vars": {
+    "n": "3"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 19,
+   "vars": {
+    "n": "2"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 9,
+   "fn": "factorial",
+   "depth": 19,
+   "vars": {
+    "n": "2"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 6,
+   "fn": "factorial",
+   "depth": 20,
+   "vars": {
+    "n": "1"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 7,
+   "fn": "factorial",
+   "depth": 20,
+   "vars": {
+    "n": "1"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 20,
+   "vars": {
+    "n": "1",
+    "smaller": "140717840799309"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 19,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 19,
+   "vars": {
+    "n": "2",
+    "smaller": "1"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 18,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 18,
+   "vars": {
+    "n": "3",
+    "smaller": "2"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 17,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 17,
+   "vars": {
+    "n": "4",
+    "smaller": "6"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 16,
+   "vars": {
+    "n": "5",
+    "smaller": "24"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 16,
+   "vars": {
+    "n": "5",
+    "smaller": "24"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 15,
+   "vars": {
+    "n": "6",
+    "smaller": "120"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 15,
+   "vars": {
+    "n": "6",
+    "smaller": "120"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 14,
+   "vars": {
+    "n": "7",
+    "smaller": "720"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 14,
+   "vars": {
+    "n": "7",
+    "smaller": "720"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 13,
+   "vars": {
+    "n": "8",
+    "smaller": "5040"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 13,
+   "vars": {
+    "n": "8",
+    "smaller": "5040"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 12,
+   "vars": {
+    "n": "9",
+    "smaller": "40320"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 12,
+   "vars": {
+    "n": "9",
+    "smaller": "40320"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 11,
+   "vars": {
+    "n": "10",
+    "smaller": "362880"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 11,
+   "vars": {
+    "n": "10",
+    "smaller": "362880"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "11",
+    "smaller": "3628800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 10,
+   "vars": {
+    "n": "11",
+    "smaller": "3628800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "12",
+    "smaller": "39916800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 9,
+   "vars": {
+    "n": "12",
+    "smaller": "39916800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "13",
+    "smaller": "479001600"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 8,
+   "vars": {
+    "n": "13",
+    "smaller": "479001600"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "14",
+    "smaller": "6227020800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 7,
+   "vars": {
+    "n": "14",
+    "smaller": "6227020800"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "15",
+    "smaller": "87178291200"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 6,
+   "vars": {
+    "n": "15",
+    "smaller": "87178291200"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "16",
+    "smaller": "1307674368000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 5,
+   "vars": {
+    "n": "16",
+    "smaller": "1307674368000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "17",
+    "smaller": "20922789888000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 4,
+   "vars": {
+    "n": "17",
+    "smaller": "20922789888000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "18",
+    "smaller": "355687428096000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 3,
+   "vars": {
+    "n": "18",
+    "smaller": "355687428096000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "19",
+    "smaller": "6402373705728000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 2,
+   "vars": {
+    "n": "19",
+    "smaller": "6402373705728000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 10,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "20",
+    "smaller": "121645100408832000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 11,
+   "fn": "factorial",
+   "depth": 1,
+   "vars": {
+    "n": "20",
+    "smaller": "121645100408832000"
+   },
+   "out": "24\n3628800\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "24\n3628800\n2432902008176640000\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "24\n3628800\n2432902008176640000\n"
+  }
+ ],
+ "truncated": false,
+ "output": "24\n3628800\n2432902008176640000\n"
+}

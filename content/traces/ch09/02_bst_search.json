@@ -1,0 +1,470 @@
+{
+ "file": "02_bst_search.cpp",
+ "steps": [
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "40"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "80"
+   },
+   "out": ""
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40"
+   },
+   "out": "found 40: "
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: "
+  },
+  {
+   "line": 18,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: "
+  },
+  {
+   "line": 19,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\n"
+  },
+  {
+   "line": 22,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\n"
+  },
+  {
+   "line": 23,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\n"
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "found 40: at 50\n"
+  },
+  {
+   "line": 18,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "found 40: at 50\n"
+  },
+  {
+   "line": 19,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\n"
+  },
+  {
+   "line": 22,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\n"
+  },
+  {
+   "line": 25,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"30\", [\"20\", null, null], [\"40\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\n"
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"40\", null, null]"
+   },
+   "out": "found 40: at 50\nat 30\n"
+  },
+  {
+   "line": 18,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"40\", null, null]"
+   },
+   "out": "found 40: at 50\nat 30\n"
+  },
+  {
+   "line": 19,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"40\", null, null]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n"
+  },
+  {
+   "line": 20,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"40\", null, null]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n"
+  },
+  {
+   "line": 29,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "40",
+    "curr": "tree[\"40\", null, null]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n"
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\n"
+  },
+  {
+   "line": 16,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: "
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: "
+  },
+  {
+   "line": 18,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: "
+  },
+  {
+   "line": 19,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\n"
+  },
+  {
+   "line": 22,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\n"
+  },
+  {
+   "line": 25,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\n"
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\n"
+  },
+  {
+   "line": 18,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\n"
+  },
+  {
+   "line": 19,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 22,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 23,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "tree[\"70\", null, [\"80\", null, null]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 17,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "nullptr"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 28,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "nullptr"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 29,
+   "fn": "search",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]",
+    "target": "60",
+    "curr": "nullptr"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n"
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n0\n"
+  },
+  {
+   "line": 38,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], [\"40\", null, null]], [\"70\", null, [\"80\", null, null]]]"
+   },
+   "out": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n0\n"
+  }
+ ],
+ "truncated": false,
+ "output": "found 40: at 50\nat 30\nat 40\n1\nfound 60: at 50\nat 70\n0\n"
+}

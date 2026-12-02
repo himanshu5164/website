@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p08_distinct",
+    "chapter": 8,
+    "level": "easy",
+    "title": {
+      "en": "How many different ids?",
+      "hinglish": "Kitni alag ids?"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print how many different values there are.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Kitni alag values hain, print karo."
+    },
+    "plain": {
+      "en": "A website counts how many different visitors came today.",
+      "hinglish": "Website ginti hai aaj kitne alag visitors aaye."
+    },
+    "examples": [
+      {
+        "input": "5\n3 1 3 2 1\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n3 1 3 2 1\n",
+        "output": "3\n"
+      },
+      {
+        "input": "1\n9\n",
+        "output": "1\n"
+      },
+      {
+        "input": "4\n7 7 7 7\n",
+        "output": "1\n"
+      },
+      {
+        "input": "3\n-1 0 1\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Checking every earlier value is too slow.",
+        "hinglish": "Har pehli value check karna slow hai."
+      },
+      {
+        "en": "Put every value into an unordered_set. Its size is the answer.",
+        "hinglish": "Har value unordered_set mein daalo. Uska size answer hai."
+      },
+      {
+        "en": "unordered_set<int> seen;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    seen.insert(x);\n}\ncout << seen.size() << \"\\n\";",
+        "hinglish": "unordered_set<int> seen;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    seen.insert(x);\n}\ncout << seen.size() << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p08_distinct.cpp"
+  },
+  {
+    "id": "p08_first_unique",
+    "chapter": 8,
+    "level": "easy",
+    "title": {
+      "en": "First one that appears once",
+      "hinglish": "Pehla jo ek hi baar aaya"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print the first value that appears exactly once, or -1.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Pehli value jo sirf ek baar aaye print karo, ya -1."
+    },
+    "plain": {
+      "en": "Find the first student whose roll number was not typed twice by mistake.",
+      "hinglish": "Pehla student dhoondho jiska roll number galti se do baar type nahi hua."
+    },
+    "examples": [
+      {
+        "input": "6\n4 5 4 6 5 7\n",
+        "output": "6\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n4 5 4 6 5 7\n",
+        "output": "6\n"
+      },
+      {
+        "input": "2\n1 1\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "1\n8\n",
+        "output": "8\n"
+      },
+      {
+        "input": "5\n2 3 2 3 9\n",
+        "output": "9\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You need to know every count before deciding.",
+        "hinglish": "Faisle se pehle har ginti chahiye."
+      },
+      {
+        "en": "First pass: count each value in a map. Second pass: the first with count 1.",
+        "hinglish": "Pehla pass: har value map mein gino. Doosra pass: pehli jiski ginti 1."
+      },
+      {
+        "en": "for (int i = 0; i < n; i++) {\n    if (times[a[i]] == 1) {\n        cout << a[i] << \"\\n\";\n        return 0;\n    }\n}\ncout << -1 << \"\\n\";",
+        "hinglish": "for (int i = 0; i < n; i++) {\n    if (times[a[i]] == 1) {\n        cout << a[i] << \"\\n\";\n        return 0;\n    }\n}\ncout << -1 << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p08_first_unique.cpp"
+  },
+  {
+    "id": "p08_queries",
+    "chapter": 8,
+    "level": "easy",
+    "title": {
+      "en": "How often?",
+      "hinglish": "Kitni baar?"
+    },
+    "statement": {
+      "en": "First line: n and q (1 ≤ n, q ≤ 10^5). Second line: n integers. Third line: q integers. For each of the q, print how many times it occurs.",
+      "hinglish": "Pehli line: n aur q (1 ≤ n, q ≤ 10^5). Doosri line: n integers. Teesri line: q integers. Har q wale ke liye kitni baar aaya print karo."
+    },
+    "plain": {
+      "en": "A shop is asked again and again how many of each item it sold.",
+      "hinglish": "Dukaan se baar baar poocha jaata hai har cheez kitni biki."
+    },
+    "examples": [
+      {
+        "input": "5 3\n1 2 1 3 1\n1 3 4\n",
+        "output": "3\n1\n0\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 3\n1 2 1 3 1\n1 3 4\n",
+        "output": "3\n1\n0\n"
+      },
+      {
+        "input": "1 1\n5\n5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "3 2\n2 2 2\n2 9\n",
+        "output": "3\n0\n"
+      },
+      {
+        "input": "2 2\n-4 4\n4 -4\n",
+        "output": "1\n1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Counting again for every question is too slow.",
+        "hinglish": "Har sawaal pe dobara ginna slow hai."
+      },
+      {
+        "en": "Count once into a map, then answer each question from it.",
+        "hinglish": "Ek baar map mein gino, phir har sawaal usi se."
+      },
+      {
+        "en": "for (int i = 0; i < n; i++) {\n    cin >> x;\n    times[x]++;\n}\nfor (int i = 0; i < q; i++) {\n    cin >> x;\n    cout << times[x] << \"\\n\";\n}",
+        "hinglish": "for (int i = 0; i < n; i++) {\n    cin >> x;\n    times[x]++;\n}\nfor (int i = 0; i < q; i++) {\n    cin >> x;\n    cout << times[x] << \"\\n\";\n}"
+      }
+    ],
+    "solution": "code/practice/p08_queries.cpp"
+  },
+  {
+    "id": "p08_probe",
+    "chapter": 8,
+    "level": "medium",
+    "title": {
+      "en": "Parking with probing",
+      "hinglish": "Probing wali parking"
+    },
+    "statement": {
+      "en": "First line: size and n (1 ≤ n < size ≤ 1000). Second line: n non-negative keys. Insert each with linear probing using key % size. Print the box used by each key.",
+      "hinglish": "Pehli line: size aur n (1 ≤ n < size ≤ 1000). Doosri line: n non-negative keys. Har ek ko key % size aur linear probing se daalo. Har key ka dabba print karo."
+    },
+    "plain": {
+      "en": "Each car has a favourite parking spot. If taken, it drives to the next one.",
+      "hinglish": "Har car ki pasand ki spot hai. Bhari ho toh agli pe jaati hai."
+    },
+    "examples": [
+      {
+        "input": "7 3\n50 57 64\n",
+        "output": "1 2 3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "7 3\n50 57 64\n",
+        "output": "1 2 3\n"
+      },
+      {
+        "input": "5 2\n4 9\n",
+        "output": "4 0\n"
+      },
+      {
+        "input": "3 1\n0\n",
+        "output": "0\n"
+      },
+      {
+        "input": "7 5\n50 700 76 85 92\n",
+        "output": "1 0 6 2 3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Start at key % size.",
+        "hinglish": "key % size se shuru karo."
+      },
+      {
+        "en": "While the box is full, move to (i + 1) % size.",
+        "hinglish": "Jab tak dabba bhara hai, (i + 1) % size pe jao."
+      },
+      {
+        "en": "int i = key % size;\nwhile (table[i] != -1) {\n    i = (i + 1) % size;\n}\ntable[i] = key;\ncout << i << \" \";",
+        "hinglish": "int i = key % size;\nwhile (table[i] != -1) {\n    i = (i + 1) % size;\n}\ntable[i] = key;\ncout << i << \" \";"
+      }
+    ],
+    "solution": "code/practice/p08_probe.cpp"
+  },
+  {
+    "id": "p08_pair_sum",
+    "chapter": 8,
+    "level": "medium",
+    "title": {
+      "en": "Two gifts, one budget",
+      "hinglish": "Do gifts, ek budget"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ n ≤ 10^5). Second line: n integers. Print Yes if two different positions have values adding to k, otherwise No.",
+      "hinglish": "Pehli line: n aur k (1 ≤ n ≤ 10^5). Doosri line: n integers. Do alag positions ki values ka jod k ho toh Yes, warna No."
+    },
+    "plain": {
+      "en": "Can two gifts together cost exactly your budget?",
+      "hinglish": "Kya do gifts milke exactly tumhare budget ke hain?"
+    },
+    "examples": [
+      {
+        "input": "4 10\n2 7 8 1\n",
+        "output": "Yes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4 10\n2 7 8 1\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "3 10\n5 1 2\n",
+        "output": "No\n"
+      },
+      {
+        "input": "2 10\n5 5\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "1 4\n2\n",
+        "output": "No\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "For each value you know which partner you need.",
+        "hinglish": "Har value ke liye zaroori saathi pata hai."
+      },
+      {
+        "en": "Check for k - x among earlier values before adding x.",
+        "hinglish": "x jodne se pehle pehli values mein k - x dhoondho."
+      },
+      {
+        "en": "for (int i = 0; i < n; i++) {\n    cin >> x;\n    if (seen.count(k - x)) {\n        found = true;\n    }\n    seen.insert(x);\n}",
+        "hinglish": "for (int i = 0; i < n; i++) {\n    cin >> x;\n    if (seen.count(k - x)) {\n        found = true;\n    }\n    seen.insert(x);\n}"
+      }
+    ],
+    "solution": "code/practice/p08_pair_sum.cpp"
+  },
+  {
+    "id": "p08_subarray_sum",
+    "chapter": 8,
+    "level": "medium",
+    "title": {
+      "en": "Pieces that add to k",
+      "hinglish": "Tukde jinka jod k"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ n ≤ 10^5). Second line: n integers (may be negative). Count the continuous pieces whose sum is k.",
+      "hinglish": "Pehli line: n aur k (1 ≤ n ≤ 10^5). Doosri line: n integers (negative ho sakte hain). Kitne lagataar tukdon ka sum k hai, gino."
+    },
+    "plain": {
+      "en": "How many runs of days earned exactly k in total?",
+      "hinglish": "Kitne lagataar dinon ki kamaai exactly k thi?"
+    },
+    "examples": [
+      {
+        "input": "3 2\n1 1 1\n",
+        "output": "2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 2\n1 1 1\n",
+        "output": "2\n"
+      },
+      {
+        "input": "5 0\n1 -1 2 -2 3\n",
+        "output": "3\n"
+      },
+      {
+        "input": "1 5\n5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "4 7\n3 4 7 0\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "A piece is the difference of two running totals.",
+        "hinglish": "Tukda do running totals ka fark hai."
+      },
+      {
+        "en": "Keep how often each running total appeared. Add the count of sum - k.",
+        "hinglish": "Har running total kitni baar aaya, rakho. sum - k ki ginti jodo."
+      },
+      {
+        "en": "seen[0] = 1;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    sum += x;\n    if (seen.count(sum - k)) {\n        ways += seen[sum - k];\n    }\n    seen[sum]++;\n}",
+        "hinglish": "seen[0] = 1;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    sum += x;\n    if (seen.count(sum - k)) {\n        ways += seen[sum - k];\n    }\n    seen[sum]++;\n}"
+      }
+    ],
+    "solution": "code/practice/p08_subarray_sum.cpp"
+  }
+]

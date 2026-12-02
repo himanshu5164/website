@@ -1,0 +1,439 @@
+{
+ "file": "02_length_search.cpp",
+ "steps": [
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 12,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "0"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 13,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "0",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 14,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "0",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 15,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "1",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 13,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "1",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 14,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "1",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 15,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "2",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 13,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "2",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 14,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "2",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 15,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "3",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 13,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "3",
+    "curr": "nullptr"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 17,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "3",
+    "curr": "nullptr"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 18,
+   "fn": "length",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "count": "3",
+    "curr": "nullptr"
+   },
+   "out": "length: "
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\n"
+  },
+  {
+   "line": 21,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 26,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 24,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 29,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "20",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: "
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\n"
+  },
+  {
+   "line": 21,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 26,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 26,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 23,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 26,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "\u2192{30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 22,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "nullptr"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 28,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "nullptr"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 29,
+   "fn": "contains",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "target": "99",
+    "curr": "nullptr"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: "
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: 0\n"
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": "length: 3\nhas 20: 1\nhas 99: 0\n"
+  }
+ ],
+ "truncated": false,
+ "output": "length: 3\nhas 20: 1\nhas 99: 0\n"
+}

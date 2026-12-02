@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "title": "Design System: DSA with C++ for Beginners",
+  "extensions": {
+    "colorMeta": {
+      "depot": { "role": "primary", "displayName": "Depot Green", "canonical": "#0e3a2e", "tonalRamp": ["#04140f", "#082a20", "#0e3a2e", "#245446", "#4a7768", "#7f9a8c", "#b7c9bf", "#e4ece7"] },
+      "depot-deep": { "role": "primary", "displayName": "Depot Night", "canonical": "#082a20", "tonalRamp": ["#020c09", "#05180f", "#082a20", "#1b4034", "#3d6255", "#6e8b7f", "#a9beb4", "#dfe8e3"] },
+      "legend": { "role": "secondary", "displayName": "Chrome Legend Yellow", "canonical": "#ffd200", "tonalRamp": ["#3d3100", "#6b5600", "#9e7f00", "#d1a900", "#ffd200", "#ffe14d", "#fff0a3", "#fffae0"] },
+      "legend-hover": { "role": "secondary", "displayName": "Lifted Chrome", "canonical": "#ffe14d" },
+      "turn-soft": { "role": "secondary", "displayName": "Turn Wash", "canonical": "#fff0a3" },
+      "calico": { "role": "neutral", "displayName": "Calico", "canonical": "#f2efe6", "tonalRamp": ["#2b2a25", "#55534a", "#807c70", "#aaa595", "#c8c4b4", "#ddd8c8", "#e6e2d4", "#f2efe6"] },
+      "calico-bright": { "role": "neutral", "displayName": "Bright Calico", "canonical": "#fbf9f3" },
+      "calico-code": { "role": "neutral", "displayName": "Calico Shade", "canonical": "#e6e2d4" },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#14211c" },
+      "ink-2": { "role": "neutral", "displayName": "Ink Two", "canonical": "#47554e" },
+      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "#c8c4b4" },
+      "code-ink": { "role": "neutral", "displayName": "Code Ink", "canonical": "#e9e5d8" },
+      "code-gutter": { "role": "neutral", "displayName": "Gutter Green", "canonical": "#7f9a8c" },
+      "good": { "role": "verdict", "displayName": "Right Green", "canonical": "#0b6b3a" },
+      "good-soft": { "role": "verdict", "displayName": "Right Green Wash", "canonical": "#e8f5ec" },
+      "bad": { "role": "verdict", "displayName": "Wrong Red", "canonical": "#b42318" },
+      "bad-soft": { "role": "verdict", "displayName": "Wrong Red Wash", "canonical": "#fdf0ee" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Board Title", "purpose": "Chapter title on the destination board; caps, balanced." },
+      "route-number": { "displayName": "Route Number", "purpose": "Chapter number in the yellow-outlined box on the board." },
+      "headline": { "displayName": "Section Headline", "purpose": "Section headings led by a green number plate." },
+      "title": { "displayName": "Title", "purpose": "Sub-sections, widget title tabs, stop titles." },
+      "label": { "displayName": "Legend Label", "purpose": "Buttons, box labels, rail links, table heads, chips." },
+      "body": { "displayName": "Reading", "purpose": "All prose, 68ch column on calico." },
+      "code": { "displayName": "Code", "purpose": "Code on green panels; ligatures and calt off; hanging indent." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "step", "value": "spring(stiffness 520, damping 24, mass 0.9)", "purpose": "One snap with a small overshoot for the board course and the current window legend. Never a glide." },
+      { "name": "press", "value": "translateY(2px)", "purpose": "Button active state." },
+      { "name": "reduced-motion", "value": "MotionConfig reducedMotion=\"user\"", "purpose": "App-wide; story intros and scroll scenes render their final state." }
+    ],
+    "breakpoints": [
+      { "name": "base", "value": "360px" },
+      { "name": "compact", "value": "420px" },
+      { "name": "segmented-row", "value": "520px" },
+      { "name": "two-up", "value": "640px" },
+      { "name": "rail", "value": "1000px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action: green bias-cut legend with yellow caps.",
+      "html": "<button class=\"ds-btn-ink\">Run code</button>",
+      "css": ".ds-btn-ink { background: var(--depot, #0e3a2e); color: var(--legend, #ffd200); border: 0; border-radius: 0; font: 900 1rem/1 'Archivo', 'Arial Narrow', sans-serif; font-stretch: 70%; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.55rem 1.6rem; min-height: 44px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); cursor: pointer; } .ds-btn-ink:hover { background: var(--depot-deep, #082a20); } .ds-btn-ink:focus-visible { outline: 3px solid #0e3a2e; outline-offset: 2px; } .ds-btn-ink:active { transform: translateY(2px); }"
+    },
+    {
+      "name": "Turn Button",
+      "kind": "button",
+      "refersTo": "button-turn",
+      "description": "The reader's action: inverted yellow bias-cut legend with green caps.",
+      "html": "<button class=\"ds-btn-turn\">Your turn</button>",
+      "css": ".ds-btn-turn { background: var(--legend, #ffd200); color: var(--depot, #0e3a2e); border: 0; border-radius: 0; font: 900 1rem/1 'Archivo', 'Arial Narrow', sans-serif; font-stretch: 70%; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.55rem 1.6rem; min-height: 44px; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); cursor: pointer; } .ds-btn-turn:hover { background: #ffe14d; } .ds-btn-turn:focus-visible { outline: 3px solid #0e3a2e; outline-offset: 2px; } .ds-btn-turn:active { transform: translateY(2px); }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action: dashed green stitch that turns solid on hover.",
+      "html": "<button class=\"ds-btn-quiet\">Show hint</button>",
+      "css": ".ds-btn-quiet { background: transparent; color: var(--depot, #0e3a2e); border: 2px dashed var(--depot, #0e3a2e); border-radius: 0; font: 900 1rem/1 'Archivo', 'Arial Narrow', sans-serif; font-stretch: 70%; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.55rem 1.3rem; min-height: 44px; cursor: pointer; } .ds-btn-quiet:hover { border-style: solid; } .ds-btn-quiet:focus-visible { outline: 3px solid #0e3a2e; outline-offset: 2px; } .ds-btn-quiet:active { transform: translateY(2px); }"
+    },
+    {
+      "name": "Destination Board",
+      "kind": "custom",
+      "refersTo": "destination-board",
+      "description": "Chapter header: eyelet tape, half-visible prev and next courses, stitched seams, route number and yellow title.",
+      "html": "<header class=\"ds-board\"><p class=\"ds-course ds-half\">Arrays</p><span class=\"ds-seam\"></span><div class=\"ds-now\"><span class=\"ds-route\">3</span><h1 class=\"ds-title\">Searching</h1></div><span class=\"ds-seam\"></span><p class=\"ds-course ds-half\">Sorting</p></header>",
+      "css": ".ds-board { position: relative; overflow: hidden; background: #0e3a2e; color: #ffd200; padding: 0 16px 14px 40px; font-family: 'Archivo', 'Arial Narrow', sans-serif; } .ds-board::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 22px; background: radial-gradient(circle at 11px 50%, #f2efe6 0 4px, #082a20 4.5px 6px, transparent 6.5px) 0 0 / 22px 34px repeat-y, #082a20; } .ds-course { margin: 0; font: 900 2rem/0.95 'Archivo', sans-serif; font-stretch: 66%; text-transform: uppercase; } .ds-half { height: 0.55em; overflow: hidden; opacity: 0.45; background: #082a20; } .ds-seam { display: block; height: 3px; margin: 0.35rem 0; background: repeating-linear-gradient(90deg, rgba(0,0,0,0.55) 0 10px, transparent 10px 15px); } .ds-now { display: flex; align-items: center; gap: 0.9rem; padding: 0.6rem 0; } .ds-route { display: grid; place-items: center; min-width: 1.15em; border: 3px solid #ffd200; font: 900 4rem/0.9 'Archivo', sans-serif; font-stretch: 62%; } .ds-title { margin: 0; font: 900 2.4rem/0.92 'Archivo', sans-serif; font-stretch: 62%; text-transform: uppercase; }"
+    },
+    {
+      "name": "Current Window",
+      "kind": "nav",
+      "refersTo": "current-window",
+      "description": "Sticky strip: yellow route plate and the section legend that snaps to the section on screen.",
+      "html": "<div class=\"ds-window\"><span class=\"ds-window-route\">3</span><span class=\"ds-window-legend\"><b>3.2</b> Binary search</span></div>",
+      "css": ".ds-window { display: flex; height: 50px; background: #0e3a2e; color: #ffd200; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 10px)); font-family: 'Archivo', 'Arial Narrow', sans-serif; } .ds-window-route { display: grid; place-items: center; height: 44px; min-width: 44px; padding: 0 1rem 0 0.6rem; background: #ffd200; color: #0e3a2e; font: 900 1.4rem 'Archivo', sans-serif; font-stretch: 65%; clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%); } .ds-window-legend { flex: 1; padding: 0 0.9rem; font: 900 1.15rem/44px 'Archivo', sans-serif; font-stretch: 66%; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-window-legend b { color: #f2efe6; }"
+    },
+    {
+      "name": "Feature Box",
+      "kind": "card",
+      "refersTo": "feature-box",
+      "description": "Bias-cut green panel in the reading column with a yellow label.",
+      "html": "<aside class=\"ds-box\"><p class=\"ds-box-label\">Try it</p><p>Change the target and run the search again.</p></aside>",
+      "css": ".ds-box { background: #0e3a2e; color: #f2efe6; padding: 1.25rem 1.2rem 1.35rem; border-radius: 0; clip-path: polygon(0 10px, 100% 0, 100% calc(100% - 10px), 0 100%); font: 400 1.0625rem/1.65 'Literata', Georgia, serif; } .ds-box-label { margin: 0 0 0.4rem; color: #ffd200; font: 900 0.9rem 'Archivo', sans-serif; font-stretch: 70%; text-transform: uppercase; letter-spacing: 0.08em; } .ds-box p { margin: 0; }"
+    },
+    {
+      "name": "Widget with Title Tab",
+      "kind": "card",
+      "refersTo": "widget",
+      "description": "Calico panel outlined in green; the title is a green bias-cut tab.",
+      "html": "<section class=\"ds-widget\"><h3 class=\"ds-widget-title\">Watch it run</h3><p>Step through the loop.</p></section>",
+      "css": ".ds-widget { background: #f2efe6; color: #14211c; border: 2px solid #0e3a2e; border-radius: 0; padding: 0 1.15rem 1rem; } .ds-widget-title { display: inline-block; margin: 0 0 0.8rem -1.15rem; padding: 0.55rem 1.7rem 0.5rem 1.15rem; background: #0e3a2e; color: #ffd200; font: 900 1.2rem/1 'Archivo', sans-serif; font-stretch: 66%; text-transform: uppercase; clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%); }"
+    },
+    {
+      "name": "Code Lines",
+      "kind": "custom",
+      "refersTo": "code-panel",
+      "description": "Code on green with the running line marked by inversion and a hanging indent.",
+      "html": "<div class=\"ds-code\"><div class=\"ds-line\"><span class=\"ds-n\">1</span><span>int lo = 0, hi = n - 1;</span></div><div class=\"ds-line is-marked\"><span class=\"ds-n\">2</span><span>while (lo &lt;= hi) {</span></div></div>",
+      "css": ".ds-code { background: #0e3a2e; color: #e9e5d8; padding: 0.6rem 0; font: 400 0.84rem/1.55 'JetBrains Mono', Consolas, monospace; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; } .ds-line { display: grid; grid-template-columns: 2.6em 1fr; column-gap: 0.9em; padding-right: 0.75rem; white-space: pre-wrap; } .ds-n { text-align: right; padding-right: 0.5em; color: #7f9a8c; } .ds-line.is-marked { background: #ffd200; color: #0e3a2e; } .ds-line.is-marked .ds-n { background: #082a20; color: #ffd200; font-weight: 600; }"
+    },
+    {
+      "name": "Answer Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Square bright-calico field with a green outline; the reader's turn takes the yellow wash.",
+      "html": "<textarea class=\"ds-field\" placeholder=\"Predict the output\"></textarea>",
+      "css": ".ds-field { width: 100%; min-height: 88px; padding: 0.6rem 0.75rem; background: #fbf9f3; color: #14211c; border: 2px solid #0e3a2e; border-radius: 0; font: 400 0.9rem/1.55 'JetBrains Mono', monospace; font-variant-ligatures: none; } .ds-field:focus-visible { outline: 3px solid #0e3a2e; outline-offset: 2px; background: #fff0a3; }"
+    },
+    {
+      "name": "Rail Stop",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "Stop list beside eyelet tape; the current section number is a yellow bias-cut tab.",
+      "html": "<nav class=\"ds-rail\"><a href=\"#\"><span class=\"ds-sec\">3.1</span>Linear search</a><a href=\"#\" aria-current=\"true\"><span class=\"ds-sec\">3.2</span>Binary search</a></nav>",
+      "css": ".ds-rail { position: relative; display: grid; padding: 0.4rem 0 0.4rem 2.2rem; background: #f2efe6; } .ds-rail::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 22px; background: radial-gradient(circle at 11px 50%, #f2efe6 0 4px, #0e3a2e 4.5px 6px, transparent 6.5px) 0 6px / 22px 30px repeat-y, #0e3a2e; } .ds-rail a { display: flex; align-items: center; min-height: 44px; color: #14211c; text-decoration: none; font: 700 0.98rem/1.25 'Archivo', sans-serif; font-stretch: 75%; text-transform: uppercase; letter-spacing: 0.02em; } .ds-rail a + a { border-top: 1px dashed #c8c4b4; } .ds-rail a:hover { color: #0e3a2e; text-decoration: underline; } .ds-sec { min-width: 2.6em; padding: 0 0.2em; margin-right: 0.3em; text-align: center; color: #0e3a2e; } .ds-rail a[aria-current] { color: #0e3a2e; } .ds-rail a[aria-current] .ds-sec { background: #ffd200; clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Depot Destination Board",
+    "overview": "The course is a bus route and each chapter is a stop. The site is the destination board every Indian student reads at the bus stand: a drenched depot-green blind with tall chrome-yellow legends, the previous stop half visible above a stitched seam, the current stop filling the window, the next stop half visible below. Reading happens on calico, a calm cloth column; code runs on the green board itself.\n\nThe world is made of three dyes and cut cloth. Panels, primary buttons, tabs and the sticky window strip are cut on a bias (slanted parallelograms), never rounded. Rank is shown by inversion: whatever is current, or whatever is the reader's turn, prints green on yellow. A punched eyelet tape runs down the left edge of the board, the cover and the rail as the index. Changes snap one course with a small overshoot, like a blind stepping; nothing glides.\n\nIt is light only, built mobile-first at 360px, and it refuses both the soft textbook page and the generic learning-app card grid.",
+    "keyCharacteristics": [
+      "Three dyes: depot green, chrome yellow, calico. Green and red exist only for right and wrong.",
+      "Tall condensed caps (Archivo, width 62 to 75, weight 800 to 900) for every legend.",
+      "Literata reading column at 68ch; JetBrains Mono code on green with ligatures off.",
+      "Bias cuts instead of radii; zero corner radius everywhere in the world layer.",
+      "Punched eyelet tape as the index.",
+      "One snap with overshoot (spring stiffness 520, damping 24, mass 0.9); reduced motion honoured."
+    ],
+    "rules": [
+      { "name": "The Three Dyes Rule", "body": "Every surface is depot green, chrome yellow or calico. No fourth hue enters the world. A new colour is a new world, not a token.", "section": "colors" },
+      { "name": "The Verdict Rule", "body": "Green and red mean right and wrong, nothing else, and never alone: every verdict carries a word and a check or cross icon.", "section": "colors" },
+      { "name": "The Inversion Rule", "body": "Rank is inversion. The current stop, the current section tab, the lit cell, the marked code line, the pressed segment and the reader's turn all print green on yellow. Do not rank with size, glow or a new colour.", "section": "colors" },
+      { "name": "The Painted Legend Rule", "body": "Every legend is Archivo caps at width 62 to 75 and weight 800 to 900. Narrower and heavier as it gets larger. No sentence-case headings, no wide or light Archivo.", "section": "typography" },
+      { "name": "The Calico Column Rule", "body": "Reading text is Literata at 68ch on calico. Legends never run as paragraphs, and prose never sits in condensed caps.", "section": "typography" },
+      { "name": "The No Ligature Rule", "body": "Code turns off ligatures and contextual alternates so `!=`, `<=` and `->` read as typed.", "section": "typography" },
+      { "name": "The 360 First Rule", "body": "Design at 360px and widen. Desktop adds the rail; it does not add new content.", "section": "layout" },
+      { "name": "The Touch Rule", "body": "No interactive target under 44px in either dimension.", "section": "layout" },
+      { "name": "The Cut Cloth Rule", "body": "No drop shadows. A surface separates by dye, outline, seam or cut.", "section": "elevation" },
+      { "name": "The Bias Rule", "body": "Corners are cut, never rounded. If a container needs emphasis, slant it; do not round it.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do keep every surface to depot green, chrome yellow or calico.",
+      "Do mark the current stop, current section, lit cell, marked line and the reader's turn by inversion: green on yellow.",
+      "Do set every legend in Archivo caps at width 62 to 75, weight 800 to 900.",
+      "Do keep prose in Literata at 68ch on calico, and code in JetBrains Mono on green with ligatures off.",
+      "Do cut emphasis on a bias with clip-path; keep radius at 0.",
+      "Do use the eyelet tape for index edges (board, cover, rail).",
+      "Do animate changes with the STEP spring (stiffness 520, damping 24, mass 0.9) and wrap the app in MotionConfig reducedMotion=\"user\"; scroll scenes show their final state when motion is reduced.",
+      "Do design at 360px first and keep every target at least 44px.",
+      "Do pair every right or wrong colour with a word and a check or cross icon."
+    ],
+    "donts": [
+      "Don't add a fourth hue, a dark mode, or per-chapter colours.",
+      "Don't use green or red for anything except right and wrong.",
+      "Don't round corners, add drop shadows, or glide an element into place.",
+      "Don't set headings in sentence case, wide Archivo, or light weights.",
+      "Don't put prose in condensed caps or code blocks on calico panels.",
+      "Don't build card grids or soft textbook pages."
+    ]
+  }
+}

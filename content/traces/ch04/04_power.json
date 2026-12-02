@@ -1,0 +1,1061 @@
+{
+ "file": "04_power.cpp",
+ "steps": [
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "0",
+    "half": "7929856"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2",
+    "half": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2",
+    "half": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "2",
+    "half": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5",
+    "half": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5",
+    "half": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "5",
+    "half": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10",
+    "half": "32"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10",
+    "half": "32"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "10",
+    "half": "32"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "3",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "3",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 10,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "3",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "3",
+    "b": "0",
+    "half": "0"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "3",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3",
+    "half": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3",
+    "half": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "3",
+    "b": "3",
+    "half": "3"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6",
+    "half": "27"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 14,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6",
+    "half": "27"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "3",
+    "b": "6",
+    "half": "27"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13",
+    "half": "729"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13",
+    "half": "729"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "3",
+    "b": "13",
+    "half": "729"
+   },
+   "out": "1024 in 5 calls\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 12,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 8,
+   "fn": "power",
+   "depth": 7,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 9,
+   "fn": "power",
+   "depth": 7,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 10,
+   "fn": "power",
+   "depth": 7,
+   "vars": {
+    "a": "2",
+    "b": "0"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 7,
+   "vars": {
+    "a": "2",
+    "b": "0",
+    "half": "7"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 6,
+   "vars": {
+    "a": "2",
+    "b": "1",
+    "half": "1"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "half": "2"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "half": "2"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 5,
+   "vars": {
+    "a": "2",
+    "b": "3",
+    "half": "2"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7",
+    "half": "8"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7",
+    "half": "8"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 4,
+   "vars": {
+    "a": "2",
+    "b": "7",
+    "half": "8"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15",
+    "half": "128"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15",
+    "half": "128"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 3,
+   "vars": {
+    "a": "2",
+    "b": "15",
+    "half": "128"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31",
+    "half": "32768"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 16,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31",
+    "half": "32768"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 2,
+   "vars": {
+    "a": "2",
+    "b": "31",
+    "half": "32768"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 13,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62",
+    "half": "2147483648"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 14,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62",
+    "half": "2147483648"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 18,
+   "fn": "power",
+   "depth": 1,
+   "vars": {
+    "a": "2",
+    "b": "62",
+    "half": "2147483648"
+   },
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n4611686018427387904 in 7 calls\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "1024 in 5 calls\n1594323 in 5 calls\n4611686018427387904 in 7 calls\n"
+  }
+ ],
+ "truncated": false,
+ "output": "1024 in 5 calls\n1594323 in 5 calls\n4611686018427387904 in 7 calls\n"
+}

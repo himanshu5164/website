@@ -1,0 +1,259 @@
+{
+ "file": "05_stack_queue.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{}",
+    "tickets": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "plates": "{}",
+    "tickets": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "plates": "{1}",
+    "tickets": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1}",
+    "tickets": "{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "plates": "{1}",
+    "tickets": "{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "plates": "{1, 2}",
+    "tickets": "{1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{1, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "plates": "{1, 2}",
+    "tickets": "{1, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": "stack gives "
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": "stack gives 3\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2, 3}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{1, 2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext 2 and "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext 2 and 2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{2, 3}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext 2 and 2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{1, 2}",
+    "tickets": "{-17891602, -17891602}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext 2 and 2\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "plates": "{-17891602, -17891602}",
+    "tickets": "{-17891602, -17891602}"
+   },
+   "out": "stack gives 3\nqueue gives 1\nnext 2 and 2\n"
+  }
+ ],
+ "truncated": false,
+ "output": "stack gives 3\nqueue gives 1\nnext 2 and 2\n"
+}

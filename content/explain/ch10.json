@@ -1,0 +1,450 @@
+{
+  "ch10/01_heap_array.cpp": {
+    "idea": {
+      "en": [
+        "A heap is a tree stored level by level in an array.",
+        "The children of box i are boxes 2i + 1 and 2i + 2.",
+        "The parent of box i is box (i - 1) / 2.",
+        "In a max-heap no child is bigger than its parent."
+      ],
+      "hinglish": [
+        "Heap woh tree hai jo array mein level by level rakha jaata hai.",
+        "Dabbe i ke bachche dabbe 2i + 1 aur 2i + 2 hain.",
+        "Dabbe i ka parent dabba (i - 1) / 2 hai.",
+        "Max-heap mein koi bachcha parent se bada nahi hota."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Check every box except the top.",
+        "hinglish": "Top chhod ke har dabba check karo."
+      },
+      "7": {
+        "en": "The parent of box {i}.",
+        "hinglish": "Dabbe {i} ka parent."
+      },
+      "8": {
+        "en": "Is the parent a[{parent}] ({a[parent]}) smaller than the child a[{i}] ({a[i]})?",
+        "hinglish": "Kya parent a[{parent}] ({a[parent]}), bachche a[{i}] ({a[i]}) se chhota hai?"
+      },
+      "9": {
+        "en": "The rule is broken.",
+        "hinglish": "Rule toot gaya."
+      },
+      "12": {
+        "en": "Every child obeys its parent.",
+        "hinglish": "Har bachcha rule maanta hai."
+      },
+      "16": {
+        "en": "Six values forming a heap.",
+        "hinglish": "Heap banane wali chhe values."
+      },
+      "17": {
+        "en": "Box 2 holds 40. The children of box 1 are boxes 3 and 4.",
+        "hinglish": "Dabbe 1 ke bachche dabbe 3 aur 4 hain."
+      },
+      "18": {
+        "en": "The parent of box 5 is box 2.",
+        "hinglish": "Dabbe 5 ka parent dabba 2 hai."
+      },
+      "19": {
+        "en": "Check the heap rule.",
+        "hinglish": "Heap rule check karo."
+      },
+      "20": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch10/02_insert.cpp": {
+    "idea": {
+      "en": [
+        "Put the new value in the next free box.",
+        "While it is bigger than its parent, swap them.",
+        "It stops at the top or under a bigger parent.",
+        "At most one swap per level: O(log n)."
+      ],
+      "hinglish": [
+        "Nayi value ko agle khali dabbe mein rakho.",
+        "Jab tak woh parent se badi hai, swap karo.",
+        "Top pe ya bade parent ke neeche ruk jaati hai.",
+        "Har level pe zyaada se zyaada ek swap: O(log n)."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The next free box is {n}.",
+        "hinglish": "Agla khali dabba {n} hai."
+      },
+      "7": {
+        "en": "Put ({value}) there.",
+        "hinglish": "({value}) wahan rakho."
+      },
+      "8": {
+        "en": "One more value in the heap.",
+        "hinglish": "Heap mein ek value badhi."
+      },
+      "9": {
+        "en": "Is box {i} not the top, and bigger than its parent?",
+        "hinglish": "Kya dabba {i} top nahi hai, aur parent se bada hai?"
+      },
+      "10": {
+        "en": "Find the parent of box {i}.",
+        "hinglish": "Dabbe {i} ka parent nikalo."
+      },
+      "11": {
+        "en": "Swap with the parent.",
+        "hinglish": "Parent se swap karo."
+      },
+      "12": {
+        "en": "Follow the value up to box {parent}.",
+        "hinglish": "Value ke saath dabbe {parent} tak upar jao."
+      },
+      "17": {
+        "en": "An empty heap with room for 10.",
+        "hinglish": "10 ki jagah wala khali heap."
+      },
+      "18": {
+        "en": "Nothing in it yet.",
+        "hinglish": "Abhi kuch nahi."
+      },
+      "19": {
+        "en": "Insert 20.",
+        "hinglish": "20 daalo."
+      },
+      "20": {
+        "en": "Insert 40. It climbs above 20.",
+        "hinglish": "40 daalo. Yeh 20 ke upar chadhta hai."
+      },
+      "21": {
+        "en": "Insert 10. It stays below.",
+        "hinglish": "10 daalo. Neeche hi rehta hai."
+      },
+      "22": {
+        "en": "Insert 50. It climbs to the top.",
+        "hinglish": "50 daalo. Top tak chadhta hai."
+      },
+      "23": {
+        "en": "Print the heap array.",
+        "hinglish": "Heap array print karo."
+      },
+      "24": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "26": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "27": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch10/03_remove_top.cpp": {
+    "idea": {
+      "en": [
+        "The top holds the biggest value: save it.",
+        "Move the last value to the top and shrink the heap.",
+        "Swap it down with its bigger child until the rule holds.",
+        "This takes O(log n)."
+      ],
+      "hinglish": [
+        "Top pe sabse badi value hai: use bacha lo.",
+        "Aakhri value ko top pe lao aur heap chhota karo.",
+        "Rule theek hone tak bade bachche se swap karke neeche le jao.",
+        "Isme O(log n) lagta hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Save the top value.",
+        "hinglish": "Top value bacha lo."
+      },
+      "7": {
+        "en": "The heap gets one smaller.",
+        "hinglish": "Heap ek chhota hua."
+      },
+      "8": {
+        "en": "Move the last value to the top.",
+        "hinglish": "Aakhri value top pe lao."
+      },
+      "9": {
+        "en": "Start at the top.",
+        "hinglish": "Top se shuru."
+      },
+      "10": {
+        "en": "Does box {i} have a child?",
+        "hinglish": "Kya dabbe {i} ka koi bachcha hai?"
+      },
+      "11": {
+        "en": "Its left child.",
+        "hinglish": "Uska left bachcha."
+      },
+      "12": {
+        "en": "Is the right child bigger than a[{child}] ({a[child]})?",
+        "hinglish": "Kya right bachcha a[{child}] ({a[child]}) se bada hai?"
+      },
+      "13": {
+        "en": "Choose the right child.",
+        "hinglish": "Right bachcha chuno."
+      },
+      "15": {
+        "en": "Is a[{i}] ({a[i]}) already big enough?",
+        "hinglish": "Kya a[{i}] ({a[i]}) pehle se kaafi bada hai?"
+      },
+      "16": {
+        "en": "Then stop here.",
+        "hinglish": "Toh yahin ruko."
+      },
+      "18": {
+        "en": "Swap with the bigger child.",
+        "hinglish": "Bade bachche se swap karo."
+      },
+      "19": {
+        "en": "Move down to box {child}.",
+        "hinglish": "Dabbe {child} tak neeche jao."
+      },
+      "21": {
+        "en": "Return the value we saved: {top}.",
+        "hinglish": "Bachayi value lautao: {top}."
+      },
+      "25": {
+        "en": "A max-heap.",
+        "hinglish": "Ek max-heap."
+      },
+      "26": {
+        "en": "It holds five values.",
+        "hinglish": "Isme paanch values hain."
+      },
+      "27": {
+        "en": "Take the biggest.",
+        "hinglish": "Sabse badi nikalo."
+      },
+      "28": {
+        "en": "Take the next biggest.",
+        "hinglish": "Agli sabse badi nikalo."
+      },
+      "29": {
+        "en": "Look at the new top.",
+        "hinglish": "Naya top dekho."
+      },
+      "30": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch10/04_build_heap.cpp": {
+    "idea": {
+      "en": [
+        "Leaves are already tiny heaps.",
+        "Start at the last parent and sink it.",
+        "Move up towards the top, sinking each parent.",
+        "The whole build takes only O(n)."
+      ],
+      "hinglish": [
+        "Leaves pehle se chhote heap hain.",
+        "Aakhri parent se shuru karke use neeche le jao.",
+        "Top ki taraf badhte hue har parent ko neeche le jao.",
+        "Poora build sirf O(n) leta hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Does box {i} have a child?",
+        "hinglish": "Kya dabbe {i} ka bachcha hai?"
+      },
+      "7": {
+        "en": "Its left child.",
+        "hinglish": "Uska left bachcha."
+      },
+      "8": {
+        "en": "Is the right child smaller than a[{child}] ({a[child]})?",
+        "hinglish": "Kya right bachcha a[{child}] ({a[child]}) se chhota hai?"
+      },
+      "9": {
+        "en": "Choose the right child.",
+        "hinglish": "Right bachcha chuno."
+      },
+      "11": {
+        "en": "Is a[{i}] ({a[i]}) already small enough?",
+        "hinglish": "Kya a[{i}] ({a[i]}) pehle se kaafi chhota hai?"
+      },
+      "12": {
+        "en": "This part is a heap.",
+        "hinglish": "Yeh hissa heap hai."
+      },
+      "14": {
+        "en": "Swap with the smaller child.",
+        "hinglish": "Chhote bachche se swap karo."
+      },
+      "15": {
+        "en": "Follow the value down to box {child}.",
+        "hinglish": "Value ke saath dabbe {child} tak jao."
+      },
+      "20": {
+        "en": "Six values in no order.",
+        "hinglish": "Bina order ki chhe values."
+      },
+      "21": {
+        "en": "Start with the last parent.",
+        "hinglish": "Aakhri parent se shuru."
+      },
+      "22": {
+        "en": "Sink box {i}.",
+        "hinglish": "Dabbe {i} ko neeche le jao."
+      },
+      "24": {
+        "en": "Print the heap.",
+        "hinglish": "Heap print karo."
+      },
+      "25": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "27": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "28": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch10/05_priority_queue.cpp": {
+    "idea": {
+      "en": [
+        "priority_queue from <queue> is a heap that is ready to use.",
+        "By default top is the biggest value.",
+        "With greater<int> the top is the smallest.",
+        "push and pop take O(log n), top takes O(1)."
+      ],
+      "hinglish": [
+        "<queue> ka priority_queue bana banaya heap hai.",
+        "Default mein top sabse badi value hai.",
+        "greater<int> ke saath top sabse chhoti.",
+        "push aur pop O(log n), top O(1)."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "A max-heap.",
+        "hinglish": "Max-heap."
+      },
+      "9": {
+        "en": "A min-heap.",
+        "hinglish": "Min-heap."
+      },
+      "10": {
+        "en": "Five marks.",
+        "hinglish": "Paanch marks."
+      },
+      "11": {
+        "en": "Take each mark.",
+        "hinglish": "Har mark lo."
+      },
+      "12": {
+        "en": "Push marks[{i}] ({marks[i]}) into the max-heap.",
+        "hinglish": "marks[{i}] ({marks[i]}) max-heap mein push karo."
+      },
+      "13": {
+        "en": "And into the min-heap.",
+        "hinglish": "Aur min-heap mein."
+      },
+      "15": {
+        "en": "The top of the max-heap.",
+        "hinglish": "Max-heap ka top."
+      },
+      "16": {
+        "en": "The top of the min-heap.",
+        "hinglish": "Min-heap ka top."
+      },
+      "17": {
+        "en": "While values remain.",
+        "hinglish": "Jab tak values bachi hain."
+      },
+      "18": {
+        "en": "Print the top.",
+        "hinglish": "Top print karo."
+      },
+      "19": {
+        "en": "Remove it.",
+        "hinglish": "Use hatao."
+      },
+      "21": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "22": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch10/06_top_three.cpp": {
+    "idea": {
+      "en": [
+        "Keep a min-heap of at most 3 scores.",
+        "Push each new score.",
+        "If there are 4, pop the smallest.",
+        "What remains are the 3 highest, in O(n log 3)."
+      ],
+      "hinglish": [
+        "Zyaada se zyaada 3 scores ka min-heap rakho.",
+        "Har naya score push karo.",
+        "4 ho jaayein toh sabse chhota pop karo.",
+        "Bache hue 3 sabse bade hain, O(n log 3) mein."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Seven scores.",
+        "hinglish": "Saat scores."
+      },
+      "9": {
+        "en": "A min-heap: the weakest of the best is on top.",
+        "hinglish": "Min-heap: best mein sabse kamzor top pe."
+      },
+      "10": {
+        "en": "Look at each score.",
+        "hinglish": "Har score dekho."
+      },
+      "11": {
+        "en": "Add scores[{i}] ({scores[i]}).",
+        "hinglish": "scores[{i}] ({scores[i]}) jodo."
+      },
+      "12": {
+        "en": "More than three now?",
+        "hinglish": "Teen se zyaada ho gaye?"
+      },
+      "13": {
+        "en": "Drop the smallest.",
+        "hinglish": "Sabse chhota hatao."
+      },
+      "16": {
+        "en": "While values remain.",
+        "hinglish": "Jab tak values bachi hain."
+      },
+      "17": {
+        "en": "Print the smallest of them.",
+        "hinglish": "Unme sabse chhota print karo."
+      },
+      "18": {
+        "en": "Remove it.",
+        "hinglish": "Use hatao."
+      },
+      "20": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "ch12/01_coin_change.cpp": {
+    "idea": {
+      "en": [
+        "Take the biggest note or coin that still fits.",
+        "Use as many of it as you can.",
+        "Move to the next smaller one with what is left.",
+        "For Indian coins this gives the fewest pieces."
+      ],
+      "hinglish": [
+        "Sabse bada note ya coin lo jo fit ho.",
+        "Usse jitne ho sake utne use karo.",
+        "Bache hue paise ke saath agle chhote pe jao.",
+        "Indian coins ke liye yeh sabse kam pieces deta hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The coins, biggest first.",
+        "hinglish": "Coins, bada pehle."
+      },
+      "7": {
+        "en": "The money to give back.",
+        "hinglish": "Wapas dene wale paise."
+      },
+      "8": {
+        "en": "No pieces used yet.",
+        "hinglish": "Abhi koi piece nahi."
+      },
+      "9": {
+        "en": "Try each coin.",
+        "hinglish": "Har coin try karo."
+      },
+      "10": {
+        "en": "How many coins of value coin[{i}] ({coin[i]}) fit?",
+        "hinglish": "coin[{i}] ({coin[i]}) ke kitne coins fit hote hain?"
+      },
+      "11": {
+        "en": "Were any taken ({take})?",
+        "hinglish": "Koi liya ({take})?"
+      },
+      "12": {
+        "en": "Report them.",
+        "hinglish": "Unhe batao."
+      },
+      "14": {
+        "en": "Add them to the count.",
+        "hinglish": "Ginti mein jodo."
+      },
+      "15": {
+        "en": "Keep only what is still owed.",
+        "hinglish": "Sirf bacha hua rakho."
+      },
+      "17": {
+        "en": "Print the number of pieces.",
+        "hinglish": "Pieces ki ginti print karo."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch12/02_greedy_fails.cpp": {
+    "idea": {
+      "en": [
+        "The coins are 4, 3 and 1.",
+        "Greedy takes 4 first, then needs two 1s.",
+        "Two 3s would do it with fewer coins.",
+        "A greedy method needs a proof that its choice is safe."
+      ],
+      "hinglish": [
+        "Coins 4, 3 aur 1 hain.",
+        "Greedy pehle 4 leta hai, phir do 1 chahiye.",
+        "Do 3 se kam coins mein ho jaata.",
+        "Greedy tareeke ko saboot chahiye ki uski choice safe hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "An unusual set of coins.",
+        "hinglish": "Coins ka alag sa set."
+      },
+      "7": {
+        "en": "We need 6.",
+        "hinglish": "Humein 6 chahiye."
+      },
+      "8": {
+        "en": "No coins used yet.",
+        "hinglish": "Abhi koi coin nahi."
+      },
+      "9": {
+        "en": "Try each coin, biggest first.",
+        "hinglish": "Har coin try karo, bada pehle."
+      },
+      "10": {
+        "en": "Does coin[{i}] ({coin[i]}) still fit in {amount}?",
+        "hinglish": "Kya coin[{i}] ({coin[i]}) abhi {amount} mein fit hai?"
+      },
+      "11": {
+        "en": "Take it.",
+        "hinglish": "Use lo."
+      },
+      "12": {
+        "en": "Count it.",
+        "hinglish": "Use gino."
+      },
+      "13": {
+        "en": "Print the coin.",
+        "hinglish": "Coin print karo."
+      },
+      "16": {
+        "en": "Greedy used this many coins ({used}).",
+        "hinglish": "Greedy ne itne coins ({used}) use kiye."
+      },
+      "17": {
+        "en": "The better answer uses two.",
+        "hinglish": "Behtar answer do use karta hai."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch12/03_meetings.cpp": {
+    "idea": {
+      "en": [
+        "Sort the meetings by finishing time.",
+        "Take the one that finishes first.",
+        "Skip meetings that start before the room is free.",
+        "Finishing early leaves the most room for the rest."
+      ],
+      "hinglish": [
+        "Meetings ko khatam hone ke time se sort karo.",
+        "Sabse pehle khatam hone wali lo.",
+        "Jo room khali hone se pehle shuru ho, use chhod do.",
+        "Jaldi khatam hone se baaki ke liye sabse zyaada jagah bachti hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Start times.",
+        "hinglish": "Start times."
+      },
+      "8": {
+        "en": "Finish times, in order.",
+        "hinglish": "Finish times, order mein."
+      },
+      "9": {
+        "en": "The room is free from the start.",
+        "hinglish": "Room shuru se khali."
+      },
+      "10": {
+        "en": "No meeting chosen yet.",
+        "hinglish": "Abhi koi meeting nahi."
+      },
+      "11": {
+        "en": "Look at the meetings in order.",
+        "hinglish": "Meetings order mein dekho."
+      },
+      "12": {
+        "en": "Does meeting {i} start at or after {free_at}?",
+        "hinglish": "Kya meeting {i}, {free_at} pe ya baad shuru hoti hai?"
+      },
+      "13": {
+        "en": "Choose it.",
+        "hinglish": "Use chuno."
+      },
+      "14": {
+        "en": "The room is busy until it finishes.",
+        "hinglish": "Uske khatam hone tak room busy."
+      },
+      "15": {
+        "en": "Count it.",
+        "hinglish": "Gino."
+      },
+      "18": {
+        "en": "Print how many fit.",
+        "hinglish": "Kitni fit hui, print karo."
+      },
+      "19": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch12/04_fractional_knapsack.cpp": {
+    "idea": {
+      "en": [
+        "Compare the value you get per kilo.",
+        "Take items with the best value per kilo first.",
+        "When an item does not fit, take the part that does.",
+        "Because parts are allowed, greedy gives the best total."
+      ],
+      "hinglish": [
+        "Har kilo pe milne wali value compare karo.",
+        "Sabse achhi value per kilo wale pehle lo.",
+        "Item poora fit na ho toh jitna ho utna lo.",
+        "Hisse allowed hain, isliye greedy best total deta hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Weights, best value per kilo first.",
+        "hinglish": "Weights, best value per kilo pehle."
+      },
+      "8": {
+        "en": "Their values.",
+        "hinglish": "Unki values."
+      },
+      "9": {
+        "en": "The bag holds 50.",
+        "hinglish": "Bag mein 50 aata hai."
+      },
+      "10": {
+        "en": "Value collected.",
+        "hinglish": "Ikatthi value."
+      },
+      "11": {
+        "en": "Continue while there is room.",
+        "hinglish": "Jab tak jagah hai chalo."
+      },
+      "12": {
+        "en": "Does the whole item {i} fit in {room}?",
+        "hinglish": "Kya poora item {i}, {room} mein fit hai?"
+      },
+      "13": {
+        "en": "Take its full value.",
+        "hinglish": "Poori value lo."
+      },
+      "14": {
+        "en": "The room shrinks.",
+        "hinglish": "Jagah kam hoti hai."
+      },
+      "16": {
+        "en": "Take only the share that fits.",
+        "hinglish": "Sirf fit hone wala hissa lo."
+      },
+      "17": {
+        "en": "The bag is full.",
+        "hinglish": "Bag bhar gaya."
+      },
+      "20": {
+        "en": "Print the total value.",
+        "hinglish": "Total value print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch12/05_platforms.cpp": {
+    "idea": {
+      "en": [
+        "Look at arrivals and departures in time order.",
+        "An arrival needs one more platform.",
+        "A departure frees one.",
+        "The largest number needed at once is the answer."
+      ],
+      "hinglish": [
+        "Arrivals aur departures time order mein dekho.",
+        "Arrival ko ek aur platform chahiye.",
+        "Departure ek khali karta hai.",
+        "Ek saath zaroori sabse badi ginti answer hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Arrival times, sorted.",
+        "hinglish": "Arrival times, sorted."
+      },
+      "7": {
+        "en": "Departure times, sorted.",
+        "hinglish": "Departure times, sorted."
+      },
+      "8": {
+        "en": "Next arrival.",
+        "hinglish": "Agla arrival."
+      },
+      "9": {
+        "en": "Next departure.",
+        "hinglish": "Agli departure."
+      },
+      "10": {
+        "en": "Trains standing now.",
+        "hinglish": "Abhi khadi trains."
+      },
+      "11": {
+        "en": "The most seen so far.",
+        "hinglish": "Ab tak ka sabse zyaada."
+      },
+      "12": {
+        "en": "Are arrivals left?",
+        "hinglish": "Arrivals bache hain?"
+      },
+      "13": {
+        "en": "Does arrive[{i}] ({arrive[i]}) happen before leave[{j}] ({leave[j]})?",
+        "hinglish": "Kya arrive[{i}] ({arrive[i]}), leave[{j}] ({leave[j]}) se pehle hai?"
+      },
+      "14": {
+        "en": "One more platform is in use.",
+        "hinglish": "Ek aur platform busy."
+      },
+      "15": {
+        "en": "Go to the next arrival.",
+        "hinglish": "Agle arrival pe jao."
+      },
+      "17": {
+        "en": "A train left: one platform is free.",
+        "hinglish": "Train gayi: ek platform khali."
+      },
+      "18": {
+        "en": "Go to the next departure.",
+        "hinglish": "Agli departure pe jao."
+      },
+      "20": {
+        "en": "Is this the busiest moment ({now})?",
+        "hinglish": "Kya yeh sabse busy pal ({now}) hai?"
+      },
+      "21": {
+        "en": "Remember it.",
+        "hinglish": "Yaad rakho."
+      },
+      "24": {
+        "en": "Print the number of platforms.",
+        "hinglish": "Platforms ki ginti print karo."
+      },
+      "25": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

@@ -1,0 +1,650 @@
+{
+ "file": "04_two_stacks.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "-1"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "-1",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "-1",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "-1",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "-1",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "a": "{0, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "a": "{1, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "a": "{1, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "a": "{1, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "a": "{1, 0, 0, 0, 0, 0}",
+    "left": "0",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 0, 0, 0, 0, 2}",
+    "left": "0",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "a": "{1, 0, 0, 0, 0, 2}",
+    "left": "0",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "a": "{1, 0, 0, 0, 0, 2}",
+    "left": "0",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "a": "{1, 0, 0, 0, 0, 2}",
+    "left": "0",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "a": "{1, 0, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4",
+    "a": "{1, 3, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4",
+    "a": "{1, 3, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4",
+    "a": "{1, 3, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4",
+    "a": "{1, 3, 0, 0, 0, 2}",
+    "left": "1",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 0, 0, 4, 2}",
+    "left": "1",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "5",
+    "a": "{1, 3, 0, 0, 4, 2}",
+    "left": "1",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "5",
+    "a": "{1, 3, 0, 0, 4, 2}",
+    "left": "1",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "5",
+    "a": "{1, 3, 0, 0, 4, 2}",
+    "left": "1",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "5",
+    "a": "{1, 3, 0, 0, 4, 2}",
+    "left": "2",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 0, 4, 2}",
+    "left": "2",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "6",
+    "a": "{1, 3, 5, 0, 4, 2}",
+    "left": "2",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "6",
+    "a": "{1, 3, 5, 0, 4, 2}",
+    "left": "2",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "6",
+    "a": "{1, 3, 5, 0, 4, 2}",
+    "left": "2",
+    "right": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "6",
+    "a": "{1, 3, 5, 0, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "7",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "7",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "8",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\n"
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "8",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\n"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 2 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 2 "
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 2 \n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 3, 5, 6, 4, 2}",
+    "left": "2",
+    "right": "3"
+   },
+   "out": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 2 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "full, no room for 7\nfull, no room for 8\n1 3 5 6 4 2 \n"
+}

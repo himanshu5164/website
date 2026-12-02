@@ -1,0 +1,364 @@
+{
+ "file": "07_sequential_search.cpp",
+ "steps": [
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{5, 12, 18, 23, 37, 41, 59}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "23"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{5, 12, 18, 23, 37, 41, 59}"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 8,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 12,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 13,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 17,
+   "fn": "sequential_search",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59}",
+    "n": "7",
+    "target": "20"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{5, 12, 18, 23, 37, 41, 59}"
+   },
+   "out": "3\n-1\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{5, 12, 18, 23, 37, 41, 59}"
+   },
+   "out": "3\n-1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "3\n-1\n"
+}

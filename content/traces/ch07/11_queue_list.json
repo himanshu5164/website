@@ -1,0 +1,752 @@
+{
+ "file": "11_queue_list.cpp",
+ "steps": [
+  {
+   "line": 50,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 51,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 52,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "value": "10"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "value": "10",
+    "fresh": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "value": "10",
+    "fresh": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "nullptr",
+    "value": "10",
+    "fresh": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}",
+    "value": "10",
+    "fresh": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}",
+    "value": "10",
+    "fresh": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 53,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}",
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}",
+    "value": "20",
+    "fresh": "\u2192{20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10}",
+    "rear": "\u2192{10}",
+    "value": "20",
+    "fresh": "\u2192{20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{10, 20}",
+    "value": "20",
+    "fresh": "\u2192{20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{20}",
+    "value": "20",
+    "fresh": "\u2192{20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 54,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{20}",
+    "value": "30"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{20}",
+    "value": "30",
+    "fresh": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20}",
+    "rear": "\u2192{20}",
+    "value": "30",
+    "fresh": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{20, 30}",
+    "value": "30",
+    "fresh": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}",
+    "value": "30",
+    "fresh": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 55,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 44,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "curr": "\u2192{10, 20, 30}",
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 44,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "curr": "\u2192{20, 30}",
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 44,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "curr": "\u2192{30}",
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 46,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 "
+  },
+  {
+   "line": 47,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 56,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 35,
+   "fn": "peek",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 39,
+   "fn": "peek",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \n"
+  },
+  {
+   "line": 40,
+   "fn": "peek",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 57,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 26,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 27,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{10, 20, 30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 28,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 31,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{10, 20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 32,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}",
+    "gone": "?"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 58,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 44,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "curr": "\u2192{20, 30}",
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n"
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 "
+  },
+  {
+   "line": 44,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "curr": "\u2192{30}",
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 "
+  },
+  {
+   "line": 43,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 "
+  },
+  {
+   "line": 46,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 "
+  },
+  {
+   "line": 47,
+   "fn": "display",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 59,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 26,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 27,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{20, 30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 28,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 31,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{20, 30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 32,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}",
+    "gone": "?"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 60,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 26,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 27,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "\u2192{30}",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 28,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 29,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "\u2192{30}",
+    "gone": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 31,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "gone": "\u2192{30}"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 32,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "gone": "?"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 61,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 22,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 23,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \n"
+  },
+  {
+   "line": 24,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \nunderflow\n"
+  },
+  {
+   "line": 32,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr",
+    "gone": "?"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \nunderflow\n"
+  },
+  {
+   "line": 62,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \nunderflow\n"
+  },
+  {
+   "line": 63,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "front": "nullptr",
+    "rear": "nullptr"
+   },
+   "out": "10 20 30 \nfront is 10\n20 30 \nunderflow\n"
+  }
+ ],
+ "truncated": false,
+ "output": "10 20 30 \nfront is 10\n20 30 \nunderflow\n"
+}

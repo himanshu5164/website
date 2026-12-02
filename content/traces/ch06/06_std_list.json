@@ -1,0 +1,209 @@
+{
+ "file": "06_std_list.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Believer\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Believer\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Kesariya\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Kesariya\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Levitating\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Levitating\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Perfect\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "song": "\"Perfect\"",
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\n"
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\nsongs: "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\nsongs: 3\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{\"Kesariya\", \"Levitating\", \"Perfect\"}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\nsongs: 3\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "songs": "{<error reading variable: Cannot access memory at address 0xfeeefeeefeeefeee>...}"
+   },
+   "out": "Kesariya\nLevitating\nPerfect\nsongs: 3\n"
+  }
+ ],
+ "truncated": false,
+ "output": "Kesariya\nLevitating\nPerfect\nsongs: 3\n"
+}

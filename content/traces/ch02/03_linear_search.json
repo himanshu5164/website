@@ -1,0 +1,336 @@
+{
+ "file": "03_linear_search.cpp",
+ "steps": [
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{42, 7, 19, 88, 3, 56}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "88"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{42, 7, 19, 88, 3, 56}"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 9,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 14,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 15,
+   "fn": "linear_search",
+   "depth": 1,
+   "vars": {
+    "a": "{42, 7, 19, 88, 3, 56}",
+    "n": "6",
+    "target": "100"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{42, 7, 19, 88, 3, 56}"
+   },
+   "out": "3\n-1\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "roll_numbers": "{42, 7, 19, 88, 3, 56}"
+   },
+   "out": "3\n-1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "3\n-1\n"
+}

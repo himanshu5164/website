@@ -1,0 +1,390 @@
+{
+ "file": "07_queue_array.cpp",
+ "steps": [
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"\", \"\", \"\", \"\", \"\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"\", \"\", \"\", \"\", \"\"}",
+    "front": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"\", \"\", \"\", \"\", \"\"}",
+    "front": "0",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"\", \"\", \"\", \"\"}",
+    "front": "0",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"\", \"\", \"\", \"\"}",
+    "front": "0",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"\", \"\", \"\"}",
+    "front": "0",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"\", \"\", \"\"}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"\", \"\"}",
+    "front": "0",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"\", \"\"}",
+    "front": "0",
+    "rear": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"\", \"\"}",
+    "front": "0",
+    "rear": "3"
+   },
+   "out": "serving Asha\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"\", \"\"}",
+    "front": "1",
+    "rear": "3"
+   },
+   "out": "serving Asha\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "1",
+    "rear": "3"
+   },
+   "out": "serving Asha\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "1",
+    "rear": "4"
+   },
+   "out": "serving Asha\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "1",
+    "rear": "4"
+   },
+   "out": "serving Asha\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "1",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "2",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "2",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "2",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "3",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "3",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "3",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "line": "{\"Asha\", \"Ravi\", \"Meena\", \"John\", \"\"}",
+    "front": "4",
+    "rear": "4"
+   },
+   "out": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+  }
+ ],
+ "truncated": false,
+ "output": "serving Asha\nserving Ravi\nserving Meena\nserving John\n"
+}

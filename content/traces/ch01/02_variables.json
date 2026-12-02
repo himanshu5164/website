@@ -1,0 +1,174 @@
+{
+ "file": "02_variables.cpp",
+ "steps": [
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\""
+   },
+   "out": "72 7140000000 199.5 "
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\""
+   },
+   "out": "72 7140000000 199.5 A 1 Pune\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\"",
+    "a": "100000"
+   },
+   "out": "72 7140000000 199.5 A 1 Pune\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\"",
+    "a": "100000",
+    "answer": "10000000000"
+   },
+   "out": "72 7140000000 199.5 A 1 Pune\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\"",
+    "a": "100000",
+    "answer": "10000000000"
+   },
+   "out": "72 7140000000 199.5 A 1 Pune\n100000 * 100000 = 10000000000\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "seats": "72",
+    "population": "7140000000",
+    "price": "199.5",
+    "grade": "'A'",
+    "is_open": "true",
+    "city": "\"Pune\"",
+    "a": "100000",
+    "answer": "10000000000"
+   },
+   "out": "72 7140000000 199.5 A 1 Pune\n100000 * 100000 = 10000000000\n"
+  }
+ ],
+ "truncated": false,
+ "output": "72 7140000000 199.5 A 1 Pune\n100000 * 100000 = 10000000000\n"
+}

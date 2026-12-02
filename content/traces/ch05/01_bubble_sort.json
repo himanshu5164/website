@@ -1,0 +1,1084 @@
+{
+ "file": "01_bubble_sort.cpp",
+ "steps": [
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cards": "{5, 1, 4, 2, 8}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "pass": "0",
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "0",
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "swapped": "false",
+    "pass": "0",
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "swapped": "false",
+    "pass": "0",
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "0",
+    "swapped": "false",
+    "pass": "0",
+    "a": "{5, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "0",
+    "swapped": "false",
+    "pass": "0",
+    "a": "{1, 1, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "0",
+    "swapped": "false",
+    "pass": "0",
+    "a": "{1, 5, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 5, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 5, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 5, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "1",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 5, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "1",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 4, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "1",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 5, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 5, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 5, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 5, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "2",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 5, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "2",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 2, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "5",
+    "i": "2",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "2",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "3",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "4",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 "
+  },
+  {
+   "line": 9,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 "
+  },
+  {
+   "line": 10,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 24,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "0",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 13,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 14,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 17,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 18,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "4",
+    "i": "1",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 4, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 19,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "4",
+    "i": "1",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 2, 2, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 20,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "temp": "4",
+    "i": "1",
+    "swapped": "false",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "swapped": "true",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 23,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "0",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n"
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "3",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "4",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 "
+  },
+  {
+   "line": 9,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 "
+  },
+  {
+   "line": 10,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 24,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "true",
+    "pass": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 13,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 14,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 16,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 15,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 23,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "0",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "1",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "3",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 "
+  },
+  {
+   "line": 7,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "i": "4",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 "
+  },
+  {
+   "line": 6,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 "
+  },
+  {
+   "line": 9,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 "
+  },
+  {
+   "line": 10,
+   "fn": "print",
+   "depth": 2,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 24,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 25,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "swapped": "false",
+    "pass": "2",
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 28,
+   "fn": "bubble_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{1, 2, 4, 5, 8}",
+    "n": "5"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cards": "{1, 2, 4, 5, 8}"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "cards": "{1, 2, 4, 5, 8}"
+   },
+   "out": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "1 4 2 5 8 \n1 2 4 5 8 \n1 2 4 5 8 \n"
+}

@@ -1,0 +1,1148 @@
+{
+ "file": "04_binary_search.cpp",
+ "steps": [
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "0",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "9"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "5",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "5",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "41",
+    "low": "5",
+    "high": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 8,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 9,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 17,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "3"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "3"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "3"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "3"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 17,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "1",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "3"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 13,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "0",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 21,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "5",
+    "low": "0",
+    "high": "0"
+   },
+   "out": "5\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 8,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 9,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "8",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "8",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "8",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "8",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "8",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "8",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "8",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "8",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "9",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "9",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "9",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "9",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 13,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "9",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "9",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 21,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "90",
+    "low": "9",
+    "high": "9"
+   },
+   "out": "5\n0\n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 8,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 9,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "4",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "0",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 17,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "7",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "9"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "5",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "5",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 15,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "5",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "5",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 11,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 12,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "6",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 14,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "6",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 17,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "mid": "6",
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "6"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 10,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "5"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 20,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "5"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 21,
+   "fn": "binary_search_index",
+   "depth": 1,
+   "vars": {
+    "a": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}",
+    "n": "10",
+    "target": "50",
+    "low": "6",
+    "high": "5"
+   },
+   "out": "5\n0\n9\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": "5\n0\n9\n-1\n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "prices": "{5, 12, 18, 23, 37, 41, 59, 64, 78, 90}"
+   },
+   "out": "5\n0\n9\n-1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "5\n0\n9\n-1\n"
+}

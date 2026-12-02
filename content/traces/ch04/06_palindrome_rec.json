@@ -1,0 +1,632 @@
+{
+ "file": "06_palindrome_rec.cpp",
+ "steps": [
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"level\"",
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"level\"",
+    "last": "4",
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"level\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"level\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"level\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"level\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"level\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"level\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"level\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"level\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"level\"",
+    "i": "2",
+    "j": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"level\"",
+    "i": "1",
+    "j": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"level\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"level\"",
+    "last": "4",
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"level\"",
+    "last": "4",
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"level\"",
+    "last": "4",
+    "k": "0",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"noon\"",
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"noon\"",
+    "last": "3",
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 14,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "1",
+    "j": "2"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "1",
+    "j": "2"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 14,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "1",
+    "j": "2"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "2",
+    "j": "1"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 9,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "2",
+    "j": "1"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 3,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "2",
+    "j": "1"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 2,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "1",
+    "j": "2"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"noon\"",
+    "i": "0",
+    "j": "3"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"noon\"",
+    "last": "3",
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"noon\"",
+    "last": "3",
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"noon\"",
+    "last": "3",
+    "k": "1",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"india\"",
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"india\"",
+    "last": "4",
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 8,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"india\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 11,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"india\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 12,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"india\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 15,
+   "fn": "is_pal",
+   "depth": 1,
+   "vars": {
+    "s": "\"india\"",
+    "i": "0",
+    "j": "4"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"india\"",
+    "last": "4",
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"india\"",
+    "last": "4",
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "w": "\"india\"",
+    "last": "4",
+    "k": "2",
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "words": "{\"level\", \"noon\", \"india\"}"
+   },
+   "out": "level: yes\nnoon: yes\nindia: no\n"
+  }
+ ],
+ "truncated": false,
+ "output": "level: yes\nnoon: yes\nindia: no\n"
+}

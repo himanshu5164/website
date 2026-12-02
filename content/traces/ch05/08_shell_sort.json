@@ -1,0 +1,1251 @@
+{
+ "file": "08_shell_sort.cpp",
+ "steps": [
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{23, 12, 1, 8, 34, 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "j": "3",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "j": "3",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 8, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "j": "3",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "j": "0",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "8",
+    "j": "0",
+    "i": "3",
+    "gap": "3",
+    "a": "{23, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "i": "4",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "j": "4",
+    "i": "4",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "j": "4",
+    "i": "4",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "i": "5",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "5",
+    "i": "5",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "5",
+    "i": "5",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 "
+  },
+  {
+   "line": 20,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "3",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 "
+  },
+  {
+   "line": 6,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "12",
+    "i": "1",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "12",
+    "j": "1",
+    "i": "1",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "12",
+    "j": "1",
+    "i": "1",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "2",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "2",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 1, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "2",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "1",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "1",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 12, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "1",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "0",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "1",
+    "j": "0",
+    "i": "2",
+    "gap": "1",
+    "a": "{8, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "23",
+    "i": "3",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "23",
+    "j": "3",
+    "i": "3",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "23",
+    "j": "3",
+    "i": "3",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "i": "4",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "j": "4",
+    "i": "4",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "34",
+    "j": "4",
+    "i": "4",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 8,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 9,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "5",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "5",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 2}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "5",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "4",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "4",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 34, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "4",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "3",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "3",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 23, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "3",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "2",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 11,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "2",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 12, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 12,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "2",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 10,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "1",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 14,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "card": "2",
+    "j": "1",
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 8, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 7,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 16,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \n"
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 "
+  },
+  {
+   "line": 18,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 "
+  },
+  {
+   "line": 17,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 "
+  },
+  {
+   "line": 20,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "gap": "1",
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 "
+  },
+  {
+   "line": 6,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 \n"
+  },
+  {
+   "line": 22,
+   "fn": "shell_sort",
+   "depth": 1,
+   "vars": {
+    "a": "{1, 2, 8, 12, 23, 34}",
+    "n": "6"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 \n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 8, 12, 23, 34}"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 \n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{1, 2, 8, 12, 23, 34}"
+   },
+   "out": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "after gap 3: 8 12 1 23 34 2 \nafter gap 1: 1 2 8 12 23 34 \n"
+}

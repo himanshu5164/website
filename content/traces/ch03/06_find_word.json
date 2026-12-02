@@ -1,0 +1,2806 @@
+{
+ "file": "06_find_word.cpp",
+ "steps": [
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "1",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "1",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "2",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "2",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"cat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 8,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\""
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "1",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "1",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "2",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 13,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "2",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 16,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "3",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 20,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"mat\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 8,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\""
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 9,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "0",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "1",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "2",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "3",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "4",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "5",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "6",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "7",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "8",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "9",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "10",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "11",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "12",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "13",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "14",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "15",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "16",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "17",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "18",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 11,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 12,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 15,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "k": "0",
+    "start": "19",
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 10,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 19,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 20,
+   "fn": "find_word",
+   "depth": 1,
+   "vars": {
+    "text": "\"the cat sat on the mat\"",
+    "word": "\"dog\"",
+    "n": "22",
+    "m": "3"
+   },
+   "out": "4\n19\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n19\n-1\n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n19\n-1\n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"the cat sat on the mat\""
+   },
+   "out": "4\n19\n-1\n"
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "text": "\"\u00e0I\\000\\001\\000\\000\\000\\000\\020$\\000\\001\\000\\000\\000\\000\u00ee\u00fe\u00ee\u00fe\u00ee\u00fe\""
+   },
+   "out": "4\n19\n-1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "4\n19\n-1\n"
+}

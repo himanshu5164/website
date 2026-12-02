@@ -1,0 +1,798 @@
+{
+  "ch02/01_traversal.cpp": {
+    "idea": {
+      "en": [
+        "Go through the days one by one.",
+        "Keep a running total.",
+        "Remember the index of the best day so far; when a day beats it, update it."
+      ],
+      "hinglish": [
+        "Din ek ek karke dekho.",
+        "Total jodte jao.",
+        "Ab tak ke best din ka index yaad rakho; koi din usse aage nikle toh update karo."
+      ]
+    },
+    "lines": {
+      "9": {
+        "en": "n = how many days.",
+        "hinglish": "n = kitne din."
+      },
+      "11": {
+        "en": "The total starts at 0.",
+        "hinglish": "Total 0 se shuru."
+      },
+      "12": {
+        "en": "Start by assuming day 0 is the best.",
+        "hinglish": "Shuru mein maan lo din 0 best hai."
+      },
+      "14": {
+        "en": "total = {total} + steps[{i}] ({steps[i]}).",
+        "hinglish": "total = {total} + steps[{i}] ({steps[i]}).",
+        "print": {
+          "en": "Add steps[i] to the total.",
+          "hinglish": "steps[i] ko total mein jodo."
+        }
+      },
+      "15": {
+        "en": "Is steps[{i}] ({steps[i]}) more than the best so far, steps[{best_day}] ({steps[best_day]})?",
+        "hinglish": "Kya steps[{i}] ({steps[i]}), ab tak ke best steps[{best_day}] ({steps[best_day]}) se zyaada hai?",
+        "print": {
+          "en": "Is steps[i] more than steps[best_day], the best so far?",
+          "hinglish": "Kya steps[i] ab tak ke best, steps[best_day], se zyaada hai?"
+        }
+      },
+      "16": {
+        "en": "Yes: day {i} is the new best.",
+        "hinglish": "Haan: din {i} naya best hai."
+      },
+      "20": {
+        "en": "Print the total: {total}.",
+        "hinglish": "Total print karo: {total}.",
+        "print": {
+          "en": "Print the total.",
+          "hinglish": "Total print karo."
+        }
+      },
+      "21": {
+        "en": "Print the best day: index {best_day}.",
+        "hinglish": "Best din print karo: index {best_day}.",
+        "print": {
+          "en": "Print best_day, the index of the best day.",
+          "hinglish": "best_day print karo, yaani sabse achhe din ka index."
+        }
+      }
+    }
+  },
+  "ch02/02_insert_delete.cpp": {
+    "idea": {
+      "en": [
+        "The array has room for more boxes than are in use; n counts the boxes in use.",
+        "Insert: walk from the first free box back to pos, moving each box one step right, then drop the value into the gap and add 1 to n.",
+        "Delete: move every box after pos one step left, then take 1 from n.",
+        "Both move up to n boxes, so both are O(n)."
+      ],
+      "hinglish": [
+        "Array mein use ho rahe dabbon se zyaada jagah hai; n ginta hai kitne dabbe use mein hain.",
+        "Insert: pehle khaali dabbe se pos tak peeche chalo, har dabba ek step right khiskao, phir gap mein value rakho aur n mein 1 jodo.",
+        "Delete: pos ke baad wale har dabbe ko ek step left khiskao, phir n se 1 ghatao.",
+        "Dono n tak dabbe hilate hain, isliye dono O(n) hain."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Print a[{i}] ({a[i]}).",
+        "hinglish": "a[{i}] ({a[i]}) print karo."
+      },
+      "15": {
+        "en": "Start at the first free box, a[{n}], and walk left down to pos {pos}.",
+        "hinglish": "Pehle khaali dabbe a[{n}] se shuru karke pos {pos} tak left chalo.",
+        "print": {
+          "en": "Start at the first free box, a[n], and walk left until position pos.",
+          "hinglish": "Pehle khali dabbe a[n] se shuru karo aur position pos tak left chalo."
+        }
+      },
+      "16": {
+        "en": "Move the box on the left of a[{i}] one step right into it.",
+        "hinglish": "a[{i}] ke left wala dabba ek step right, a[{i}] mein khiskao."
+      },
+      "18": {
+        "en": "The gap is at a[{pos}]: put {value} there.",
+        "hinglish": "Gap a[{pos}] pe hai: wahan {value} rakho."
+      },
+      "19": {
+        "en": "One more box in use: n = {n} + 1.",
+        "hinglish": "Ek dabba aur use mein: n = {n} + 1."
+      },
+      "24": {
+        "en": "Walk from pos {pos} towards the end.",
+        "hinglish": "pos {pos} se end ki taraf chalo.",
+        "print": {
+          "en": "Walk from position pos towards the end.",
+          "hinglish": "Position pos se end ki taraf chalo."
+        }
+      },
+      "25": {
+        "en": "Move the box after a[{i}] one step left into it.",
+        "hinglish": "a[{i}] ke baad wala dabba ek step left, a[{i}] mein khiskao."
+      },
+      "27": {
+        "en": "One box fewer in use: n = {n} - 1.",
+        "hinglish": "Ek dabba kam use mein: n = {n} - 1."
+      },
+      "31": {
+        "en": "Room for 10 people, 4 in the line so far.",
+        "hinglish": "10 logon ki jagah, abhi line mein 4."
+      },
+      "33": {
+        "en": "Someone joins at index 1 with value 15.",
+        "hinglish": "Koi index 1 pe 15 value ke saath ghusta hai."
+      },
+      "35": {
+        "en": "The person at index 3 leaves.",
+        "hinglish": "Index 3 wala chala jaata hai."
+      },
+      "37": {
+        "en": "Someone joins at index 2 with value 25.",
+        "hinglish": "Koi index 2 pe 25 value ke saath ghusta hai."
+      },
+      "38": {
+        "en": "The first person leaves.",
+        "hinglish": "Pehla banda chala jaata hai."
+      }
+    }
+  },
+  "ch02/03_linear_search.cpp": {
+    "idea": {
+      "en": [
+        "Check the boxes one by one from the left.",
+        "If a box holds the target, return its index.",
+        "If you reach the end without finding it, return -1."
+      ],
+      "hinglish": [
+        "Left se ek ek dabba check karo.",
+        "Agar dabbe mein target hai, uska index return karo.",
+        "Bina mile end tak pahunch gaye, toh -1 return karo."
+      ]
+    },
+    "lines": {
+      "9": {
+        "en": "Go through the boxes: i = 0, 1, 2 ... up to n - 1 (n = {n}).",
+        "hinglish": "Dabbon pe chalo: i = 0, 1, 2 ... n - 1 tak (n = {n}).",
+        "print": {
+          "en": "Go through the boxes from i = 0 up to n - 1.",
+          "hinglish": "Dabbon pe i = 0 se n - 1 tak chalo."
+        }
+      },
+      "10": {
+        "en": "Is a[{i}] ({a[i]}) equal to {target}?",
+        "hinglish": "Kya a[{i}] ({a[i]}) barabar hai {target} ke?"
+      },
+      "11": {
+        "en": "Found {target} at index {i}.",
+        "hinglish": "{target} index {i} pe mil gaya."
+      },
+      "14": {
+        "en": "Checked every box: {target} is not here, return -1.",
+        "hinglish": "Har dabba dekh liya: {target} nahi hai, -1 return karo."
+      },
+      "19": {
+        "en": "Search for 88.",
+        "hinglish": "88 dhoondo."
+      },
+      "20": {
+        "en": "Search for 100 (it is not there).",
+        "hinglish": "100 dhoondo (woh hai hi nahi)."
+      }
+    }
+  },
+  "ch02/04_binary_search.cpp": {
+    "idea": {
+      "en": [
+        "Keep a window from low to high where the target could still be.",
+        "Look at the middle box.",
+        "If it is the target, done. If it is smaller, throw away the left half. If bigger, throw away the right half.",
+        "If the window becomes empty, the target is not there."
+      ],
+      "hinglish": [
+        "low se high tak ek window rakho jahan target ho sakta hai.",
+        "Beech wala dabba dekho.",
+        "Wahi target hai toh ho gaya. Chhota hai toh left half phenko. Bada hai toh right half phenko.",
+        "Window khaali ho gayi, toh target hai hi nahi."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "The window starts at the first box (index 0)...",
+        "hinglish": "Window pehle dabbe (index 0) se shuru hoti hai..."
+      },
+      "9": {
+        "en": "...and ends at the last box.",
+        "hinglish": "...aur aakhri dabbe pe khatam."
+      },
+      "10": {
+        "en": "Is the window low = {low} to high = {high} still non-empty?",
+        "hinglish": "Kya window low = {low} se high = {high} abhi bhi khaali nahi?",
+        "print": {
+          "en": "Is there still a box in the window from low to high?",
+          "hinglish": "Kya low se high wali window mein abhi koi dabba bacha hai?"
+        }
+      },
+      "11": {
+        "en": "The middle of {low} and {high}: ({low} + {high}) / 2.",
+        "hinglish": "{low} aur {high} ka beech: ({low} + {high}) / 2.",
+        "print": {
+          "en": "Find the middle: (low + high) / 2.",
+          "hinglish": "Beech nikalo: (low + high) / 2."
+        }
+      },
+      "12": {
+        "en": "Is a[{mid}] ({a[mid]}) the target {target}?",
+        "hinglish": "Kya a[{mid}] ({a[mid]}) hi target {target} hai?",
+        "print": {
+          "en": "Is a[mid] equal to target?",
+          "hinglish": "Kya a[mid] target ke barabar hai?"
+        }
+      },
+      "13": {
+        "en": "Yes! {target} is at index {mid}.",
+        "hinglish": "Haan! {target} index {mid} pe hai."
+      },
+      "14": {
+        "en": "Is a[{mid}] ({a[mid]}) smaller than {target}?",
+        "hinglish": "Kya a[{mid}] ({a[mid]}), {target} se chhota hai?"
+      },
+      "15": {
+        "en": "Yes, so the target is on the right: throw away the left half. low = {mid} + 1.",
+        "hinglish": "Haan, toh target right mein hai: left half phenko. low = {mid} + 1."
+      },
+      "17": {
+        "en": "No, it is bigger: throw away the right half. high = {mid} - 1.",
+        "hinglish": "Nahi, bada hai: right half phenko. high = {mid} - 1."
+      },
+      "20": {
+        "en": "low passed high: nothing left. {target} is not here.",
+        "hinglish": "low, high se aage nikal gaya: kuch nahi bacha. {target} nahi hai."
+      },
+      "25": {
+        "en": "Search for 41.",
+        "hinglish": "41 dhoondo."
+      },
+      "26": {
+        "en": "Search for 5, the first box.",
+        "hinglish": "5 dhoondo, pehla dabba."
+      },
+      "27": {
+        "en": "Search for 90, the last box.",
+        "hinglish": "90 dhoondo, aakhri dabba."
+      },
+      "28": {
+        "en": "Search for 50, which is not there.",
+        "hinglish": "50 dhoondo, jo hai hi nahi."
+      }
+    }
+  },
+  "ch02/05_count_steps.cpp": {
+    "idea": {
+      "en": [
+        "Build sorted arrays of different sizes.",
+        "Search each one for a value bigger than everything: the worst case.",
+        "Count the checks linear search and binary search make, and compare."
+      ],
+      "hinglish": [
+        "Alag size ke sorted arrays banao.",
+        "Har ek mein sabse badi value se bhi badi value dhoondo: worst case.",
+        "Gino linear aur binary search kitne checks karte hain, aur compare karo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Linear: one more check (steps was {steps}).",
+        "hinglish": "Linear: ek aur check (steps {steps} tha).",
+        "print": {
+          "en": "Linear search: count one more check.",
+          "hinglish": "Linear search: ek aur check gino."
+        }
+      },
+      "24": {
+        "en": "Binary: one more check (steps was {steps}).",
+        "hinglish": "Binary: ek aur check (steps {steps} tha).",
+        "print": {
+          "en": "Binary search: count one more check.",
+          "hinglish": "Binary search: ek aur check gino."
+        }
+      },
+      "25": {
+        "en": "Middle of {low} and {high}.",
+        "hinglish": "{low} aur {high} ka beech."
+      },
+      "29": {
+        "en": "Too small: go right.",
+        "hinglish": "Chhota hai: right jao."
+      },
+      "31": {
+        "en": "Too big: go left.",
+        "hinglish": "Bada hai: left jao."
+      },
+      "42": {
+        "en": "Next size from the list.",
+        "hinglish": "List se agla size."
+      },
+      "45": {
+        "en": "Fill box {i} with {i} × 2 (sorted even numbers).",
+        "hinglish": "Dabba {i} mein {i} × 2 bharo (sorted even numbers)."
+      },
+      "47": {
+        "en": "2 × {n} is bigger than every number: it is never found.",
+        "hinglish": "2 × {n} har number se bada hai: kabhi nahi milega."
+      },
+      "48": {
+        "en": "Print the counts for n = {n}.",
+        "hinglish": "n = {n} ke counts print karo.",
+        "print": {
+          "en": "Print the two counts for this n.",
+          "hinglish": "Is n ke dono counts print karo."
+        }
+      }
+    }
+  },
+  "ch02/06_growth.cpp": {
+    "idea": {
+      "en": [
+        "Try n = 8, 16 and 32.",
+        "For each n, run five loop shapes and count their steps.",
+        "Watch how each count grows when n doubles: that growth is the complexity."
+      ],
+      "hinglish": [
+        "n = 8, 16 aur 32 try karo.",
+        "Har n ke liye paanch loop shapes chalao aur unke steps gino.",
+        "Dekho n double hone pe har ginti kaise badhti hai: wahi complexity hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "O(1): one step, whatever n ({n}) is.",
+        "hinglish": "O(1): ek step, n ({n}) kuch bhi ho."
+      },
+      "11": {
+        "en": "O(log n): i halves each time (i = {i}). half = {half} + 1.",
+        "hinglish": "O(log n): i har baar aadha hota hai (i = {i}). half = {half} + 1.",
+        "print": {
+          "en": "O(log n): i halves each time. Count the step in half.",
+          "hinglish": "O(log n): i har baar aadha hota hai. Step ko half mein gino."
+        }
+      },
+      "16": {
+        "en": "O(n): one step per i. line = {line} + 1.",
+        "hinglish": "O(n): har i pe ek step. line = {line} + 1.",
+        "print": {
+          "en": "O(n): one step for each i. Count it in line.",
+          "hinglish": "O(n): har i ke liye ek step. Ise line mein gino."
+        }
+      },
+      "22": {
+        "en": "O(n log n): a halving loop inside a full loop. nlogn = {nlogn} + 1.",
+        "hinglish": "O(n log n): poore loop ke andar aadha karne wala loop. nlogn = {nlogn} + 1.",
+        "print": {
+          "en": "O(n log n): a halving loop inside a full loop. Count it in nlogn.",
+          "hinglish": "O(n log n): poore loop ke andar aadha karne wala loop. Ise nlogn mein gino."
+        }
+      },
+      "29": {
+        "en": "O(n²): a full loop inside a full loop. square = {square} + 1.",
+        "hinglish": "O(n²): poore loop ke andar poora loop. square = {square} + 1.",
+        "print": {
+          "en": "O(n²): a full loop inside a full loop. Count it in square.",
+          "hinglish": "O(n²): poore loop ke andar poora loop. Ise square mein gino."
+        }
+      },
+      "33": {
+        "en": "Print all the counts for n = {n}.",
+        "hinglish": "n = {n} ke saare counts print karo.",
+        "print": {
+          "en": "Print all the counts for this n.",
+          "hinglish": "Is n ke saare counts print karo."
+        }
+      }
+    }
+  },
+  "ch02/07_insert_begin.cpp": {
+    "idea": {
+      "en": [
+        "Start at the first free box, box n.",
+        "Move each value one step right, from the last one to the first.",
+        "Put the new value in box 0.",
+        "Increase n by 1."
+      ],
+      "hinglish": [
+        "Pehle khali dabbe, dabba n, se shuru karo.",
+        "Har value ko ek step right karo, aakhri se pehli tak.",
+        "Nayi value dabba 0 mein rakho.",
+        "n ko 1 badhao."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Walk from the free box back to box 1.",
+        "hinglish": "Khali dabbe se dabba 1 tak peeche chalo."
+      },
+      "7": {
+        "en": "Move the value on the left into box {i}.",
+        "hinglish": "Left wali value dabbe {i} mein lao."
+      },
+      "9": {
+        "en": "Box 0 is free now: put ({value}) there.",
+        "hinglish": "Dabba 0 ab khali hai: ({value}) wahan rakho."
+      },
+      "10": {
+        "en": "One more box is in use.",
+        "hinglish": "Ek aur dabba use mein."
+      },
+      "14": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "15": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "16": {
+        "en": "Insert 5 at the beginning.",
+        "hinglish": "5 shuru mein daalo."
+      },
+      "17": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "18": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/08_insert_end.cpp": {
+    "idea": {
+      "en": [
+        "Check that there is a free box.",
+        "Put the new value in box n, the first free one.",
+        "Increase n by 1."
+      ],
+      "hinglish": [
+        "Dekho ki khali dabba hai.",
+        "Nayi value dabba n, pehle khali dabbe, mein rakho.",
+        "n ko 1 badhao."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Box n is free: put ({value}) there. Nothing moves.",
+        "hinglish": "Dabba n khali hai: ({value}) wahan rakho. Kuch nahi hilta."
+      },
+      "7": {
+        "en": "One more box is in use.",
+        "hinglish": "Ek aur dabba use mein."
+      },
+      "11": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "12": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "13": {
+        "en": "Insert 50 at the end.",
+        "hinglish": "50 end mein daalo."
+      },
+      "14": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "15": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/09_insert_position.cpp": {
+    "idea": {
+      "en": [
+        "Start at the first free box, box n.",
+        "Move values one step right until box pos is free.",
+        "Put the new value in box pos.",
+        "Increase n by 1."
+      ],
+      "hinglish": [
+        "Pehle khali dabbe, dabba n, se shuru karo.",
+        "Dabba pos khali hone tak values ek step right karo.",
+        "Nayi value dabba pos mein rakho.",
+        "n ko 1 badhao."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Walk back from the free box to position ({pos}).",
+        "hinglish": "Khali dabbe se position ({pos}) tak peeche chalo."
+      },
+      "7": {
+        "en": "Move the value on the left into box {i}.",
+        "hinglish": "Left wali value dabbe {i} mein lao."
+      },
+      "9": {
+        "en": "Put ({value}) into the free box.",
+        "hinglish": "({value}) khali dabbe mein rakho."
+      },
+      "10": {
+        "en": "One more box is in use.",
+        "hinglish": "Ek aur dabba use mein."
+      },
+      "14": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "15": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "16": {
+        "en": "Insert 25 at position 2.",
+        "hinglish": "25 position 2 pe daalo."
+      },
+      "17": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "18": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/10_delete_begin.cpp": {
+    "idea": {
+      "en": [
+        "Start at box 0.",
+        "Move each following value one step left.",
+        "Stop at the last box in use.",
+        "Decrease n by 1."
+      ],
+      "hinglish": [
+        "Dabba 0 se shuru karo.",
+        "Har agli value ko ek step left karo.",
+        "Use wale aakhri dabbe pe ruko.",
+        "n ko 1 ghatao."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Walk from box 0 to the second last box.",
+        "hinglish": "Dabba 0 se doosre aakhri dabbe tak chalo."
+      },
+      "7": {
+        "en": "Move the value on the right into box {i}.",
+        "hinglish": "Right wali value dabbe {i} mein lao."
+      },
+      "9": {
+        "en": "One box fewer is in use.",
+        "hinglish": "Ek dabba kam use mein."
+      },
+      "13": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "14": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "15": {
+        "en": "Delete the first value.",
+        "hinglish": "Pehli value delete karo."
+      },
+      "16": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "17": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "20": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/11_delete_end.cpp": {
+    "idea": {
+      "en": [
+        "Check that the array is not empty.",
+        "Decrease n by 1.",
+        "The old last value is no longer part of the list."
+      ],
+      "hinglish": [
+        "Dekho ki array khali nahi.",
+        "n ko 1 ghatao.",
+        "Purani aakhri value ab list ka hissa nahi."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Use one box fewer. Nothing moves.",
+        "hinglish": "Ek dabba kam use karo. Kuch nahi hilta."
+      },
+      "10": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "11": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "12": {
+        "en": "Delete the last value.",
+        "hinglish": "Aakhri value delete karo."
+      },
+      "13": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "14": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "17": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/12_delete_position.cpp": {
+    "idea": {
+      "en": [
+        "Start at box pos.",
+        "Move each following value one step left.",
+        "Stop at the last box in use.",
+        "Decrease n by 1."
+      ],
+      "hinglish": [
+        "Dabba pos se shuru karo.",
+        "Har agli value ko ek step left karo.",
+        "Use wale aakhri dabbe pe ruko.",
+        "n ko 1 ghatao."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Walk from position ({pos}) to the second last box.",
+        "hinglish": "Position ({pos}) se doosre aakhri dabbe tak chalo."
+      },
+      "7": {
+        "en": "Move the value on the right into box {i}.",
+        "hinglish": "Right wali value dabbe {i} mein lao."
+      },
+      "9": {
+        "en": "One box fewer is in use.",
+        "hinglish": "Ek dabba kam use mein."
+      },
+      "13": {
+        "en": "Six boxes, with four values.",
+        "hinglish": "Chhe dabbe, chaar values."
+      },
+      "14": {
+        "en": "Four boxes are in use.",
+        "hinglish": "Chaar dabbe use mein hain."
+      },
+      "15": {
+        "en": "Delete the value at position 1.",
+        "hinglish": "Position 1 wali value delete karo."
+      },
+      "16": {
+        "en": "Print the boxes in use.",
+        "hinglish": "Use wale dabbe print karo."
+      },
+      "17": {
+        "en": "Print one value.",
+        "hinglish": "Ek value print karo."
+      },
+      "20": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch02/13_addresses.cpp": {
+    "idea": {
+      "en": [
+        "Count how many elements are stored before the one you want.",
+        "Row by row: full rows above it, then the columns to its left.",
+        "Column by column: full columns to its left, then the rows above it.",
+        "Multiply the count by the element size and add the base address."
+      ],
+      "hinglish": [
+        "Gino ki chahiye wale element se pehle kitne element rakhe hain.",
+        "Row by row: upar ki poori rows, phir left ke columns.",
+        "Column by column: left ke poore columns, phir upar ki rows.",
+        "Count ko element size se multiply karke base address jodo."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "3 rows of 4 columns.",
+        "hinglish": "4 columns ki 3 rows."
+      },
+      "9": {
+        "en": "Pretend the array starts at address 1000.",
+        "hinglish": "Maano array address 1000 se shuru hai."
+      },
+      "10": {
+        "en": "One int takes 4 bytes.",
+        "hinglish": "Ek int 4 bytes leta hai."
+      },
+      "12": {
+        "en": "({row}) full rows of 4, plus ({col}) more elements.",
+        "hinglish": "4 ki ({row}) poori rows, aur ({col}) element."
+      },
+      "13": {
+        "en": "({col}) full columns of 3, plus ({row}) more elements.",
+        "hinglish": "3 ke ({col}) poore columns, aur ({row}) element."
+      },
+      "15": {
+        "en": "Print the element itself.",
+        "hinglish": "Element khud print karo."
+      }
+    }
+  },
+  "ch02/14_loop_rules.cpp": {
+    "idea": {
+      "en": [
+        "For a single loop, count its turns.",
+        "For loops one after another, add their counts.",
+        "For a loop inside a loop, multiply the counts.",
+        "For a loop that halves what is left, the count is about log n."
+      ],
+      "hinglish": [
+        "Single loop ke chakkar gino.",
+        "Ek ke baad ek loops ho toh unki ginti jodo.",
+        "Loop ke andar loop ho toh ginti multiply karo.",
+        "Jo loop bacha hua aadha kare, uski ginti lagbhag log n hai."
+      ]
+    },
+    "lines": {
+      "10": {
+        "en": "Single loop: step {single}.",
+        "hinglish": "Single loop: step {single}."
+      },
+      "15": {
+        "en": "First loop: total {in_a_row}.",
+        "hinglish": "Pehla loop: total {in_a_row}."
+      },
+      "18": {
+        "en": "Second loop adds to the total: {in_a_row}.",
+        "hinglish": "Doosra loop total mein jodta hai: {in_a_row}."
+      },
+      "24": {
+        "en": "Inside two loops: step {nested}.",
+        "hinglish": "Do loops ke andar: step {nested}."
+      },
+      "31": {
+        "en": "Only pairs with j after i: step {triangle}.",
+        "hinglish": "Sirf i ke baad wale j: step {triangle}."
+      },
+      "37": {
+        "en": "Halving step {halving}.",
+        "hinglish": "Aadha karne ka step {halving}."
+      }
+    }
+  }
+}

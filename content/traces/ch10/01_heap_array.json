@@ -1,0 +1,254 @@
+{
+ "file": "01_heap_array.cpp",
+ "steps": [
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}"
+   },
+   "out": "children of 30: 10 20\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\n"
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 7,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "i": "1",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 8,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "parent": "0",
+    "i": "1",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 7,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "i": "2",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 8,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "parent": "0",
+    "i": "2",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 7,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "i": "3",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 8,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "parent": "1",
+    "i": "3",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 7,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "i": "4",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 8,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "parent": "1",
+    "i": "4",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 7,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "i": "5",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 8,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "parent": "2",
+    "i": "5",
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 6,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 12,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 13,
+   "fn": "is_max_heap",
+   "depth": 1,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}",
+    "n": "6"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: 1\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "a": "{50, 30, 40, 10, 20, 35}"
+   },
+   "out": "children of 30: 10 20\nparent of 35: 40\nmax heap: 1\n"
+  }
+ ],
+ "truncated": false,
+ "output": "children of 30: 10 20\nparent of 35: 40\nmax heap: 1\n"
+}

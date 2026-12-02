@@ -1,0 +1,170 @@
+[
+  {
+    "id": "p01_product",
+    "chapter": 1,
+    "level": "easy",
+    "title": {
+      "en": "Total bill, huge order",
+      "hinglish": "Bade order ka total bill"
+    },
+    "statement": {
+      "en": "Read two integers a and b (each between -10^9 and 10^9) and print a * b.",
+      "hinglish": "Do integers a aur b read karo (dono -10^9 se 10^9 ke beech) aur a * b print karo."
+    },
+    "plain": {
+      "en": "A warehouse ships a crates, each worth b rupees. What is the order worth?",
+      "hinglish": "Ek warehouse a crates bhejta hai, har crate b rupees ka. Poora order kitne ka hua?"
+    },
+    "examples": [
+      {
+        "input": "3 4\n",
+        "output": "12\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 4\n",
+        "output": "12\n"
+      },
+      {
+        "input": "100000 100000\n",
+        "output": "10000000000\n"
+      },
+      {
+        "input": "1000000000 1000000000\n",
+        "output": "1000000000000000000\n"
+      },
+      {
+        "input": "-1000000000 1000000000\n",
+        "output": "-1000000000000000000\n"
+      },
+      {
+        "input": "0 999\n",
+        "output": "0\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "What is the biggest number an int can hold? What is the biggest possible answer here?",
+        "hinglish": "Ek int mein sabse bada number kitna aa sakta hai? Yahan sabse bada answer kitna ho sakta hai?"
+      },
+      {
+        "en": "int stops at about 2.1 * 10^9, but the answer can be 10^18. long long goes up to about 9.2 * 10^18, so read a and b as long long. Then a * b is computed in long long too.",
+        "hinglish": "int lagbhag 2.1 * 10^9 pe ruk jaata hai, par answer 10^18 tak ja sakta hai. long long lagbhag 9.2 * 10^18 tak jaata hai, isliye a aur b ko long long mein padho. Tab a * b bhi long long mein banega."
+      },
+      {
+        "en": "long long a, b;\ncin >> a >> b;\ncout << a * b << \"\\n\";",
+        "hinglish": "long long a, b;\ncin >> a >> b;\ncout << a * b << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p01_product.cpp"
+  },
+  {
+    "id": "p01_even_odd",
+    "chapter": 1,
+    "level": "easy",
+    "title": {
+      "en": "Even or odd (with negatives)",
+      "hinglish": "Even ya odd (negative bhi)"
+    },
+    "statement": {
+      "en": "First line: T. Then T lines, each with one integer n (can be negative). For each, print Even or Odd.",
+      "hinglish": "Pehli line: T. Phir T lines, har line mein ek integer n (negative bhi ho sakta hai). Har ek ke liye Even ya Odd print karo."
+    },
+    "plain": {
+      "en": "Can n people be split into pairs with nobody left alone?",
+      "hinglish": "Kya n log pairs mein bat sakte hain bina kisi ko akela chhode?"
+    },
+    "examples": [
+      {
+        "input": "3\n4\n7\n0\n",
+        "output": "Even\nOdd\nEven\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3\n4\n7\n0\n",
+        "output": "Even\nOdd\nEven\n"
+      },
+      {
+        "input": "2\n-3\n-8\n",
+        "output": "Odd\nEven\n"
+      },
+      {
+        "input": "1\n1000000000000\n",
+        "output": "Even\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The % operator gives the remainder.",
+        "hinglish": "% operator remainder deta hai."
+      },
+      {
+        "en": "Careful: in C++, -3 % 2 is -1, not 1. So checking n % 2 == 1 fails for negatives. Check n % 2 != 0 instead.",
+        "hinglish": "Dhyan do: C++ mein -3 % 2 ka answer -1 hai, 1 nahi. Isliye n % 2 == 1 negative pe fail hoga. n % 2 != 0 check karo."
+      },
+      {
+        "en": "for (int test = 1; test <= t; test++) {\n    long long n;\n    cin >> n;\n    if (n % 2 != 0) {\n        cout << \"Odd\" << \"\\n\";\n    } else {\n        cout << \"Even\" << \"\\n\";\n    }\n}",
+        "hinglish": "for (int test = 1; test <= t; test++) {\n    long long n;\n    cin >> n;\n    if (n % 2 != 0) {\n        cout << \"Odd\" << \"\\n\";\n    } else {\n        cout << \"Even\" << \"\\n\";\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p01_even_odd.cpp"
+  },
+  {
+    "id": "p01_minutes",
+    "chapter": 1,
+    "level": "easy",
+    "title": {
+      "en": "Minutes to hours",
+      "hinglish": "Minutes se hours"
+    },
+    "statement": {
+      "en": "Read m (0 ≤ m ≤ 10^6). Print it as: H hours M minutes",
+      "hinglish": "m read karo (0 ≤ m ≤ 10^6). Isko aise print karo: H hours M minutes"
+    },
+    "plain": {
+      "en": "A movie is 135 minutes long. How long is that in hours and minutes?",
+      "hinglish": "Movie 135 minute ki hai. Hours aur minutes mein kitni hui?"
+    },
+    "examples": [
+      {
+        "input": "135\n",
+        "output": "2 hours 15 minutes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "135\n",
+        "output": "2 hours 15 minutes\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0 hours 0 minutes\n"
+      },
+      {
+        "input": "60\n",
+        "output": "1 hours 0 minutes\n"
+      },
+      {
+        "input": "59\n",
+        "output": "0 hours 59 minutes\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "How many full hours fit in m minutes? What is left over?",
+        "hinglish": "m minutes mein kitne poore hours aate hain? Kitna bachta hai?"
+      },
+      {
+        "en": "Integer division m / 60 gives full hours. m % 60 gives the leftover minutes.",
+        "hinglish": "Integer division m / 60 poore hours deta hai. m % 60 bache hue minutes deta hai."
+      },
+      {
+        "en": "int hours = m / 60;\nint minutes = m % 60;\ncout << hours << \" hours \" << minutes << \" minutes\" << \"\\n\";",
+        "hinglish": "int hours = m / 60;\nint minutes = m % 60;\ncout << hours << \" hours \" << minutes << \" minutes\" << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p01_minutes.cpp"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "p03_count_vowels",
+    "chapter": 3,
+    "level": "easy",
+    "title": { "en": "Vowel counter", "hinglish": "Vowels gino" },
+    "statement": {
+      "en": "One line: a word of small letters (length 1 to 10^5). Print how many vowels (a, e, i, o, u) it has.",
+      "hinglish": "Ek line: chhote letters ka ek word (length 1 se 10^5). Batao usme kitne vowels (a, e, i, o, u) hain."
+    },
+    "plain": {
+      "en": "A word game gives 2 points for every vowel. How many vowels are in your word?",
+      "hinglish": "Ek word game har vowel ke 2 point deta hai. Tumhare word mein kitne vowels hain?"
+    },
+    "examples": [{ "input": "education\n", "output": "5\n" }],
+    "tests": [
+      { "input": "education\n", "output": "5\n" },
+      { "input": "rhythm\n", "output": "0\n" },
+      { "input": "a\n", "output": "1\n" },
+      { "input": "aeiouaeiou\n", "output": "10\n" },
+      { "input": "programming\n", "output": "3\n" }
+    ],
+    "hints": [
+      { "en": "Visit every character once and keep a counter.", "hinglish": "Har character pe ek baar jao aur ek counter rakho." },
+      { "en": "A character is a vowel if it equals 'a' or 'e' or 'i' or 'o' or 'u'. Join the five checks with ||.", "hinglish": "Character vowel hai agar woh 'a' ya 'e' ya 'i' ya 'o' ya 'u' ho. Paanchon checks ko || se jodo." },
+      { "en": "int n = s.size();\nint vowels = 0;\nfor (int i = 0; i < n; i++) {\n    char c = s[i];\n    if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {\n        vowels = vowels + 1;\n    }\n}\ncout << vowels << \"\\n\";", "hinglish": "int n = s.size();\nint vowels = 0;\nfor (int i = 0; i < n; i++) {\n    char c = s[i];\n    if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {\n        vowels = vowels + 1;\n    }\n}\ncout << vowels << \"\\n\";" }
+    ],
+    "solution": "code/practice/p03_count_vowels.cpp"
+  },
+  {
+    "id": "p03_reverse_word",
+    "chapter": 3,
+    "level": "easy",
+    "title": { "en": "Mirror writing", "hinglish": "Ulta likho" },
+    "statement": {
+      "en": "One line: a word (length 1 to 10^5). Print it reversed.",
+      "hinglish": "Ek line: ek word (length 1 se 10^5). Use ulta print karo."
+    },
+    "plain": {
+      "en": "An ambulance has its name written backwards on the front so drivers read it right in their mirror. Write any word that way.",
+      "hinglish": "Ambulance ke aage naam ulta likha hota hai taaki drivers mirror mein seedha padh sakein. Koi bhi word waise likho."
+    },
+    "examples": [{ "input": "hello\n", "output": "olleh\n" }],
+    "tests": [
+      { "input": "hello\n", "output": "olleh\n" },
+      { "input": "a\n", "output": "a\n" },
+      { "input": "ab\n", "output": "ba\n" },
+      { "input": "racecar\n", "output": "racecar\n" },
+      { "input": "abcdef\n", "output": "fedcba\n" }
+    ],
+    "hints": [
+      { "en": "Same as reversing an array in Chapter 2: swap the first and last, then move inwards.", "hinglish": "Chapter 2 ke array ulta karne jaisa hi: pehla aur aakhri swap karo, phir andar aao." },
+      { "en": "Use i = 0 and j = n - 1. While i < j, swap s[i] and s[j], then i++ and j--.", "hinglish": "i = 0 aur j = n - 1 lo. Jab tak i < j, s[i] aur s[j] swap karo, phir i++ aur j--." },
+      { "en": "int i = 0;\nint j = s.size() - 1;\nwhile (i < j) {\n    char temp = s[i];\n    s[i] = s[j];\n    s[j] = temp;\n    i = i + 1;\n    j = j - 1;\n}\ncout << s << \"\\n\";", "hinglish": "int i = 0;\nint j = s.size() - 1;\nwhile (i < j) {\n    char temp = s[i];\n    s[i] = s[j];\n    s[j] = temp;\n    i = i + 1;\n    j = j - 1;\n}\ncout << s << \"\\n\";" }
+    ],
+    "solution": "code/practice/p03_reverse_word.cpp"
+  },
+  {
+    "id": "p03_palindrome",
+    "chapter": 3,
+    "level": "easy",
+    "title": { "en": "Palindrome name", "hinglish": "Palindrome naam" },
+    "statement": {
+      "en": "One line: a word of small letters (length 1 to 10^5). Print YES if it reads the same backwards, otherwise NO.",
+      "hinglish": "Ek line: chhote letters ka ek word (length 1 se 10^5). Ulta padhne pe same ho toh YES, warna NO print karo."
+    },
+    "plain": {
+      "en": "Nitin says his name is special because it reads the same both ways. Check any name.",
+      "hinglish": "Nitin kehta hai uska naam special hai kyunki dono taraf se same padha jaata hai. Koi bhi naam check karo."
+    },
+    "examples": [{ "input": "madam\n", "output": "YES\n" }],
+    "tests": [
+      { "input": "madam\n", "output": "YES\n" },
+      { "input": "hello\n", "output": "NO\n" },
+      { "input": "a\n", "output": "YES\n" },
+      { "input": "abba\n", "output": "YES\n" },
+      { "input": "ab\n", "output": "NO\n" },
+      { "input": "abca\n", "output": "NO\n" }
+    ],
+    "hints": [
+      { "en": "Compare the first letter with the last, the second with the second-last, and so on.", "hinglish": "Pehle letter ko aakhri se milao, doosre ko second-last se, aise hi aage." },
+      { "en": "Two fingers: i = 0 and j = n - 1. One mismatch means NO. If they meet with no mismatch, YES. Even length (abba) and odd length (madam) both work with while (i < j).", "hinglish": "Do ungliyan: i = 0 aur j = n - 1. Ek bhi mismatch matlab NO. Bina mismatch mil gayi toh YES. Even length (abba) aur odd length (madam) dono while (i < j) se chalte hain." },
+      { "en": "int i = 0;\nint j = s.size() - 1;\nbool same = true;\nwhile (i < j) {\n    if (s[i] != s[j]) {\n        same = false;\n        break;\n    }\n    i = i + 1;\n    j = j - 1;\n}\nif (same) {\n    cout << \"YES\\n\";\n} else {\n    cout << \"NO\\n\";\n}", "hinglish": "int i = 0;\nint j = s.size() - 1;\nbool same = true;\nwhile (i < j) {\n    if (s[i] != s[j]) {\n        same = false;\n        break;\n    }\n    i = i + 1;\n    j = j - 1;\n}\nif (same) {\n    cout << \"YES\\n\";\n} else {\n    cout << \"NO\\n\";\n}" }
+    ],
+    "solution": "code/practice/p03_palindrome.cpp"
+  },
+  {
+    "id": "p03_toggle_case",
+    "chapter": 3,
+    "level": "easy",
+    "title": { "en": "Caps lock was on", "hinglish": "Caps lock on reh gaya" },
+    "statement": {
+      "en": "One line: a word of small and capital letters (length 1 to 10^5). Turn every small letter capital and every capital letter small. Print the result.",
+      "hinglish": "Ek line: chhote aur capital letters ka ek word (length 1 se 10^5). Har chhote letter ko capital aur har capital ko chhota karo. Result print karo."
+    },
+    "plain": {
+      "en": "You typed your message with Caps Lock on by mistake, so every letter has the wrong case. Fix it.",
+      "hinglish": "Galti se Caps Lock on rakh ke message type kar diya, ab har letter ka case ulta hai. Theek karo."
+    },
+    "examples": [{ "input": "HeLLo\n", "output": "hEllO\n" }],
+    "tests": [
+      { "input": "HeLLo\n", "output": "hEllO\n" },
+      { "input": "abc\n", "output": "ABC\n" },
+      { "input": "XYZ\n", "output": "xyz\n" },
+      { "input": "DSAisFun\n", "output": "dsaISfUN\n" },
+      { "input": "z\n", "output": "Z\n" }
+    ],
+    "hints": [
+      { "en": "Characters are numbers. 'a' - 'A' is the same gap for every letter.", "hinglish": "Characters numbers hain. 'a' - 'A' har letter ke liye same gap hai." },
+      { "en": "If s[i] is between 'a' and 'z', make it s[i] - 'a' + 'A'. Else if it is between 'A' and 'Z', make it s[i] - 'A' + 'a'. Use else if, or a letter you just changed gets changed back.", "hinglish": "Agar s[i] 'a' aur 'z' ke beech hai, use s[i] - 'a' + 'A' banao. Warna agar 'A' aur 'Z' ke beech hai, use s[i] - 'A' + 'a' banao. else if use karo, warna abhi badla hua letter wapas badal jaayega." },
+      { "en": "int n = s.size();\nfor (int i = 0; i < n; i++) {\n    if (s[i] >= 'a' && s[i] <= 'z') {\n        s[i] = s[i] - 'a' + 'A';\n    } else if (s[i] >= 'A' && s[i] <= 'Z') {\n        s[i] = s[i] - 'A' + 'a';\n    }\n}\ncout << s << \"\\n\";", "hinglish": "int n = s.size();\nfor (int i = 0; i < n; i++) {\n    if (s[i] >= 'a' && s[i] <= 'z') {\n        s[i] = s[i] - 'a' + 'A';\n    } else if (s[i] >= 'A' && s[i] <= 'Z') {\n        s[i] = s[i] - 'A' + 'a';\n    }\n}\ncout << s << \"\\n\";" }
+    ],
+    "solution": "code/practice/p03_toggle_case.cpp"
+  },
+  {
+    "id": "p03_anagram",
+    "chapter": 3,
+    "level": "medium",
+    "title": { "en": "Same letters?", "hinglish": "Same letters?" },
+    "statement": {
+      "en": "One line: two words of small letters, separated by a space (each length 1 to 10^5). Print YES if one is a rearrangement of the other, otherwise NO.",
+      "hinglish": "Ek line: chhote letters ke do words, space se alag (har ek ki length 1 se 10^5). Agar ek doosre ke letters ko jamaa ke bana ho toh YES, warna NO."
+    },
+    "plain": {
+      "en": "In a word puzzle, you can only use the letter tiles you were given. Can the tiles of the first word make the second word, using every tile?",
+      "hinglish": "Word puzzle mein sirf mile hue letter tiles use kar sakte ho. Kya pehle word ke tiles se doosra word ban sakta hai, har tile use karke?"
+    },
+    "examples": [{ "input": "listen silent\n", "output": "YES\n" }],
+    "tests": [
+      { "input": "listen silent\n", "output": "YES\n" },
+      { "input": "rat car\n", "output": "NO\n" },
+      { "input": "a a\n", "output": "YES\n" },
+      { "input": "ab abc\n", "output": "NO\n" },
+      { "input": "aab abb\n", "output": "NO\n" },
+      { "input": "triangle integral\n", "output": "YES\n" }
+    ],
+    "hints": [
+      { "en": "Order does not matter, only how many times each letter appears.", "hinglish": "Order matter nahi karta, sirf yeh ki har letter kitni baar aaya." },
+      { "en": "Keep int count[26] = {0}. The index for letter c is c - 'a'. Add 1 for each letter of the first word, take 1 for each letter of the second. All zeros means YES. Check the lengths first.", "hinglish": "int count[26] = {0} rakho. Letter c ka index c - 'a' hai. Pehle word ke har letter pe 1 jodo, doosre ke har letter pe 1 ghatao. Sab zero matlab YES. Pehle lengths check karo." },
+      { "en": "if (a.size() != b.size()) {\n    cout << \"NO\\n\";\n    return 0;\n}\nint count[26] = {0};\nint n = a.size();\nfor (int i = 0; i < n; i++) {\n    count[a[i] - 'a']++;\n    count[b[i] - 'a']--;\n}\nbool same = true;\nfor (int k = 0; k < 26; k++) {\n    if (count[k] != 0) {\n        same = false;\n    }\n}", "hinglish": "if (a.size() != b.size()) {\n    cout << \"NO\\n\";\n    return 0;\n}\nint count[26] = {0};\nint n = a.size();\nfor (int i = 0; i < n; i++) {\n    count[a[i] - 'a']++;\n    count[b[i] - 'a']--;\n}\nbool same = true;\nfor (int k = 0; k < 26; k++) {\n    if (count[k] != 0) {\n        same = false;\n    }\n}" }
+    ],
+    "solution": "code/practice/p03_anagram.cpp"
+  },
+  {
+    "id": "p03_compress",
+    "chapter": 3,
+    "level": "medium",
+    "title": { "en": "Squeeze the message", "hinglish": "Message chhota karo" },
+    "statement": {
+      "en": "One line: a word of small letters (length 1 to 10^5). Replace every run of the same letter with the letter followed by the run's length. Print the result.",
+      "hinglish": "Ek line: chhote letters ka ek word (length 1 se 10^5). Ek hi letter ke har lagaataar run ko letter aur run ki length se badlo. Result print karo."
+    },
+    "plain": {
+      "en": "Your friend texts \"hiiiiii\". Send it in short form: h1i6.",
+      "hinglish": "Dost ne \"hiiiiii\" text kiya. Use short mein bhejo: h1i6."
+    },
+    "examples": [{ "input": "aaabcc\n", "output": "a3b1c2\n" }],
+    "tests": [
+      { "input": "aaabcc\n", "output": "a3b1c2\n" },
+      { "input": "abc\n", "output": "a1b1c1\n" },
+      { "input": "z\n", "output": "z1\n" },
+      { "input": "wwwwwwwwwwb\n", "output": "w10b1\n" },
+      { "input": "aabbaa\n", "output": "a2b2a2\n" },
+      { "input": "hiiiiii\n", "output": "h1i6\n" }
+    ],
+    "hints": [
+      { "en": "Walk left to right. When a new letter starts, count how long it repeats.", "hinglish": "Left se right chalo. Jab naya letter shuru ho, gino woh kitna lamba repeat hota hai." },
+      { "en": "Inside the outer loop, use a second loop that moves i forward while s[i] is the same letter. Then add the letter and to_string(run) to the answer. A run can be 10 or more, so the count can have two digits.", "hinglish": "Bahar wale loop ke andar ek doosra loop lagao jo i ko aage badhaye jab tak s[i] same letter hai. Phir letter aur to_string(run) answer mein jodo. Run 10 ya zyaada ho sakta hai, isliye ginti do digit ki ho sakti hai." },
+      { "en": "string result = \"\";\nint i = 0;\nwhile (i < n) {\n    char c = s[i];\n    int run = 0;\n    while (i < n && s[i] == c) {\n        run = run + 1;\n        i = i + 1;\n    }\n    result += c;\n    result += to_string(run);\n}\ncout << result << \"\\n\";", "hinglish": "string result = \"\";\nint i = 0;\nwhile (i < n) {\n    char c = s[i];\n    int run = 0;\n    while (i < n && s[i] == c) {\n        run = run + 1;\n        i = i + 1;\n    }\n    result += c;\n    result += to_string(run);\n}\ncout << result << \"\\n\";" }
+    ],
+    "solution": "code/practice/p03_compress.cpp"
+  }
+]

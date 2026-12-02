@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p13_stairs",
+    "chapter": 13,
+    "level": "easy",
+    "title": {
+      "en": "Climb the stairs",
+      "hinglish": "Seedhiyan chadho"
+    },
+    "statement": {
+      "en": "Read n (1 ≤ n ≤ 10^5). You climb 1 or 2 stairs at a time. Print the number of ways, modulo 1000000007.",
+      "hinglish": "n padho (1 se 10^5). Ek baar mein 1 ya 2 seedhi. Tareekon ki ginti modulo 1000000007 print karo."
+    },
+    "plain": {
+      "en": "Read n (1 ≤ n ≤ 10^5). You climb 1 or 2 stairs at a time. Print the number of ways, modulo 1000000007.",
+      "hinglish": "n padho (1 se 10^5). Ek baar mein 1 ya 2 seedhi. Tareekon ki ginti modulo 1000000007 print karo."
+    },
+    "examples": [
+      {
+        "input": "6\n",
+        "output": "13\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n",
+        "output": "13\n"
+      },
+      {
+        "input": "1\n",
+        "output": "1\n"
+      },
+      {
+        "input": "2\n",
+        "output": "2\n"
+      },
+      {
+        "input": "10\n",
+        "output": "89\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "ways[i] is ways[i - 1] plus ways[i - 2].",
+        "hinglish": "ways[i] = ways[i - 1] + ways[i - 2]."
+      },
+      {
+        "en": "for (int i = 2; i <= n; i++) {\n    ways[i] = (ways[i - 1] + ways[i - 2]) % 1000000007;\n}",
+        "hinglish": "for (int i = 2; i <= n; i++) {\n    ways[i] = (ways[i - 1] + ways[i - 2]) % 1000000007;\n}"
+      }
+    ],
+    "solution": "code/practice/p13_stairs.cpp"
+  },
+  {
+    "id": "p13_loot",
+    "chapter": 13,
+    "level": "medium",
+    "title": {
+      "en": "Not two neighbours",
+      "hinglish": "Do padosi nahi"
+    },
+    "statement": {
+      "en": "Read n, then n non-negative numbers. Print the biggest sum using no two neighbouring numbers.",
+      "hinglish": "n padho, phir n non-negative numbers. Bina do padosi liye sabse bada sum print karo."
+    },
+    "plain": {
+      "en": "Read n, then n non-negative numbers. Print the biggest sum using no two neighbouring numbers.",
+      "hinglish": "n padho, phir n non-negative numbers. Bina do padosi liye sabse bada sum print karo."
+    },
+    "examples": [
+      {
+        "input": "4\n2 7 9 3\n",
+        "output": "11\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4\n2 7 9 3\n",
+        "output": "11\n"
+      },
+      {
+        "input": "1\n5\n",
+        "output": "5\n"
+      },
+      {
+        "input": "2\n4 9\n",
+        "output": "9\n"
+      },
+      {
+        "input": "5\n2 1 1 2 1\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "Keep the best with the last one taken and with it skipped.",
+        "hinglish": "Aakhri liya aur chhoda, dono ka best rakho."
+      },
+      {
+        "en": "long long new_take = skip + x;\nskip = max(skip, take);\ntake = new_take;",
+        "hinglish": "long long new_take = skip + x;\nskip = max(skip, take);\ntake = new_take;"
+      }
+    ],
+    "solution": "code/practice/p13_loot.cpp"
+  },
+  {
+    "id": "p13_coins",
+    "chapter": 13,
+    "level": "medium",
+    "title": {
+      "en": "Fewest coins",
+      "hinglish": "Sabse kam coins"
+    },
+    "statement": {
+      "en": "First line: n and amount (up to 10^4). Second line: n coin values. Print the fewest coins that make amount, or -1.",
+      "hinglish": "Pehli line: n aur amount (10^4 tak). Doosri line: n coins. Amount banane ke sabse kam coins print karo, ya -1."
+    },
+    "plain": {
+      "en": "First line: n and amount (up to 10^4). Second line: n coin values. Print the fewest coins that make amount, or -1.",
+      "hinglish": "Pehli line: n aur amount (10^4 tak). Doosri line: n coins. Amount banane ke sabse kam coins print karo, ya -1."
+    },
+    "examples": [
+      {
+        "input": "3 6\n1 3 4\n",
+        "output": "2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 6\n1 3 4\n",
+        "output": "2\n"
+      },
+      {
+        "input": "1 3\n2\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "2 0\n1 2\n",
+        "output": "0\n"
+      },
+      {
+        "input": "3 11\n1 2 5\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "best[a] uses best[a - coin] + 1.",
+        "hinglish": "best[a] = best[a - coin] + 1."
+      },
+      {
+        "en": "if (coin[i] <= a) {\n    best[a] = min(best[a], best[a - coin[i]] + 1);\n}",
+        "hinglish": "if (coin[i] <= a) {\n    best[a] = min(best[a], best[a - coin[i]] + 1);\n}"
+      }
+    ],
+    "solution": "code/practice/p13_coins.cpp"
+  },
+  {
+    "id": "p13_knapsack",
+    "chapter": 13,
+    "level": "medium",
+    "title": {
+      "en": "Pack the bag",
+      "hinglish": "Bag bharo"
+    },
+    "statement": {
+      "en": "First line: n and size (up to 10^4, n up to 100). Then n lines \"weight value\". Print the most value that fits, each item at most once.",
+      "hinglish": "Pehli line: n aur size (10^4 tak, n 100 tak). Phir n lines \"weight value\". Har item ek baar, sabse zyaada value print karo."
+    },
+    "plain": {
+      "en": "First line: n and size (up to 10^4, n up to 100). Then n lines \"weight value\". Print the most value that fits, each item at most once.",
+      "hinglish": "Pehli line: n aur size (10^4 tak, n 100 tak). Phir n lines \"weight value\". Har item ek baar, sabse zyaada value print karo."
+    },
+    "examples": [
+      {
+        "input": "3 5\n2 3\n3 4\n4 6\n",
+        "output": "7\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 5\n2 3\n3 4\n4 6\n",
+        "output": "7\n"
+      },
+      {
+        "input": "1 1\n2 9\n",
+        "output": "0\n"
+      },
+      {
+        "input": "2 4\n2 5\n2 5\n",
+        "output": "10\n"
+      },
+      {
+        "input": "3 6\n1 1\n5 8\n3 4\n",
+        "output": "9\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "Loop room from size down to the weight.",
+        "hinglish": "room ko size se weight tak ulta chalao."
+      },
+      {
+        "en": "for (int r = room; r >= w; r--) {\n    best[r] = max(best[r], best[r - w] + v);\n}",
+        "hinglish": "for (int r = room; r >= w; r--) {\n    best[r] = max(best[r], best[r - w] + v);\n}"
+      }
+    ],
+    "solution": "code/practice/p13_knapsack.cpp"
+  },
+  {
+    "id": "p13_lcs",
+    "chapter": 13,
+    "level": "medium",
+    "title": {
+      "en": "Letters in common",
+      "hinglish": "Common letters"
+    },
+    "statement": {
+      "en": "Two lines, each a word of up to 1000 small letters. Print the length of their longest common subsequence.",
+      "hinglish": "Do lines, har ek 1000 tak chhote letters ka word. Longest common subsequence ki length print karo."
+    },
+    "plain": {
+      "en": "Two lines, each a word of up to 1000 small letters. Print the length of their longest common subsequence.",
+      "hinglish": "Do lines, har ek 1000 tak chhote letters ka word. Longest common subsequence ki length print karo."
+    },
+    "examples": [
+      {
+        "input": "cat\ncart\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "cat\ncart\n",
+        "output": "3\n"
+      },
+      {
+        "input": "abc\nxyz\n",
+        "output": "0\n"
+      },
+      {
+        "input": "a\na\n",
+        "output": "1\n"
+      },
+      {
+        "input": "abcde\nace\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "Match: diagonal + 1. Otherwise the better of up and left.",
+        "hinglish": "Match: diagonal + 1. Warna upar aur left mein behtar."
+      },
+      {
+        "en": "if (a[i - 1] == b[j - 1]) {\n    t[i][j] = t[i - 1][j - 1] + 1;\n} else {\n    t[i][j] = max(t[i - 1][j], t[i][j - 1]);\n}",
+        "hinglish": "if (a[i - 1] == b[j - 1]) {\n    t[i][j] = t[i - 1][j - 1] + 1;\n} else {\n    t[i][j] = max(t[i - 1][j], t[i][j - 1]);\n}"
+      }
+    ],
+    "solution": "code/practice/p13_lcs.cpp"
+  },
+  {
+    "id": "p13_run",
+    "chapter": 13,
+    "level": "easy",
+    "title": {
+      "en": "Best run of days",
+      "hinglish": "Sabse achhe din"
+    },
+    "statement": {
+      "en": "Read n (1 ≤ n ≤ 10^5), then n integers. Print the biggest sum of a continuous, non-empty piece.",
+      "hinglish": "n padho, phir n integers. Lagataar (khali nahi) tukde ka sabse bada sum print karo."
+    },
+    "plain": {
+      "en": "Read n (1 ≤ n ≤ 10^5), then n integers. Print the biggest sum of a continuous, non-empty piece.",
+      "hinglish": "n padho, phir n integers. Lagataar (khali nahi) tukde ka sabse bada sum print karo."
+    },
+    "examples": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4\n",
+        "output": "6\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4\n",
+        "output": "6\n"
+      },
+      {
+        "input": "1\n-7\n",
+        "output": "-7\n"
+      },
+      {
+        "input": "3\n1 2 3\n",
+        "output": "6\n"
+      },
+      {
+        "input": "3\n-3 -1 -2\n",
+        "output": "-1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Think about what a smaller version of the problem would tell you.",
+        "hinglish": "Socho problem ka chhota version kya batayega."
+      },
+      {
+        "en": "The best piece ending here either extends the last one or starts fresh.",
+        "hinglish": "Yahan khatam hone wala best tukda ya purana badhata hai ya naya shuru karta hai."
+      },
+      {
+        "en": "here = (i == 0) ? x : max(x, here + x);\nbest = (i == 0) ? x : max(best, here);",
+        "hinglish": "here = (i == 0) ? x : max(x, here + x);\nbest = (i == 0) ? x : max(best, here);"
+      }
+    ],
+    "solution": "code/practice/p13_run.cpp"
+  }
+]

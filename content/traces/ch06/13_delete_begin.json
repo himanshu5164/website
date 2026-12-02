@@ -1,0 +1,145 @@
+{
+ "file": "13_delete_begin.cpp",
+ "steps": [
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "rest": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "?",
+    "rest": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "?",
+    "rest": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{20, 30}",
+    "head": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{30}",
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 30 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 30 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 30 \n"
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30}"
+   },
+   "out": "20 30 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "20 30 \n"
+}

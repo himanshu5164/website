@@ -1,0 +1,354 @@
+[
+  {
+    "id": "p02_max_element",
+    "chapter": 2,
+    "level": "easy",
+    "title": {
+      "en": "Warmest day",
+      "hinglish": "Sabse garam din"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers (each between -10^9 and 10^9). Print the largest.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers (har ek -10^9 se 10^9). Sabse bada print karo."
+    },
+    "plain": {
+      "en": "Temperatures in Leh this week, some below zero. What was the warmest reading?",
+      "hinglish": "Is hafte Leh ke temperatures, kuch zero se neeche. Sabse garam reading kaunsi thi?"
+    },
+    "examples": [
+      {
+        "input": "5\n3 9 -2 7 4\n",
+        "output": "9\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n3 9 -2 7 4\n",
+        "output": "9\n"
+      },
+      {
+        "input": "4\n-8 -3 -15 -4\n",
+        "output": "-3\n"
+      },
+      {
+        "input": "1\n42\n",
+        "output": "42\n"
+      },
+      {
+        "input": "3\n1000000000 -1000000000 999999999\n",
+        "output": "1000000000\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Walk through the array once and remember the best value so far.",
+        "hinglish": "Array mein ek baar chalo aur ab tak ki best value yaad rakho."
+      },
+      {
+        "en": "Do not start best at 0. If every number is negative, 0 would wrongly win. Start best at a[0].",
+        "hinglish": "best ko 0 se shuru mat karo. Agar saare number negative hain toh 0 galti se jeet jaayega. best = a[0] se shuru karo."
+      },
+      {
+        "en": "long long best = a[0];\nfor (int i = 0; i < n; i++) {\n    if (a[i] > best) {\n        best = a[i];\n    }\n}\ncout << best << \"\\n\";",
+        "hinglish": "long long best = a[0];\nfor (int i = 0; i < n; i++) {\n    if (a[i] > best) {\n        best = a[i];\n    }\n}\ncout << best << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p02_max_element.cpp"
+  },
+  {
+    "id": "p02_count_target",
+    "chapter": 2,
+    "level": "easy",
+    "title": {
+      "en": "Count the votes",
+      "hinglish": "Votes gino"
+    },
+    "statement": {
+      "en": "First line: n and x. Second line: n integers. Print how many times x appears.",
+      "hinglish": "Pehli line: n aur x. Doosri line: n integers. Batao x kitni baar aaya."
+    },
+    "plain": {
+      "en": "Each number is the candidate a voter picked. How many votes did candidate x get?",
+      "hinglish": "Har number ek voter ka chuna hua candidate hai. Candidate x ko kitne vote mile?"
+    },
+    "examples": [
+      {
+        "input": "6 2\n1 2 3 2 2 1\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6 2\n1 2 3 2 2 1\n",
+        "output": "3\n"
+      },
+      {
+        "input": "4 9\n1 2 3 4\n",
+        "output": "0\n"
+      },
+      {
+        "input": "3 5\n5 5 5\n",
+        "output": "3\n"
+      },
+      {
+        "input": "1 -1\n-1\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "This is linear search that does not stop at the first match.",
+        "hinglish": "Yeh linear search hi hai, bas pehle match pe rukna nahi hai."
+      },
+      {
+        "en": "Keep a counter starting at 0. Add 1 every time a[i] == x.",
+        "hinglish": "Ek counter 0 se shuru karo. Jab bhi a[i] == x ho, 1 badhao."
+      },
+      {
+        "en": "int count = 0;\nfor (int i = 0; i < n; i++) {\n    if (a[i] == x) {\n        count = count + 1;\n    }\n}\ncout << count << \"\\n\";",
+        "hinglish": "int count = 0;\nfor (int i = 0; i < n; i++) {\n    if (a[i] == x) {\n        count = count + 1;\n    }\n}\ncout << count << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p02_count_target.cpp"
+  },
+  {
+    "id": "p02_reverse",
+    "chapter": 2,
+    "level": "easy",
+    "title": {
+      "en": "Reverse the queue",
+      "hinglish": "Line ulti karo"
+    },
+    "statement": {
+      "en": "First line: n. Second line: n integers. Print them in reverse order, space separated. Do it by swapping inside the array.",
+      "hinglish": "Pehli line: n. Doosri line: n integers. Unhe ulte order mein print karo, space ke saath. Array ke andar swap karke karo."
+    },
+    "plain": {
+      "en": "The last person in line should now be first, and the first should be last.",
+      "hinglish": "Line ka aakhri banda ab pehla ho, aur pehla aakhri."
+    },
+    "examples": [
+      {
+        "input": "5\n1 2 3 4 5\n",
+        "output": "5 4 3 2 1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n1 2 3 4 5\n",
+        "output": "5 4 3 2 1\n"
+      },
+      {
+        "input": "4\n10 20 30 40\n",
+        "output": "40 30 20 10\n"
+      },
+      {
+        "input": "1\n7\n",
+        "output": "7\n"
+      },
+      {
+        "input": "2\n-1 1\n",
+        "output": "1 -1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Who swaps with whom? The first with the last, the second with the second-last...",
+        "hinglish": "Kaun kisse swap karega? Pehla aakhri se, doosra second-last se..."
+      },
+      {
+        "en": "Use two pointers: i = 0 and j = n - 1. Swap, then move i right and j left. Stop when they meet.",
+        "hinglish": "Do pointers lo: i = 0 aur j = n - 1. Swap karo, phir i ko right aur j ko left le jao. Jab mil jaayein, ruk jao."
+      },
+      {
+        "en": "int i = 0;\nint j = n - 1;\nwhile (i < j) {\n    int temp = a[i];\n    a[i] = a[j];\n    a[j] = temp;\n    i = i + 1;\n    j = j - 1;\n}",
+        "hinglish": "int i = 0;\nint j = n - 1;\nwhile (i < j) {\n    int temp = a[i];\n    a[i] = a[j];\n    a[j] = temp;\n    i = i + 1;\n    j = j - 1;\n}"
+      }
+    ],
+    "solution": "code/practice/p02_reverse.cpp"
+  },
+  {
+    "id": "p02_second_largest",
+    "chapter": 2,
+    "level": "easy",
+    "title": {
+      "en": "Silver medal",
+      "hinglish": "Silver medal"
+    },
+    "statement": {
+      "en": "First line: n. Second line: n integers. Print the second largest DISTINCT value, or -1 if there is none.",
+      "hinglish": "Pehli line: n. Doosri line: n integers. Doosri sabse badi ALAG value print karo, agar nahi hai toh -1."
+    },
+    "plain": {
+      "en": "Race scores. If two people tie for first, they share gold, and silver goes to the next different score.",
+      "hinglish": "Race ke scores. Agar do log first pe tie hain, dono ko gold, aur silver agle alag score ko milega."
+    },
+    "examples": [
+      {
+        "input": "5\n4 9 9 2 7\n",
+        "output": "7\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n4 9 9 2 7\n",
+        "output": "7\n"
+      },
+      {
+        "input": "3\n5 5 5\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "1\n10\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "4\n-3 -1 -2 -1\n",
+        "output": "-2\n"
+      },
+      {
+        "input": "2\n1 2\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You could sort, but can you do it in one pass, remembering two values?",
+        "hinglish": "Sort kar sakte ho, par kya ek hi pass mein do values yaad rakh ke ho sakta hai?"
+      },
+      {
+        "en": "Keep first and second. A new value bigger than first pushes first down to second. A value between them (strictly) becomes second. Equal to first? Ignore it.",
+        "hinglish": "first aur second rakho. first se badi value aaye toh first neeche second ban jaata hai. Dono ke beech (strictly) ki value second banti hai. first ke barabar? Ignore karo."
+      },
+      {
+        "en": "if (a[i] > first) {\n    second = first;\n    has_second = true;\n    first = a[i];\n} else if (a[i] < first) {\n    if (!has_second || a[i] > second) {\n        second = a[i];\n        has_second = true;\n    }\n}",
+        "hinglish": "if (a[i] > first) {\n    second = first;\n    has_second = true;\n    first = a[i];\n} else if (a[i] < first) {\n    if (!has_second || a[i] > second) {\n        second = a[i];\n        has_second = true;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p02_second_largest.cpp"
+  },
+  {
+    "id": "p02_first_occurrence",
+    "chapter": 2,
+    "level": "medium",
+    "title": {
+      "en": "First booking of the day",
+      "hinglish": "Din ki pehli booking"
+    },
+    "statement": {
+      "en": "First line: n and x. Second line: n integers sorted in non-decreasing order. Print the FIRST index of x (0-based), or -1. Aim for O(log n).",
+      "hinglish": "Pehli line: n aur x. Doosri line: n integers, chhote se bade order mein (repeat ho sakte hain). x ka PEHLA index print karo (0 se), ya -1. O(log n) mein karo."
+    },
+    "plain": {
+      "en": "Booking times are sorted. Several people booked 10 o'clock. Who was the first of them in the list?",
+      "hinglish": "Booking times sorted hain. Kai logon ne 10 baje book kiya. List mein unme se pehla kaun hai?"
+    },
+    "examples": [
+      {
+        "input": "7 4\n1 2 4 4 4 6 9\n",
+        "output": "2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "7 4\n1 2 4 4 4 6 9\n",
+        "output": "2\n"
+      },
+      {
+        "input": "5 3\n1 2 4 5 6\n",
+        "output": "-1\n"
+      },
+      {
+        "input": "4 8\n8 8 8 8\n",
+        "output": "0\n"
+      },
+      {
+        "input": "1 1\n1\n",
+        "output": "0\n"
+      },
+      {
+        "input": "6 9\n1 2 3 4 5 9\n",
+        "output": "5\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Normal binary search stops at ANY match. You need the leftmost one.",
+        "hinglish": "Normal binary search KISI bhi match pe ruk jaata hai. Tumhe sabse left wala chahiye."
+      },
+      {
+        "en": "When a[mid] == x, write down mid as a possible answer, then keep searching the LEFT half (high = mid - 1).",
+        "hinglish": "Jab a[mid] == x ho, mid ko possible answer note karo, phir LEFT half mein search jaari rakho (high = mid - 1)."
+      },
+      {
+        "en": "int mid = (low + high) / 2;\nif (a[mid] == x) {\n    answer = mid;\n    high = mid - 1;\n} else if (a[mid] < x) {\n    low = mid + 1;\n} else {\n    high = mid - 1;\n}",
+        "hinglish": "int mid = (low + high) / 2;\nif (a[mid] == x) {\n    answer = mid;\n    high = mid - 1;\n} else if (a[mid] < x) {\n    low = mid + 1;\n} else {\n    high = mid - 1;\n}"
+      }
+    ],
+    "solution": "code/practice/p02_first_occurrence.cpp"
+  },
+  {
+    "id": "p02_pair_sum",
+    "chapter": 2,
+    "level": "medium",
+    "title": {
+      "en": "Two gifts, exact budget",
+      "hinglish": "Do gifts, exact budget"
+    },
+    "statement": {
+      "en": "First line: n and k. Second line: n integers sorted in non-decreasing order. Print YES if two different positions i < j have a[i] + a[j] == k, else NO. Aim for O(n).",
+      "hinglish": "Pehli line: n aur k. Doosri line: n integers sorted order mein. Agar do alag positions i < j hain jinka a[i] + a[j] == k, toh YES, warna NO. O(n) mein karo."
+    },
+    "plain": {
+      "en": "Gift prices are sorted. You have exactly k rupees and want to buy two gifts that use all of it.",
+      "hinglish": "Gift ke prices sorted hain. Tumhare paas exactly k rupees hain aur do gifts lene hain jo poora paisa use karein."
+    },
+    "examples": [
+      {
+        "input": "5 9\n1 3 4 5 8\n",
+        "output": "YES\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 9\n1 3 4 5 8\n",
+        "output": "YES\n"
+      },
+      {
+        "input": "4 100\n1 2 3 4\n",
+        "output": "NO\n"
+      },
+      {
+        "input": "3 10\n5 6 7\n",
+        "output": "NO\n"
+      },
+      {
+        "input": "2 10\n5 5\n",
+        "output": "YES\n"
+      },
+      {
+        "input": "1 4\n2\n",
+        "output": "NO\n"
+      },
+      {
+        "input": "4 -3\n-5 -1 2 6\n",
+        "output": "YES\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Brute force: try every pair, O(n^2). The array is sorted. How can that help?",
+        "hinglish": "Brute force: har pair try karo, O(n^2). Array sorted hai. Isse kya fayda?"
+      },
+      {
+        "en": "Put one pointer at the cheapest gift and one at the costliest. Sum too small? Move the left pointer right. Too big? Move the right pointer left.",
+        "hinglish": "Ek pointer sabse saste gift pe, ek sabse mehenge pe. Sum chhota hai? Left pointer ko right le jao. Bada hai? Right pointer ko left."
+      },
+      {
+        "en": "int i = 0;\nint j = n - 1;\nwhile (i < j) {\n    long long sum = a[i] + a[j];\n    if (sum == k) {\n        found = true;\n        break;\n    } else if (sum < k) {\n        i = i + 1;\n    } else {\n        j = j - 1;\n    }\n}",
+        "hinglish": "int i = 0;\nint j = n - 1;\nwhile (i < j) {\n    long long sum = a[i] + a[j];\n    if (sum == k) {\n        found = true;\n        break;\n    } else if (sum < k) {\n        i = i + 1;\n    } else {\n        j = j - 1;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p02_pair_sum.cpp"
+  }
+]

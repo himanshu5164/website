@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "source serif 4",
+        "createdAt": "2026-11-28T12:51:49.971Z",
+        "reason": "model judgment: Source Serif 4 is the print book's face (book/pdf.css); PRODUCT.md Brand Commitments and DESIGN.md mark the print book as separate styling, out of the site's design system"
+      }
+    ]
+  }
+}

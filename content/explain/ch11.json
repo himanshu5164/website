@@ -1,0 +1,574 @@
+{
+  "ch11/01_adjacency_matrix.cpp": {
+    "idea": {
+      "en": [
+        "Number the cities 0 to n - 1.",
+        "g[a][b] is 1 when a road joins a and b.",
+        "For a two-way road, set both directions.",
+        "The row total of a city is its number of roads."
+      ],
+      "hinglish": [
+        "Cities ko 0 se n - 1 number do.",
+        "a aur b ke beech road ho toh g[a][b] 1.",
+        "Do-tarfa road ke liye dono directions set karo.",
+        "City ki row ka total uski roads ki ginti hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "A 4 by 4 table, all zero.",
+        "hinglish": "4 by 4 table, sab zero."
+      },
+      "7": {
+        "en": "Where each road starts.",
+        "hinglish": "Har road kahan se shuru."
+      },
+      "8": {
+        "en": "Where each road ends.",
+        "hinglish": "Har road kahan khatam."
+      },
+      "9": {
+        "en": "Add the roads one by one.",
+        "hinglish": "Roads ek ek karke jodo."
+      },
+      "10": {
+        "en": "Mark road {e} in one direction.",
+        "hinglish": "Road {e} ek direction mein likho."
+      },
+      "11": {
+        "en": "And in the other direction.",
+        "hinglish": "Aur doosri direction mein."
+      },
+      "13": {
+        "en": "Go through the cities.",
+        "hinglish": "Cities pe jao."
+      },
+      "14": {
+        "en": "Start counting for city {v}.",
+        "hinglish": "City {v} ki ginti shuru."
+      },
+      "15": {
+        "en": "Look along row {v}.",
+        "hinglish": "Row {v} mein dekho."
+      },
+      "16": {
+        "en": "Add g[{v}][{u}] to the degree.",
+        "hinglish": "g[{v}][{u}] degree mein jodo."
+      },
+      "18": {
+        "en": "Print the number of roads of city {v}.",
+        "hinglish": "City {v} ki roads print karo."
+      },
+      "20": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/02_adjacency_list.cpp": {
+    "idea": {
+      "en": [
+        "Each city keeps a linked list of its neighbours.",
+        "A two-way road goes into two lists.",
+        "Only real roads use memory.",
+        "To visit the neighbours, walk the list."
+      ],
+      "hinglish": [
+        "Har city apne padosiyon ki linked list rakhti hai.",
+        "Do-tarfa road do lists mein jaati hai.",
+        "Sirf asli roads memory leti hain.",
+        "Padosi dekhne ke liye list pe chalo."
+      ]
+    },
+    "lines": {
+      "11": {
+        "en": "Add {b} to the list of {a}.",
+        "hinglish": "{a} ki list mein {b} jodo."
+      },
+      "12": {
+        "en": "Add {a} to the list of {b}.",
+        "hinglish": "{b} ki list mein {a} jodo."
+      },
+      "16": {
+        "en": "Four empty lists.",
+        "hinglish": "Chaar khali lists."
+      },
+      "17": {
+        "en": "Road 0 - 1.",
+        "hinglish": "Road 0 - 1."
+      },
+      "18": {
+        "en": "Road 0 - 2.",
+        "hinglish": "Road 0 - 2."
+      },
+      "19": {
+        "en": "Road 1 - 2.",
+        "hinglish": "Road 1 - 2."
+      },
+      "20": {
+        "en": "Road 2 - 3.",
+        "hinglish": "Road 2 - 3."
+      },
+      "21": {
+        "en": "Go through the cities.",
+        "hinglish": "Cities pe jao."
+      },
+      "22": {
+        "en": "Print the city number {v}.",
+        "hinglish": "City number {v} print karo."
+      },
+      "23": {
+        "en": "Walk the neighbour list of city {v}.",
+        "hinglish": "City {v} ki padosi list pe chalo."
+      },
+      "24": {
+        "en": "Print a neighbour.",
+        "hinglish": "Ek padosi print karo."
+      },
+      "26": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "28": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/03_bfs.cpp": {
+    "idea": {
+      "en": [
+        "Visit the start, then all cities one road away, then two roads away.",
+        "A queue keeps them in that order.",
+        "Mark a city when you add it, so it is added once.",
+        "The first distance found is the shortest."
+      ],
+      "hinglish": [
+        "Pehle start, phir ek road door ki saari cities, phir do road door.",
+        "Queue unhe isi order mein rakhti hai.",
+        "City jodte waqt hi mark karo, taaki ek baar jude.",
+        "Pehli mili distance sabse chhoti hoti hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The graph as a table.",
+        "hinglish": "Graph ek table mein."
+      },
+      "11": {
+        "en": "-1 means not reached yet.",
+        "hinglish": "-1 matlab abhi nahi pahunche."
+      },
+      "12": {
+        "en": "The queue.",
+        "hinglish": "Queue."
+      },
+      "13": {
+        "en": "Front of the queue.",
+        "hinglish": "Queue ka aage."
+      },
+      "14": {
+        "en": "Back of the queue.",
+        "hinglish": "Queue ka peeche."
+      },
+      "15": {
+        "en": "Put city 0 in the queue.",
+        "hinglish": "City 0 queue mein daalo."
+      },
+      "16": {
+        "en": "It is 0 roads from itself.",
+        "hinglish": "Woh khud se 0 road door hai."
+      },
+      "17": {
+        "en": "Is a city waiting? front ({front}), rear ({rear}).",
+        "hinglish": "Koi city intezaar mein? front ({front}), rear ({rear})."
+      },
+      "18": {
+        "en": "Take the next city.",
+        "hinglish": "Agli city lo."
+      },
+      "19": {
+        "en": "Visit city {v}.",
+        "hinglish": "City {v} dekho."
+      },
+      "20": {
+        "en": "Check every possible neighbour.",
+        "hinglish": "Har possible padosi check karo."
+      },
+      "21": {
+        "en": "Is {u} a new neighbour of {v}?",
+        "hinglish": "Kya {u}, {v} ka naya padosi hai?"
+      },
+      "22": {
+        "en": "It is one road further than city {v}.",
+        "hinglish": "Woh city {v} se ek road aage hai."
+      },
+      "23": {
+        "en": "It waits in the queue.",
+        "hinglish": "Woh queue mein intezaar karta hai."
+      },
+      "27": {
+        "en": "Print the distance to city 4.",
+        "hinglish": "City 4 ki distance print karo."
+      },
+      "28": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/04_dfs.cpp": {
+    "idea": {
+      "en": [
+        "Mark the city and visit it.",
+        "Follow the first road to a new city, and repeat from there.",
+        "When there is no new neighbour, go back.",
+        "The call stack remembers the way back."
+      ],
+      "hinglish": [
+        "City mark karo aur dekho.",
+        "Nayi city ki pehli road pakdo, aur wahan se dohrao.",
+        "Naya padosi na ho toh wapas jao.",
+        "Call stack wapsi ka raasta yaad rakhta hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Mark city {v} as seen.",
+        "hinglish": "City {v} ko seen mark karo."
+      },
+      "7": {
+        "en": "Visit city {v}.",
+        "hinglish": "City {v} dekho."
+      },
+      "8": {
+        "en": "Check every possible neighbour.",
+        "hinglish": "Har possible padosi check karo."
+      },
+      "9": {
+        "en": "Is {u} an unseen neighbour of {v}?",
+        "hinglish": "Kya {u}, {v} ka unseen padosi hai?"
+      },
+      "10": {
+        "en": "Go deeper, to city {u}.",
+        "hinglish": "Aur andar, city {u} pe jao."
+      },
+      "16": {
+        "en": "The graph as a table.",
+        "hinglish": "Graph ek table mein."
+      },
+      "21": {
+        "en": "Nothing seen yet.",
+        "hinglish": "Abhi kuch seen nahi."
+      },
+      "22": {
+        "en": "Start at city 0.",
+        "hinglish": "City 0 se shuru."
+      },
+      "23": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "24": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/05_dijkstra.cpp": {
+    "idea": {
+      "en": [
+        "Keep the best distance known to each city.",
+        "Pick the nearest city that is not finished.",
+        "See whether going through it shortens other distances.",
+        "It needs all road lengths to be 0 or more."
+      ],
+      "hinglish": [
+        "Har city ki ab tak ki sabse achhi distance rakho.",
+        "Sabse paas wali adhoori city chuno.",
+        "Dekho uske raaste se doosri distances chhoti hoti hain kya.",
+        "Saari road lambaiyan 0 ya zyaada honi chahiye."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Road lengths. 0 means no road.",
+        "hinglish": "Road lambaiyan. 0 matlab road nahi."
+      },
+      "10": {
+        "en": "City 0 is at distance 0. The others are unknown.",
+        "hinglish": "City 0 ki distance 0. Baaki anjaan."
+      },
+      "11": {
+        "en": "No city is finished.",
+        "hinglish": "Koi city poori nahi."
+      },
+      "12": {
+        "en": "One round per city.",
+        "hinglish": "Har city ke liye ek round."
+      },
+      "13": {
+        "en": "No city chosen yet.",
+        "hinglish": "Abhi koi city nahi chuni."
+      },
+      "14": {
+        "en": "Look at every city.",
+        "hinglish": "Har city dekho."
+      },
+      "15": {
+        "en": "Is city {u} unfinished and nearer than the choice so far?",
+        "hinglish": "Kya city {u} adhoori aur ab tak ki choice se paas hai?"
+      },
+      "16": {
+        "en": "Choose city {u}.",
+        "hinglish": "City {u} chuno."
+      },
+      "19": {
+        "en": "City {v} is finished: its distance is final.",
+        "hinglish": "City {v} poori: uski distance pakki."
+      },
+      "20": {
+        "en": "Check the roads out of city {v}.",
+        "hinglish": "City {v} ki roads check karo."
+      },
+      "21": {
+        "en": "Is the way through {v} to {u} shorter?",
+        "hinglish": "Kya {v} se {u} ka raasta chhota hai?"
+      },
+      "22": {
+        "en": "Yes: record the shorter distance.",
+        "hinglish": "Haan: chhoti distance likho."
+      },
+      "26": {
+        "en": "Print every distance.",
+        "hinglish": "Har distance print karo."
+      },
+      "27": {
+        "en": "Print dist[{u}] ({dist[u]}).",
+        "hinglish": "dist[{u}] ({dist[u]}) print karo."
+      },
+      "29": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/06_prim.cpp": {
+    "idea": {
+      "en": [
+        "Start the network with one city.",
+        "Always add the outside city with the cheapest road into the network.",
+        "Then update the cheapest roads of the rest.",
+        "The result is a minimum spanning tree."
+      ],
+      "hinglish": [
+        "Network ek city se shuru karo.",
+        "Hamesha woh bahar wali city jodo jiski network tak sabse sasti road ho.",
+        "Phir baaki ki sabse sasti roads update karo.",
+        "Result minimum spanning tree hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Road costs. 0 means no road.",
+        "hinglish": "Road ke costs. 0 matlab road nahi."
+      },
+      "10": {
+        "en": "City 0 costs nothing to add.",
+        "hinglish": "City 0 jodne ka cost zero."
+      },
+      "11": {
+        "en": "No city is in the network.",
+        "hinglish": "Network mein koi city nahi."
+      },
+      "12": {
+        "en": "Total cost so far.",
+        "hinglish": "Ab tak ka total."
+      },
+      "13": {
+        "en": "Add one city per round.",
+        "hinglish": "Har round mein ek city."
+      },
+      "14": {
+        "en": "No city chosen yet.",
+        "hinglish": "Abhi koi city nahi chuni."
+      },
+      "15": {
+        "en": "Look at every city.",
+        "hinglish": "Har city dekho."
+      },
+      "16": {
+        "en": "Is city {u} outside and cheaper to connect?",
+        "hinglish": "Kya city {u} bahar aur jodne mein sasti hai?"
+      },
+      "17": {
+        "en": "Choose city {u}.",
+        "hinglish": "City {u} chuno."
+      },
+      "20": {
+        "en": "Add city {v} to the network.",
+        "hinglish": "City {v} network mein jodo."
+      },
+      "21": {
+        "en": "Pay for its cheapest road.",
+        "hinglish": "Uski sabse sasti road ka paisa do."
+      },
+      "22": {
+        "en": "Check the roads out of city {v}.",
+        "hinglish": "City {v} ki roads dekho."
+      },
+      "23": {
+        "en": "Does {v} offer city {u} a cheaper road?",
+        "hinglish": "Kya {v} se city {u} ko sasti road milti hai?"
+      },
+      "24": {
+        "en": "Remember the cheaper road.",
+        "hinglish": "Sasti road yaad rakho."
+      },
+      "28": {
+        "en": "Print the total cost.",
+        "hinglish": "Total cost print karo."
+      },
+      "29": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/07_kruskal.cpp": {
+    "idea": {
+      "en": [
+        "Look at the roads from cheapest to dearest.",
+        "Take a road if its two cities are not yet connected.",
+        "Each group of connected cities has one boss.",
+        "Joining two groups makes one boss follow the other."
+      ],
+      "hinglish": [
+        "Roads ko sasti se mehngi tak dekho.",
+        "Road tabhi lo jab uski dono cities abhi judi na hon.",
+        "Judi cities ke har group ka ek boss hai.",
+        "Do groups jodne pe ek boss doosre ke peeche aata hai."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Is {v} its own boss?",
+        "hinglish": "Kya {v} khud apna boss hai?"
+      },
+      "7": {
+        "en": "Go up to the boss of {v}.",
+        "hinglish": "{v} ke boss tak upar jao."
+      },
+      "9": {
+        "en": "This is the boss of the group: {v}.",
+        "hinglish": "Group ka boss: {v}."
+      },
+      "14": {
+        "en": "The first city of each road.",
+        "hinglish": "Har road ki pehli city."
+      },
+      "15": {
+        "en": "The second city of each road.",
+        "hinglish": "Har road ki doosri city."
+      },
+      "16": {
+        "en": "The length of each road.",
+        "hinglish": "Har road ki lambai."
+      },
+      "17": {
+        "en": "Every city is alone.",
+        "hinglish": "Har city akeli."
+      },
+      "18": {
+        "en": "Total cost so far.",
+        "hinglish": "Ab tak ka total."
+      },
+      "19": {
+        "en": "Take the roads in order of length.",
+        "hinglish": "Roads lambai ke order mein lo."
+      },
+      "20": {
+        "en": "Boss of the first end of road {e}.",
+        "hinglish": "Road {e} ke pehle sire ka boss."
+      },
+      "21": {
+        "en": "Boss of the other end.",
+        "hinglish": "Doosre sire ka boss."
+      },
+      "22": {
+        "en": "Different bosses ({a}) and ({b})?",
+        "hinglish": "Alag boss ({a}) aur ({b})?"
+      },
+      "23": {
+        "en": "Join the two groups.",
+        "hinglish": "Dono groups jodo."
+      },
+      "24": {
+        "en": "Add the road length.",
+        "hinglish": "Road ki lambai jodo."
+      },
+      "25": {
+        "en": "Report the chosen road.",
+        "hinglish": "Chuni road batao."
+      },
+      "28": {
+        "en": "Print the total cost.",
+        "hinglish": "Total cost print karo."
+      },
+      "29": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch11/08_floyd_warshall.cpp": {
+    "idea": {
+      "en": [
+        "Start with the direct distances.",
+        "Allow city 0 as a stop in the middle, then city 1, and so on.",
+        "For each pair, keep the shorter of the old way and the way through k.",
+        "Three loops: O(n³)."
+      ],
+      "hinglish": [
+        "Seedhi distances se shuru karo.",
+        "Pehle city 0 ko beech ka stop maano, phir city 1, aur aage.",
+        "Har jodi ke liye purana raasta ya k wala, jo chhota ho, rakho.",
+        "Teen loops: O(n³)."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Direct one-way distances.",
+        "hinglish": "Seedhi one-way distances."
+      },
+      "9": {
+        "en": "Allow one more city in the middle each round.",
+        "hinglish": "Har round mein ek aur city beech mein allow karo."
+      },
+      "10": {
+        "en": "For every start city.",
+        "hinglish": "Har shuru wali city ke liye."
+      },
+      "11": {
+        "en": "For every end city.",
+        "hinglish": "Har end wali city ke liye."
+      },
+      "12": {
+        "en": "Is going from {i} to {j} through {k} shorter?",
+        "hinglish": "Kya {i} se {j}, {k} hote hue chhota hai?"
+      },
+      "13": {
+        "en": "Yes: store the shorter distance.",
+        "hinglish": "Haan: chhoti distance rakho."
+      },
+      "18": {
+        "en": "City 0 to city 1 is now shorter than the direct road.",
+        "hinglish": "City 0 se city 1 ab seedhi road se chhota."
+      },
+      "19": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

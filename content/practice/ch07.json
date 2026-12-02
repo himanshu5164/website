@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p07_reverse",
+    "chapter": 7,
+    "level": "easy",
+    "title": {
+      "en": "Plates upside down",
+      "hinglish": "Plates ulti"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Use a stack to print them in reverse order.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Stack use karke inhe ulte order mein print karo."
+    },
+    "plain": {
+      "en": "Plates go on a pile one by one and come off from the top.",
+      "hinglish": "Plates ek ek karke dher pe rakhi jaati hain aur upar se uthti hain."
+    },
+    "examples": [
+      {
+        "input": "3\n1 2 3\n",
+        "output": "3 2 1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3\n1 2 3\n",
+        "output": "3 2 1\n"
+      },
+      {
+        "input": "1\n7\n",
+        "output": "7\n"
+      },
+      {
+        "input": "4\n5 5 6 6\n",
+        "output": "6 6 5 5\n"
+      },
+      {
+        "input": "5\n-1 0 1 0 -1\n",
+        "output": "-1 0 1 0 -1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which value should come out first?",
+        "hinglish": "Kaunsi value pehle nikalni chahiye?"
+      },
+      {
+        "en": "Push all the values, then pop until the stack is empty.",
+        "hinglish": "Saari values push karo, phir khali hone tak pop karo."
+      },
+      {
+        "en": "int top = -1;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    s[++top] = x;\n}\nwhile (top >= 0) {\n    cout << s[top--] << \" \";\n}",
+        "hinglish": "int top = -1;\nfor (int i = 0; i < n; i++) {\n    cin >> x;\n    s[++top] = x;\n}\nwhile (top >= 0) {\n    cout << s[top--] << \" \";\n}"
+      }
+    ],
+    "solution": "code/practice/p07_reverse.cpp"
+  },
+  {
+    "id": "p07_brackets",
+    "chapter": 7,
+    "level": "easy",
+    "title": {
+      "en": "Match the brackets",
+      "hinglish": "Brackets milao"
+    },
+    "statement": {
+      "en": "One line: a string of brackets ( ) [ ] { }, length 1 to 10^5. Print Yes if they are balanced, otherwise No.",
+      "hinglish": "Ek line: brackets ( ) [ ] { } ki string, length 1 se 10^5. Balanced ho toh Yes, warna No print karo."
+    },
+    "plain": {
+      "en": "A code editor checks that every bracket you open is closed in the right order.",
+      "hinglish": "Code editor check karta hai ki har khula bracket sahi order mein band ho."
+    },
+    "examples": [
+      {
+        "input": "{[()]}\n",
+        "output": "Yes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "{[()]}\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "([)]\n",
+        "output": "No\n"
+      },
+      {
+        "input": "((\n",
+        "output": "No\n"
+      },
+      {
+        "input": ")\n",
+        "output": "No\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "The last bracket opened must be closed first.",
+        "hinglish": "Aakhri khula bracket pehle band hona chahiye."
+      },
+      {
+        "en": "Push opens. On a close, the top must be its partner. At the end the stack must be empty.",
+        "hinglish": "Open push karo. Close pe top uska saathi hona chahiye. End mein stack khali ho."
+      },
+      {
+        "en": "for (char c : text) {\n    if (c == '(' || c == '[' || c == '{') {\n        s[++top] = c;\n    } else {\n        char need = (c == ')') ? '(' : (c == ']') ? '[' : '{';\n        if (top < 0 || s[top] != need) { cout << \"No\\n\"; return 0; }\n        top--;\n    }\n}\ncout << (top < 0 ? \"Yes\" : \"No\") << \"\\n\";",
+        "hinglish": "for (char c : text) {\n    if (c == '(' || c == '[' || c == '{') {\n        s[++top] = c;\n    } else {\n        char need = (c == ')') ? '(' : (c == ']') ? '[' : '{';\n        if (top < 0 || s[top] != need) { cout << \"No\\n\"; return 0; }\n        top--;\n    }\n}\ncout << (top < 0 ? \"Yes\" : \"No\") << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p07_brackets.cpp"
+  },
+  {
+    "id": "p07_queue_commands",
+    "chapter": 7,
+    "level": "easy",
+    "title": {
+      "en": "Ticket machine",
+      "hinglish": "Ticket machine"
+    },
+    "statement": {
+      "en": "First line: m (1 ≤ m ≤ 10^5). Then m commands. \"1 x\" adds x to the queue. \"2\" removes the front value and prints it, or prints empty.",
+      "hinglish": "Pehli line: m (1 ≤ m ≤ 10^5). Phir m commands. \"1 x\" x ko queue mein jodta hai. \"2\" aage wali value hatake print karta hai, ya empty print karta hai."
+    },
+    "plain": {
+      "en": "People take tokens and the counter calls them in the same order.",
+      "hinglish": "Log token lete hain aur counter usi order mein bulata hai."
+    },
+    "examples": [
+      {
+        "input": "5\n1 4\n1 9\n2\n2\n2\n",
+        "output": "4\n9\nempty\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n1 4\n1 9\n2\n2\n2\n",
+        "output": "4\n9\nempty\n"
+      },
+      {
+        "input": "1\n2\n",
+        "output": "empty\n"
+      },
+      {
+        "input": "3\n1 -2\n2\n2\n",
+        "output": "-2\nempty\n"
+      },
+      {
+        "input": "4\n1 1\n2\n1 2\n2\n",
+        "output": "1\n2\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Keep two indexes into one array.",
+        "hinglish": "Ek array mein do indexes rakho."
+      },
+      {
+        "en": "Add at rear++. Remove from front++. Empty means front equals rear.",
+        "hinglish": "rear++ pe jodo. front++ se hatao. Khali matlab front aur rear barabar."
+      },
+      {
+        "en": "if (type == 1) {\n    cin >> x;\n    q[rear++] = x;\n} else if (front == rear) {\n    cout << \"empty\\n\";\n} else {\n    cout << q[front++] << \"\\n\";\n}",
+        "hinglish": "if (type == 1) {\n    cin >> x;\n    q[rear++] = x;\n} else if (front == rear) {\n    cout << \"empty\\n\";\n} else {\n    cout << q[front++] << \"\\n\";\n}"
+      }
+    ],
+    "solution": "code/practice/p07_queue_commands.cpp"
+  },
+  {
+    "id": "p07_postfix",
+    "chapter": 7,
+    "level": "medium",
+    "title": {
+      "en": "Postfix calculator",
+      "hinglish": "Postfix calculator"
+    },
+    "statement": {
+      "en": "One line: a valid postfix expression with single digits and the operators + - *, length up to 30. Print its value.",
+      "hinglish": "Ek line: single digits aur + - * wala sahi postfix expression, length 30 tak. Uski value print karo."
+    },
+    "plain": {
+      "en": "Some calculators ask for the numbers first and the operation after.",
+      "hinglish": "Kuch calculators pehle numbers maangte hain, operation baad mein."
+    },
+    "examples": [
+      {
+        "input": "23*4+\n",
+        "output": "10\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "23*4+\n",
+        "output": "10\n"
+      },
+      {
+        "input": "92-\n",
+        "output": "7\n"
+      },
+      {
+        "input": "5\n",
+        "output": "5\n"
+      },
+      {
+        "input": "29-7*\n",
+        "output": "-49\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Numbers wait until an operator arrives.",
+        "hinglish": "Numbers operator ke aane tak intezaar karte hain."
+      },
+      {
+        "en": "Pop b, then a. The order matters for minus.",
+        "hinglish": "Pehle b pop karo, phir a. Minus mein order matter karta hai."
+      },
+      {
+        "en": "if (c >= '0' && c <= '9') {\n    s[++top] = c - '0';\n} else {\n    long long b = s[top--];\n    long long a = s[top];\n    s[top] = (c == '+') ? a + b : (c == '-') ? a - b : a * b;\n}",
+        "hinglish": "if (c >= '0' && c <= '9') {\n    s[++top] = c - '0';\n} else {\n    long long b = s[top--];\n    long long a = s[top];\n    s[top] = (c == '+') ? a + b : (c == '-') ? a - b : a * b;\n}"
+      }
+    ],
+    "solution": "code/practice/p07_postfix.cpp"
+  },
+  {
+    "id": "p07_next_greater",
+    "chapter": 7,
+    "level": "medium",
+    "title": {
+      "en": "Next taller person",
+      "hinglish": "Agla lamba insaan"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers from 0 to 10^9. For each one, print the first bigger value to its right, or -1.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: 0 se 10^9 ke n integers. Har ek ke liye uske right mein pehli badi value print karo, ya -1."
+    },
+    "plain": {
+      "en": "In a line, each person looks right for the first taller one.",
+      "hinglish": "Line mein har insaan right mein pehla lamba insaan dhoondhta hai."
+    },
+    "examples": [
+      {
+        "input": "4\n4 5 2 25\n",
+        "output": "5 25 25 -1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4\n4 5 2 25\n",
+        "output": "5 25 25 -1\n"
+      },
+      {
+        "input": "3\n3 2 1\n",
+        "output": "-1 -1 -1\n"
+      },
+      {
+        "input": "3\n1 2 3\n",
+        "output": "2 3 -1\n"
+      },
+      {
+        "input": "4\n7 7 8 7\n",
+        "output": "8 8 -1 -1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Two nested loops are too slow for 10^5.",
+        "hinglish": "10^5 ke liye do nested loops slow hain."
+      },
+      {
+        "en": "Go from the right. Keep a stack of candidates and pop those not bigger than the current value.",
+        "hinglish": "Right se chalo. Candidates ka stack rakho aur jo abhi wali se bade nahi unhe pop karo."
+      },
+      {
+        "en": "for (int i = n - 1; i >= 0; i--) {\n    while (top >= 0 && s[top] <= a[i]) {\n        top--;\n    }\n    answer[i] = (top < 0) ? -1 : s[top];\n    s[++top] = a[i];\n}",
+        "hinglish": "for (int i = n - 1; i >= 0; i--) {\n    while (top >= 0 && s[top] <= a[i]) {\n        top--;\n    }\n    answer[i] = (top < 0) ? -1 : s[top];\n    s[++top] = a[i];\n}"
+      }
+    ],
+    "solution": "code/practice/p07_next_greater.cpp"
+  },
+  {
+    "id": "p07_hot_potato",
+    "chapter": 7,
+    "level": "medium",
+    "title": {
+      "en": "Pass the parcel",
+      "hinglish": "Parcel pass karo"
+    },
+    "statement": {
+      "en": "One line: n and k (1 ≤ n ≤ 1000, 1 ≤ k ≤ 1000). Players 1 to n stand in a queue. k - 1 times the front player moves to the back, then the new front player is out. Print the last player left.",
+      "hinglish": "Ek line: n aur k (1 ≤ n ≤ 1000, 1 ≤ k ≤ 1000). Players 1 se n queue mein hain. k - 1 baar aage wala peeche jaata hai, phir naya aage wala bahar. Bacha hua aakhri player print karo."
+    },
+    "plain": {
+      "en": "A party game where every k-th child leaves the circle.",
+      "hinglish": "Party game jisme har k-va bachcha gole se bahar hota hai."
+    },
+    "examples": [
+      {
+        "input": "5 2\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 2\n",
+        "output": "3\n"
+      },
+      {
+        "input": "1 5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "5 1\n",
+        "output": "5\n"
+      },
+      {
+        "input": "7 3\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "A queue can model a circle.",
+        "hinglish": "Queue gole ka kaam kar sakti hai."
+      },
+      {
+        "en": "Move the front to the back k - 1 times, drop one, and repeat while more than one is left.",
+        "hinglish": "Aage wale ko k - 1 baar peeche bhejo, ek ko hatao, aur ek se zyaada hone tak dohrao."
+      },
+      {
+        "en": "while (rear - front > 1) {\n    for (int pass = 1; pass < k; pass++) {\n        q[rear++] = q[front++];\n    }\n    front++;\n}\ncout << q[front] << \"\\n\";",
+        "hinglish": "while (rear - front > 1) {\n    for (int pass = 1; pass < k; pass++) {\n        q[rear++] = q[front++];\n    }\n    front++;\n}\ncout << q[front] << \"\\n\";"
+      }
+    ],
+    "solution": "code/practice/p07_hot_potato.cpp"
+  }
+]

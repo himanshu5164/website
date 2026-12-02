@@ -1,0 +1,16 @@
+{
+  "name": "dsa-cpp-book",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:code": "node code/check.mjs",
+    "build:pdf": "node book/build-pdf.mjs",
+    "build:docx": "node book/build-docx.mjs",
+    "dev": "npm --prefix site run dev",
+    "test": "npm --prefix site test",
+    "trace": "node code/trace.mjs"
+  },
+  "devDependencies": {
+    "md-to-pdf": "^5.2.4"
+  }
+}

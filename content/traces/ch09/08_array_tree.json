@@ -1,0 +1,714 @@
+{
+ "file": "08_array_tree.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "right": "2",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50:"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "right": "2",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "right": "2",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "right": "2",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "1",
+    "right": "2",
+    "i": "0",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "3",
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "3",
+    "right": "4",
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30:"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "3",
+    "right": "4",
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "3",
+    "right": "4",
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "3",
+    "right": "4",
+    "i": "1",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "right": "6",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70:"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "right": "6",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "right": "6",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "right": "6",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "5",
+    "right": "6",
+    "i": "2",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "7",
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "7",
+    "right": "8",
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "7",
+    "right": "8",
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "7",
+    "right": "8",
+    "i": "3",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "11",
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "11",
+    "right": "12",
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "11",
+    "right": "12",
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "11",
+    "right": "12",
+    "i": "5",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "13",
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "13",
+    "right": "14",
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "13",
+    "right": "14",
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "left": "13",
+    "right": "14",
+    "i": "6",
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:"
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:\n"
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "tree": "{50, 30, 70, 20, -1, 60, 80}",
+    "n": "7"
+   },
+   "out": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:\n"
+  }
+ ],
+ "truncated": false,
+ "output": "50: left 30 right 70\n30: left 20\n70: left 60 right 80\n20:\n60:\n80:\n"
+}

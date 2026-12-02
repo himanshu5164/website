@@ -1,0 +1,342 @@
+{
+  "ch13/01_fib_memo.cpp": {
+    "idea": {
+      "en": [
+        "Keep every answer in an array.",
+        "Before working one out, check whether it is already there.",
+        "Each value is computed once."
+      ],
+      "hinglish": [
+        "Har answer array mein rakho.",
+        "Nikaalne se pehle dekho pehle se hai kya.",
+        "Har value ek hi baar banti hai."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Count this call.",
+        "hinglish": "Yeh call gino."
+      },
+      "9": {
+        "en": "Is n ({n}) a base case?",
+        "hinglish": "Kya n ({n}) base case hai?"
+      },
+      "10": {
+        "en": "Return it directly.",
+        "hinglish": "Seedha lautao."
+      },
+      "12": {
+        "en": "Is the answer for n ({n}) already stored?",
+        "hinglish": "Kya n ({n}) ka answer pehle se hai?"
+      },
+      "13": {
+        "en": "Use the stored answer.",
+        "hinglish": "Rakha hua answer use karo."
+      },
+      "15": {
+        "en": "Work it out once and store it.",
+        "hinglish": "Ek baar nikalo aur rakho."
+      },
+      "16": {
+        "en": "Return the stored answer.",
+        "hinglish": "Rakha answer lautao."
+      },
+      "20": {
+        "en": "-1 means not worked out yet.",
+        "hinglish": "-1 matlab abhi nahi nikala."
+      },
+      "21": {
+        "en": "Ask for fib(7).",
+        "hinglish": "fib(7) maango."
+      },
+      "22": {
+        "en": "Print the answer.",
+        "hinglish": "Answer print karo."
+      },
+      "23": {
+        "en": "Print how many calls were made.",
+        "hinglish": "Kitni calls hui, print karo."
+      },
+      "24": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch13/02_stairs_table.cpp": {
+    "idea": {
+      "en": [
+        "The last move is one step or two steps.",
+        "So ways to reach i are the ways to reach i - 1 plus i - 2.",
+        "Fill the table from small to big."
+      ],
+      "hinglish": [
+        "Aakhri move ek ya do seedhi ka hai.",
+        "Toh i tak ke tareeke = i - 1 ke plus i - 2 ke.",
+        "Table chhote se bade tak bharo."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "Six stairs.",
+        "hinglish": "Chhe seedhiyan."
+      },
+      "7": {
+        "en": "One box for each stair.",
+        "hinglish": "Har seedhi ka ek dabba."
+      },
+      "8": {
+        "en": "One way to stay at the bottom.",
+        "hinglish": "Neeche rehne ka ek tareeka."
+      },
+      "9": {
+        "en": "One way to reach stair 1.",
+        "hinglish": "Seedhi 1 tak ek tareeka."
+      },
+      "10": {
+        "en": "Fill the rest in order.",
+        "hinglish": "Baaki order mein bharo."
+      },
+      "11": {
+        "en": "Add the two boxes before box {i}.",
+        "hinglish": "Dabbe {i} se pehle ke do dabbe jodo."
+      },
+      "13": {
+        "en": "Print the answer.",
+        "hinglish": "Answer print karo."
+      },
+      "14": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch13/03_min_coins.cpp": {
+    "idea": {
+      "en": [
+        "Solve every amount from 1 upwards.",
+        "Try each coin as the last one.",
+        "Keep the smallest count."
+      ],
+      "hinglish": [
+        "1 se upar har amount solve karo.",
+        "Har coin ko aakhri coin maanke try karo.",
+        "Sabse chhoti ginti rakho."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The coins.",
+        "hinglish": "Coins."
+      },
+      "7": {
+        "en": "Amount 0 needs 0 coins.",
+        "hinglish": "Amount 0 ko 0 coins."
+      },
+      "8": {
+        "en": "Solve each amount.",
+        "hinglish": "Har amount solve karo."
+      },
+      "9": {
+        "en": "999 stands for not found yet.",
+        "hinglish": "999 matlab abhi nahi mila."
+      },
+      "10": {
+        "en": "Try each coin.",
+        "hinglish": "Har coin try karo."
+      },
+      "11": {
+        "en": "Does using coin[{i}] ({coin[i]}) improve amount {a}?",
+        "hinglish": "Kya coin[{i}] ({coin[i]}) se amount {a} behtar hota hai?"
+      },
+      "12": {
+        "en": "Store the better count.",
+        "hinglish": "Behtar ginti rakho."
+      },
+      "16": {
+        "en": "Print the answer for 6.",
+        "hinglish": "6 ka answer print karo."
+      },
+      "17": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch13/04_knapsack.cpp": {
+    "idea": {
+      "en": [
+        "best[room] is the most value for that room.",
+        "Add the items one at a time.",
+        "Go from big room to small so an item is used once."
+      ],
+      "hinglish": [
+        "best[room] us jagah ki sabse zyaada value hai.",
+        "Items ek ek karke jodo.",
+        "Badi jagah se chhoti chalo taaki item ek hi baar lage."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Item weights.",
+        "hinglish": "Items ke weights."
+      },
+      "8": {
+        "en": "Item values.",
+        "hinglish": "Items ki values."
+      },
+      "9": {
+        "en": "An empty bag has value 0.",
+        "hinglish": "Khali bag ki value 0."
+      },
+      "10": {
+        "en": "Consider one item at a time.",
+        "hinglish": "Ek baar mein ek item."
+      },
+      "11": {
+        "en": "Check each room size, big to small.",
+        "hinglish": "Har size, bade se chhota."
+      },
+      "12": {
+        "en": "Value if item {i} goes into room {room}.",
+        "hinglish": "Item {i} room {room} mein jaaye toh value."
+      },
+      "13": {
+        "en": "Keep the better of leaving and taking.",
+        "hinglish": "Chhodne aur lene mein behtar rakho."
+      },
+      "16": {
+        "en": "Print the best value.",
+        "hinglish": "Best value print karo."
+      },
+      "17": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch13/05_common_subsequence.cpp": {
+    "idea": {
+      "en": [
+        "Compare the first i letters of one word with the first j of the other.",
+        "If the last letters match, add 1 to the diagonal box.",
+        "Otherwise take the better of the box above and the box to the left."
+      ],
+      "hinglish": [
+        "Ek word ke pehle i letters doosre ke pehle j se compare karo.",
+        "Aakhri letters match ho toh diagonal dabbe mein 1 jodo.",
+        "Warna upar aur left dabbe mein behtar lo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "The first word.",
+        "hinglish": "Pehla word."
+      },
+      "9": {
+        "en": "The second word.",
+        "hinglish": "Doosra word."
+      },
+      "10": {
+        "en": "A table that starts at zero.",
+        "hinglish": "Zero se shuru table."
+      },
+      "11": {
+        "en": "Letters of the first word.",
+        "hinglish": "Pehle word ke letters."
+      },
+      "12": {
+        "en": "Letters of the second word.",
+        "hinglish": "Doosre word ke letters."
+      },
+      "13": {
+        "en": "Do the two letters match?",
+        "hinglish": "Kya dono letters match karte hain?"
+      },
+      "14": {
+        "en": "Extend the diagonal answer by one.",
+        "hinglish": "Diagonal answer ek badhao."
+      },
+      "16": {
+        "en": "Drop one letter from either word and keep the better.",
+        "hinglish": "Kisi ek word ka letter chhodo aur behtar rakho."
+      },
+      "20": {
+        "en": "Print the length.",
+        "hinglish": "Length print karo."
+      },
+      "21": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch13/06_grid_paths.cpp": {
+    "idea": {
+      "en": [
+        "A box is reached from above or from the left.",
+        "Add its cost to the cheaper of those two.",
+        "The last box holds the answer."
+      ],
+      "hinglish": [
+        "Dabbe tak upar ya left se pahunchte ho.",
+        "Dono mein saste mein uska cost jodo.",
+        "Aakhri dabbe mein answer hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "The cost of each box.",
+        "hinglish": "Har dabbe ka cost."
+      },
+      "10": {
+        "en": "Best totals.",
+        "hinglish": "Best totals."
+      },
+      "11": {
+        "en": "Go row by row.",
+        "hinglish": "Row by row chalo."
+      },
+      "12": {
+        "en": "Left to right.",
+        "hinglish": "Left se right."
+      },
+      "13": {
+        "en": "Is this the first box?",
+        "hinglish": "Kya yeh pehla dabba hai?"
+      },
+      "14": {
+        "en": "Its total is its own cost.",
+        "hinglish": "Total uska apna cost."
+      },
+      "15": {
+        "en": "Is it in the top row?",
+        "hinglish": "Kya upar wali row mein hai?"
+      },
+      "16": {
+        "en": "It can only come from the left.",
+        "hinglish": "Sirf left se aa sakte ho."
+      },
+      "17": {
+        "en": "Is it in the first column?",
+        "hinglish": "Kya pehle column mein hai?"
+      },
+      "18": {
+        "en": "It can only come from above.",
+        "hinglish": "Sirf upar se."
+      },
+      "20": {
+        "en": "Take the cheaper way and add the cost.",
+        "hinglish": "Sasta raasta lo aur cost jodo."
+      },
+      "24": {
+        "en": "Print the cheapest total.",
+        "hinglish": "Sabse sasta total print karo."
+      },
+      "25": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

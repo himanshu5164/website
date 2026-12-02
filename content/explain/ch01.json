@@ -1,0 +1,342 @@
+{
+  "ch01/01_hello.cpp": {
+    "idea": {
+      "en": [
+        "Every C++ program starts running at main().",
+        "cout prints whatever you send it with <<, in order.",
+        "\"\\n\" moves to the next line, like pressing Enter."
+      ],
+      "hinglish": [
+        "Har C++ program main() se chalna shuru karta hai.",
+        "cout woh print karta hai jo tum << se bhejte ho, order mein.",
+        "\"\\n\" agli line pe le jaata hai, jaise Enter dabana."
+      ]
+    },
+    "lines": {
+      "5": {
+        "en": "The program starts here, at main().",
+        "hinglish": "Program yahan se, main() se shuru hota hai."
+      },
+      "6": {
+        "en": "Print the text Hello, DSA! and move to a new line.",
+        "hinglish": "Hello, DSA! print karo aur nayi line pe jao."
+      },
+      "7": {
+        "en": "Print the text, then work out 2 + 3 and print 5.",
+        "hinglish": "Text print karo, phir 2 + 3 nikaal ke 5 print karo."
+      },
+      "8": {
+        "en": "return 0 means: finished, no problems.",
+        "hinglish": "return 0 ka matlab: ho gaya, koi problem nahi."
+      }
+    }
+  },
+  "ch01/02_variables.cpp": {
+    "idea": {
+      "en": [
+        "Make one labelled box (variable) per value.",
+        "Pick the type that fits: whole number, big number, decimal, letter, true/false, text.",
+        "Print them, then see why long long matters for a big multiplication."
+      ],
+      "hinglish": [
+        "Har value ke liye ek label wala dabba (variable) banao.",
+        "Fit hone wala type chuno: poora number, bada number, decimal, letter, true/false, text.",
+        "Unhe print karo, phir dekho bade multiplication mein long long kyun zaroori hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "An int box called seats gets 72.",
+        "hinglish": "seats naam ke int dabbe mein 72 aaya."
+      },
+      "8": {
+        "en": "A number this big needs long long.",
+        "hinglish": "Itne bade number ko long long chahiye."
+      },
+      "9": {
+        "en": "double holds numbers with a decimal point.",
+        "hinglish": "double decimal wale numbers rakhta hai."
+      },
+      "10": {
+        "en": "char holds a single character, in single quotes.",
+        "hinglish": "char ek hi character rakhta hai, single quotes mein."
+      },
+      "11": {
+        "en": "bool is just true or false.",
+        "hinglish": "bool sirf true ya false hai."
+      },
+      "12": {
+        "en": "string holds text, in double quotes.",
+        "hinglish": "string text rakhta hai, double quotes mein."
+      },
+      "14": {
+        "en": "Print the first three boxes with spaces between them.",
+        "hinglish": "Pehle teen dabbe print karo, beech mein space."
+      },
+      "15": {
+        "en": "Print the rest. true prints as 1.",
+        "hinglish": "Baaki print karo. true 1 ki tarah print hota hai."
+      },
+      "19": {
+        "en": "Keep 100000 in a long long from the start.",
+        "hinglish": "100000 ko shuru se long long mein rakho."
+      },
+      "20": {
+        "en": "a × a = {a} × {a}. As long long, the answer fits.",
+        "hinglish": "a × a = {a} × {a}. long long mein answer fit ho jaata hai.",
+        "print": {
+          "en": "Multiply a by a. In a long long the answer fits.",
+          "hinglish": "a ko a se guna karo. long long mein answer fit ho jaata hai."
+        }
+      },
+      "21": {
+        "en": "Print the answer: {answer}.",
+        "hinglish": "Answer print karo: {answer}.",
+        "print": {
+          "en": "Print the answer.",
+          "hinglish": "Answer print karo."
+        }
+      }
+    }
+  },
+  "ch01/03_input_sum.cpp": {
+    "idea": {
+      "en": [
+        "Read how many numbers are coming (n).",
+        "Start a total at 0.",
+        "Read the numbers one by one and add each to the total.",
+        "Print the total."
+      ],
+      "hinglish": [
+        "Padho kitne numbers aane wale hain (n).",
+        "Total 0 se shuru karo.",
+        "Numbers ek ek karke padho aur har ek total mein jodo.",
+        "Total print karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Read n from the input: how many numbers follow.",
+        "hinglish": "Input se n padho: kitne numbers aayenge."
+      },
+      "10": {
+        "en": "The running total starts at 0.",
+        "hinglish": "Total 0 se shuru hota hai."
+      },
+      "11": {
+        "en": "Loop: i goes 0, 1, 2 ... while i < n (n = {n}).",
+        "hinglish": "Loop: i 0, 1, 2 ... jab tak i < n (n = {n}).",
+        "print": {
+          "en": "Loop: i counts 0, 1, 2 and so on, while it is less than n.",
+          "hinglish": "Loop: i 0, 1, 2 aise ginta hai, jab tak woh n se chhota hai."
+        }
+      },
+      "13": {
+        "en": "Read the next number into x.",
+        "hinglish": "Agla number x mein padho."
+      },
+      "14": {
+        "en": "sum = {sum} + {x}: add this number to the total.",
+        "hinglish": "sum = {sum} + {x}: is number ko total mein jodo.",
+        "print": {
+          "en": "Add the number x to the total.",
+          "hinglish": "Number x ko total mein jodo."
+        }
+      },
+      "17": {
+        "en": "All numbers added. Print the total: {sum}.",
+        "hinglish": "Saare numbers jud gaye. Total print karo: {sum}.",
+        "print": {
+          "en": "All numbers are added. Print the total.",
+          "hinglish": "Saare numbers jud gaye. Total print karo."
+        }
+      }
+    }
+  },
+  "ch01/04_functions_refs.cpp": {
+    "idea": {
+      "en": [
+        "A normal parameter is a photocopy: changes stay inside the function.",
+        "A reference (&) is the original: changes come back to the caller.",
+        "swap_values uses references to swap two of the caller's variables."
+      ],
+      "hinglish": [
+        "Normal parameter photocopy hai: badlaav function ke andar hi rehta hai.",
+        "Reference (&) original hai: badlaav caller tak wapas aata hai.",
+        "swap_values references se caller ke do variables swap karta hai."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "This changes the photocopy only: marks here is {marks}.",
+        "hinglish": "Yeh sirf photocopy badalta hai: yahan marks {marks} hai.",
+        "print": {
+          "en": "This changes only the function's copy of marks.",
+          "hinglish": "Yeh sirf function wali marks ki copy badalta hai."
+        }
+      },
+      "12": {
+        "en": "This changes the original marks ({marks}), because of the &.",
+        "hinglish": "Yeh original marks ({marks}) badalta hai, & ki wajah se."
+      },
+      "16": {
+        "en": "Keep a's value ({a}) safe in temp before it gets overwritten.",
+        "hinglish": "a ki value ({a}) overwrite hone se pehle temp mein sambhaal lo."
+      },
+      "17": {
+        "en": "a takes b's value ({b}).",
+        "hinglish": "a ko b ki value ({b}) milti hai."
+      },
+      "18": {
+        "en": "b takes the old a from temp ({temp}). Swapped.",
+        "hinglish": "b ko temp se purana a ({temp}) milta hai. Swap ho gaya."
+      },
+      "22": {
+        "en": "Your marks start at 80.",
+        "hinglish": "Tumhare marks 80 se shuru."
+      },
+      "23": {
+        "en": "Send a photocopy of marks to the function.",
+        "hinglish": "Function ko marks ki photocopy bhejo."
+      },
+      "24": {
+        "en": "Still {marks}: the copy changed, not yours.",
+        "hinglish": "Abhi bhi {marks}: copy badli, tumhare nahi.",
+        "print": {
+          "en": "Print marks. It has not changed, because only the copy changed.",
+          "hinglish": "marks print karo. Woh nahi badla, kyunki sirf copy badli."
+        }
+      },
+      "25": {
+        "en": "Now send the original (reference).",
+        "hinglish": "Ab original (reference) bhejo."
+      },
+      "26": {
+        "en": "Now it is {marks}: the original changed.",
+        "hinglish": "Ab {marks} hai: original badal gaya.",
+        "print": {
+          "en": "Print marks again. This time the original changed.",
+          "hinglish": "marks dobara print karo. Is baar original badla."
+        }
+      },
+      "30": {
+        "en": "Swap x ({x}) and y ({y}) through references.",
+        "hinglish": "References se x ({x}) aur y ({y}) swap karo."
+      },
+      "31": {
+        "en": "Print them: x = {x}, y = {y}.",
+        "hinglish": "Print karo: x = {x}, y = {y}.",
+        "print": {
+          "en": "Print x and y.",
+          "hinglish": "x aur y print karo."
+        }
+      }
+    }
+  },
+  "ch01/05_vectors.cpp": {
+    "idea": {
+      "en": [
+        "A vector is a list that can grow and shrink.",
+        "push_back adds at the end, pop_back removes from the end.",
+        "Visit every element with a loop from 0 to n - 1 to add them up."
+      ],
+      "hinglish": [
+        "Vector ek list hai jo badh aur ghat sakti hai.",
+        "push_back end mein jodta hai, pop_back end se hatata hai.",
+        "0 se n - 1 tak loop chala ke har element jodo."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "Make the cart with three prices.",
+        "hinglish": "Teen prices ke saath cart banao."
+      },
+      "8": {
+        "en": "Add 80 at the end of {cart}.",
+        "hinglish": "{cart} ke end mein 80 jodo."
+      },
+      "10": {
+        "en": "How many items? Store it in n.",
+        "hinglish": "Kitne items? n mein rakho."
+      },
+      "12": {
+        "en": "First is cart[0], last is cart[n - 1]: indexes start at 0.",
+        "hinglish": "Pehla cart[0], aakhri cart[n - 1]: index 0 se shuru."
+      },
+      "14": {
+        "en": "The total starts at 0.",
+        "hinglish": "Total 0 se shuru."
+      },
+      "16": {
+        "en": "total = {total} + cart[{i}] ({cart[i]}).",
+        "hinglish": "total = {total} + cart[{i}] ({cart[i]}).",
+        "print": {
+          "en": "Add cart[i] to the total.",
+          "hinglish": "cart[i] ko total mein jodo."
+        }
+      },
+      "18": {
+        "en": "Print the total: {total}.",
+        "hinglish": "Total print karo: {total}.",
+        "print": {
+          "en": "Print the total.",
+          "hinglish": "Total print karo."
+        }
+      },
+      "20": {
+        "en": "Remove the last item.",
+        "hinglish": "Aakhri item hatao."
+      },
+      "21": {
+        "en": "Print the new size.",
+        "hinglish": "Naya size print karo."
+      }
+    }
+  },
+  "ch01/06_test_cases.cpp": {
+    "idea": {
+      "en": [
+        "The first number t says how many test cases there are.",
+        "Repeat t times: read two numbers, print the bigger one."
+      ],
+      "hinglish": [
+        "Pehla number t batata hai kitne test cases hain.",
+        "t baar dohrao: do numbers padho, bada wala print karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Read t: how many test cases.",
+        "hinglish": "t padho: kitne test cases."
+      },
+      "10": {
+        "en": "Repeat once per test case (t = {t}).",
+        "hinglish": "Har test case ke liye ek baar (t = {t}).",
+        "print": {
+          "en": "Repeat once for each of the t test cases.",
+          "hinglish": "t test cases mein se har ek ke liye repeat karo."
+        }
+      },
+      "12": {
+        "en": "Test case {test}: read its two numbers.",
+        "hinglish": "Test case {test}: uske do numbers padho.",
+        "print": {
+          "en": "Read the two numbers of this test case.",
+          "hinglish": "Is test case ke do numbers padho."
+        }
+      },
+      "13": {
+        "en": "Is a ({a}) bigger than b ({b})?",
+        "hinglish": "Kya a ({a}), b ({b}) se bada hai?"
+      },
+      "14": {
+        "en": "Yes: print a ({a}).",
+        "hinglish": "Haan: a ({a}) print karo."
+      },
+      "16": {
+        "en": "No: print b ({b}).",
+        "hinglish": "Nahi: b ({b}) print karo."
+      }
+    }
+  }
+}

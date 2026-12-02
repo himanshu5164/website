@@ -1,0 +1,187 @@
+{
+ "file": "15_delete_position.cpp",
+ "steps": [
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 21,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 20, 30}",
+    "gone": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 30}",
+    "gone": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 30}",
+    "gone": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "delete_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 30}",
+    "pos": "1",
+    "before": "\u2192{10, 30}",
+    "gone": "?"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{10, 30}",
+    "head": "\u2192{10, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{30}",
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 30 "
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 30 "
+  },
+  {
+   "line": 33,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 30 \n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 30}"
+   },
+   "out": "10 30 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "10 30 \n"
+}

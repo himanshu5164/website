@@ -1,0 +1,291 @@
+{
+ "file": "01_basics.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\""
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\n"
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\n"
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: "
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n"
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y "
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:"
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a "
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Riya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Piya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Piya\"",
+    "n": "4"
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \nPiya\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Piya\"",
+    "n": "4",
+    "full": "\"Piya Sharma\""
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \nPiya\n"
+  },
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Piya\"",
+    "n": "4",
+    "full": "\"Piya Sharma\""
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \nPiya\nPiya Sharma\n"
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "name": "\"Piya\"",
+    "n": "4",
+    "full": "\"Piya Sharma\""
+   },
+   "out": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \nPiya\nPiya Sharma\n"
+  }
+ ],
+ "truncated": false,
+ "output": "length: 4\nfirst: R\nlast: a\n0:R 1:i 2:y 3:a \nPiya\nPiya Sharma\n"
+}

@@ -1,0 +1,188 @@
+{
+ "file": "01_playlist.cpp",
+ "steps": [
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Believer\", \"Levitating\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Believer\", \"Levitating\"}"
+   },
+   "out": "Kesariya\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Believer\", \"Levitating\"}"
+   },
+   "out": "Kesariya\nBeliever\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Levitating\"}"
+   },
+   "out": "Kesariya\nBeliever\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Levitating\"}"
+   },
+   "out": "Kesariya\nBeliever\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "\u2192{\"Levitating\"}"
+   },
+   "out": "Kesariya\nBeliever\nLevitating\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "nullptr"
+   },
+   "out": "Kesariya\nBeliever\nLevitating\n"
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "nullptr"
+   },
+   "out": "Kesariya\nBeliever\nLevitating\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "third": "\u2192{\"Levitating\"}",
+    "second": "\u2192{\"Believer\", \"Levitating\"}",
+    "head": "\u2192{\"Kesariya\", \"Believer\", \"Levitating\"}",
+    "curr": "nullptr"
+   },
+   "out": "Kesariya\nBeliever\nLevitating\n"
+  }
+ ],
+ "truncated": false,
+ "output": "Kesariya\nBeliever\nLevitating\n"
+}

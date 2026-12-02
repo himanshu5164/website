@@ -1,0 +1,172 @@
+{
+ "file": "01_countdown.cpp",
+ "steps": [
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "countdown",
+   "depth": 1,
+   "vars": {
+    "n": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "countdown",
+   "depth": 1,
+   "vars": {
+    "n": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "countdown",
+   "depth": 1,
+   "vars": {
+    "n": "3"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 6,
+   "fn": "countdown",
+   "depth": 2,
+   "vars": {
+    "n": "2"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 10,
+   "fn": "countdown",
+   "depth": 2,
+   "vars": {
+    "n": "2"
+   },
+   "out": "3\n"
+  },
+  {
+   "line": 11,
+   "fn": "countdown",
+   "depth": 2,
+   "vars": {
+    "n": "2"
+   },
+   "out": "3\n2\n"
+  },
+  {
+   "line": 6,
+   "fn": "countdown",
+   "depth": 3,
+   "vars": {
+    "n": "1"
+   },
+   "out": "3\n2\n"
+  },
+  {
+   "line": 10,
+   "fn": "countdown",
+   "depth": 3,
+   "vars": {
+    "n": "1"
+   },
+   "out": "3\n2\n"
+  },
+  {
+   "line": 11,
+   "fn": "countdown",
+   "depth": 3,
+   "vars": {
+    "n": "1"
+   },
+   "out": "3\n2\n1\n"
+  },
+  {
+   "line": 6,
+   "fn": "countdown",
+   "depth": 4,
+   "vars": {
+    "n": "0"
+   },
+   "out": "3\n2\n1\n"
+  },
+  {
+   "line": 7,
+   "fn": "countdown",
+   "depth": 4,
+   "vars": {
+    "n": "0"
+   },
+   "out": "3\n2\n1\n"
+  },
+  {
+   "line": 8,
+   "fn": "countdown",
+   "depth": 4,
+   "vars": {
+    "n": "0"
+   },
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 12,
+   "fn": "countdown",
+   "depth": 4,
+   "vars": {
+    "n": "0"
+   },
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 12,
+   "fn": "countdown",
+   "depth": 3,
+   "vars": {
+    "n": "1"
+   },
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 12,
+   "fn": "countdown",
+   "depth": 2,
+   "vars": {
+    "n": "2"
+   },
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 12,
+   "fn": "countdown",
+   "depth": 1,
+   "vars": {
+    "n": "3"
+   },
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "3\n2\n1\nLiftoff!\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "3\n2\n1\nLiftoff!\n"
+  }
+ ],
+ "truncated": false,
+ "output": "3\n2\n1\nLiftoff!\n"
+}

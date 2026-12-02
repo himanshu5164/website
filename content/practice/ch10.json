@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p10_is_heap",
+    "chapter": 10,
+    "level": "easy",
+    "title": {
+      "en": "Is it a max-heap?",
+      "hinglish": "Kya yeh max-heap hai?"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Print Yes if the array is a max-heap, otherwise No.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Array max-heap ho toh Yes, warna No."
+    },
+    "plain": {
+      "en": "Does every manager earn at least as much as the two people under them?",
+      "hinglish": "Kya har manager apne neeche ke do logon se kam nahi kamata?"
+    },
+    "examples": [
+      {
+        "input": "6\n50 30 40 10 20 35\n",
+        "output": "Yes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n50 30 40 10 20 35\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "3\n10 20 5\n",
+        "output": "No\n"
+      },
+      {
+        "input": "1\n7\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "4\n5 5 5 5\n",
+        "output": "Yes\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Each box except the first has a parent.",
+        "hinglish": "Pehle ke alawa har dabbe ka parent hai."
+      },
+      {
+        "en": "Check a[(i - 1) / 2] >= a[i] for every i from 1.",
+        "hinglish": "Har i (1 se) ke liye a[(i - 1) / 2] >= a[i] check karo."
+      },
+      {
+        "en": "for (int i = 0; i < n; i++) {\n    cin >> a[i];\n    if (i > 0 && a[(i - 1) / 2] < a[i]) {\n        ok = false;\n    }\n}",
+        "hinglish": "for (int i = 0; i < n; i++) {\n    cin >> a[i];\n    if (i > 0 && a[(i - 1) / 2] < a[i]) {\n        ok = false;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p10_is_heap.cpp"
+  },
+  {
+    "id": "p10_order",
+    "chapter": 10,
+    "level": "easy",
+    "title": {
+      "en": "Highest first",
+      "hinglish": "Sabse bada pehle"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n integers. Use a priority queue to print them from biggest to smallest.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n integers. Priority queue se bade se chhote order mein print karo."
+    },
+    "plain": {
+      "en": "The hospital calls patients by how urgent they are.",
+      "hinglish": "Hospital patients ko urgency ke hisaab se bulata hai."
+    },
+    "examples": [
+      {
+        "input": "4\n2 9 4 7\n",
+        "output": "9 7 4 2\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4\n2 9 4 7\n",
+        "output": "9 7 4 2\n"
+      },
+      {
+        "input": "1\n3\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3\n5 5 1\n",
+        "output": "5 5 1\n"
+      },
+      {
+        "input": "3\n-1 -9 0\n",
+        "output": "0 -1 -9\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "priority_queue keeps the biggest on top.",
+        "hinglish": "priority_queue sabse bada top pe rakhta hai."
+      },
+      {
+        "en": "Push all, then print and pop until empty.",
+        "hinglish": "Sab push karo, phir khali hone tak print aur pop."
+      },
+      {
+        "en": "while (!heap.empty()) {\n    cout << heap.top() << \" \";\n    heap.pop();\n}",
+        "hinglish": "while (!heap.empty()) {\n    cout << heap.top() << \" \";\n    heap.pop();\n}"
+      }
+    ],
+    "solution": "code/practice/p10_order.cpp"
+  },
+  {
+    "id": "p10_commands",
+    "chapter": 10,
+    "level": "easy",
+    "title": {
+      "en": "Emergency desk",
+      "hinglish": "Emergency desk"
+    },
+    "statement": {
+      "en": "First line: m (1 ≤ m ≤ 10^5). Then m commands. \"1 x\" adds a patient with urgency x. \"2\" prints and removes the highest urgency, or prints empty.",
+      "hinglish": "Pehli line: m. Phir m commands. \"1 x\" urgency x wala patient jodta hai. \"2\" sabse zyaada urgency print karke hatata hai, ya empty."
+    },
+    "plain": {
+      "en": "New patients keep arriving while the doctor works.",
+      "hinglish": "Doctor ke kaam ke beech naye patients aate rehte hain."
+    },
+    "examples": [
+      {
+        "input": "5\n1 3\n1 8\n2\n2\n2\n",
+        "output": "8\n3\nempty\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n1 3\n1 8\n2\n2\n2\n",
+        "output": "8\n3\nempty\n"
+      },
+      {
+        "input": "1\n2\n",
+        "output": "empty\n"
+      },
+      {
+        "input": "4\n1 5\n2\n1 1\n2\n",
+        "output": "5\n1\n"
+      },
+      {
+        "input": "3\n1 4\n1 4\n2\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Sorting again after every arrival is too slow.",
+        "hinglish": "Har naye aane pe dobara sort karna slow hai."
+      },
+      {
+        "en": "A max priority_queue does push and pop in O(log n).",
+        "hinglish": "Max priority_queue push aur pop O(log n) mein karta hai."
+      },
+      {
+        "en": "if (type == 1) {\n    cin >> x;\n    heap.push(x);\n} else if (heap.empty()) {\n    cout << \"empty\\n\";\n} else {\n    cout << heap.top() << \"\\n\";\n    heap.pop();\n}",
+        "hinglish": "if (type == 1) {\n    cin >> x;\n    heap.push(x);\n} else if (heap.empty()) {\n    cout << \"empty\\n\";\n} else {\n    cout << heap.top() << \"\\n\";\n    heap.pop();\n}"
+      }
+    ],
+    "solution": "code/practice/p10_commands.cpp"
+  },
+  {
+    "id": "p10_kth_largest",
+    "chapter": 10,
+    "level": "medium",
+    "title": {
+      "en": "k-th highest score",
+      "hinglish": "k-va sabse bada score"
+    },
+    "statement": {
+      "en": "First line: n and k (1 ≤ k ≤ n ≤ 10^5). Second line: n integers. Print the k-th largest.",
+      "hinglish": "Pehli line: n aur k (1 ≤ k ≤ n ≤ 10^5). Doosri line: n integers. k-va sabse bada print karo."
+    },
+    "plain": {
+      "en": "Who is at rank k on the leaderboard?",
+      "hinglish": "Leaderboard pe rank k pe kaun hai?"
+    },
+    "examples": [
+      {
+        "input": "6 2\n3 2 1 5 6 4\n",
+        "output": "5\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6 2\n3 2 1 5 6 4\n",
+        "output": "5\n"
+      },
+      {
+        "input": "1 1\n7\n",
+        "output": "7\n"
+      },
+      {
+        "input": "4 4\n9 8 7 6\n",
+        "output": "6\n"
+      },
+      {
+        "input": "5 1\n2 2 3 3 1\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You only need to remember the best k.",
+        "hinglish": "Sirf best k yaad rakhne hain."
+      },
+      {
+        "en": "Keep a min-heap of size k. Its top is the answer.",
+        "hinglish": "k size ka min-heap rakho. Uska top answer hai."
+      },
+      {
+        "en": "best.push(x);\nif ((int)best.size() > k) {\n    best.pop();\n}",
+        "hinglish": "best.push(x);\nif ((int)best.size() > k) {\n    best.pop();\n}"
+      }
+    ],
+    "solution": "code/practice/p10_kth_largest.cpp"
+  },
+  {
+    "id": "p10_ropes",
+    "chapter": 10,
+    "level": "medium",
+    "title": {
+      "en": "Tie the ropes",
+      "hinglish": "Rassiyan jodo"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n rope lengths. Joining two ropes costs the sum of their lengths. Print the smallest total cost to join all.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n rassiyon ki lambai. Do rassiyan jodne ka cost unki lambaiyon ka jod hai. Sab jodne ka sabse kam total cost print karo."
+    },
+    "plain": {
+      "en": "Tie the short pieces first, so long ones are counted fewer times.",
+      "hinglish": "Pehle chhote tukde jodo, taaki lambe kam baar gine jaayein."
+    },
+    "examples": [
+      {
+        "input": "4\n4 3 2 6\n",
+        "output": "29\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4\n4 3 2 6\n",
+        "output": "29\n"
+      },
+      {
+        "input": "1\n5\n",
+        "output": "0\n"
+      },
+      {
+        "input": "2\n1 2\n",
+        "output": "3\n"
+      },
+      {
+        "input": "5\n1 2 3 4 5\n",
+        "output": "33\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Always join the two shortest.",
+        "hinglish": "Hamesha do sabse chhoti jodo."
+      },
+      {
+        "en": "A min-heap gives the two shortest; push their sum back.",
+        "hinglish": "Min-heap do sabse chhoti deta hai; unka jod wapas push karo."
+      },
+      {
+        "en": "while (ropes.size() > 1) {\n    long long a = ropes.top();\n    ropes.pop();\n    long long b = ropes.top();\n    ropes.pop();\n    cost += a + b;\n    ropes.push(a + b);\n}",
+        "hinglish": "while (ropes.size() > 1) {\n    long long a = ropes.top();\n    ropes.pop();\n    long long b = ropes.top();\n    ropes.pop();\n    cost += a + b;\n    ropes.push(a + b);\n}"
+      }
+    ],
+    "solution": "code/practice/p10_ropes.cpp"
+  },
+  {
+    "id": "p10_stones",
+    "chapter": 10,
+    "level": "medium",
+    "title": {
+      "en": "Smash the stones",
+      "hinglish": "Patthar todo"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n positive weights. Repeatedly smash the two heaviest: equal ones vanish, otherwise the difference remains. Print the last weight, or 0.",
+      "hinglish": "Pehli line: n (1 ≤ n ≤ 10^5). Doosri line: n positive weights. Baar baar do sabse bhaari todo: barabar ho toh gayab, warna fark bachta hai. Aakhri weight print karo, ya 0."
+    },
+    "plain": {
+      "en": "Two heaviest stones collide until at most one is left.",
+      "hinglish": "Do sabse bhaari patthar takraate hain jab tak zyaada se zyaada ek bache."
+    },
+    "examples": [
+      {
+        "input": "6\n2 7 4 1 8 1\n",
+        "output": "1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n2 7 4 1 8 1\n",
+        "output": "1\n"
+      },
+      {
+        "input": "2\n3 3\n",
+        "output": "0\n"
+      },
+      {
+        "input": "1\n9\n",
+        "output": "9\n"
+      },
+      {
+        "input": "3\n10 4 2\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You need the two largest again and again.",
+        "hinglish": "Baar baar do sabse bade chahiye."
+      },
+      {
+        "en": "Use a max-heap and push back the difference if not zero.",
+        "hinglish": "Max-heap use karo aur fark zero na ho toh wapas push karo."
+      },
+      {
+        "en": "while (stones.size() > 1) {\n    long long a = stones.top();\n    stones.pop();\n    long long b = stones.top();\n    stones.pop();\n    if (a != b) {\n        stones.push(a - b);\n    }\n}",
+        "hinglish": "while (stones.size() > 1) {\n    long long a = stones.top();\n    stones.pop();\n    long long b = stones.top();\n    stones.pop();\n    if (a != b) {\n        stones.push(a - b);\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p10_stones.cpp"
+  }
+]

@@ -1,0 +1,308 @@
+{
+ "file": "25_circular_delete_begin.cpp",
+ "steps": [
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{10, 20, 30, \u21ba 10}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{20, 30, 10, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{20, 30, 10, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{30, 10, 20, \u21ba 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 22,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{30, 10, 20, \u21ba 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 23,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 10}",
+    "last": "\u2192{30, 10, 20, \u21ba 30}",
+    "rest": "\u2192{20, 30, 10, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30, \u21ba 20}",
+    "last": "\u2192{30, 20, \u21ba 30}",
+    "rest": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "?",
+    "last": "\u2192{30, 20, \u21ba 30}",
+    "rest": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "delete_begin",
+   "depth": 1,
+   "vars": {
+    "head": "?",
+    "last": "\u2192{30, 20, \u21ba 30}",
+    "rest": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": ""
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 "
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 30 "
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": "20 30 "
+  },
+  {
+   "line": 36,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": "20 30 "
+  },
+  {
+   "line": 37,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{20, 30, \u21ba 20}"
+   },
+   "out": "20 30 20 "
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 30 20 "
+  },
+  {
+   "line": 39,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 30 20 "
+  },
+  {
+   "line": 40,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 30 20 \n"
+  },
+  {
+   "line": 41,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{20, 30, \u21ba 20}",
+    "curr": "\u2192{30, 20, \u21ba 30}"
+   },
+   "out": "20 30 20 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "20 30 20 \n"
+}

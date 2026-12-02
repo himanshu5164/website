@@ -1,0 +1,158 @@
+{
+ "file": "13_addresses.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024",
+    "column_major": "1028"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024",
+    "column_major": "1028"
+   },
+   "out": "value: 7\n"
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024",
+    "column_major": "1028"
+   },
+   "out": "value: 7\nrow-major address: 1024\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024",
+    "column_major": "1028"
+   },
+   "out": "value: 7\nrow-major address: 1024\ncolumn-major address: 1028\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "marks": "{{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}}",
+    "row": "1",
+    "col": "2",
+    "base": "1000",
+    "size": "4",
+    "row_major": "1024",
+    "column_major": "1028"
+   },
+   "out": "value: 7\nrow-major address: 1024\ncolumn-major address: 1028\n"
+  }
+ ],
+ "truncated": false,
+ "output": "value: 7\nrow-major address: 1024\ncolumn-major address: 1028\n"
+}

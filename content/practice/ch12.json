@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p12_coins",
+    "chapter": 12,
+    "level": "easy",
+    "title": {
+      "en": "Fewest notes",
+      "hinglish": "Sabse kam notes"
+    },
+    "statement": {
+      "en": "One integer amount (0 ≤ amount ≤ 10^9). Using 500, 100, 50, 20, 10, 5, 2 and 1, print the fewest pieces.",
+      "hinglish": "Ek integer amount (0 se 10^9). 500, 100, 50, 20, 10, 5, 2 aur 1 se sabse kam pieces print karo."
+    },
+    "plain": {
+      "en": "A cashier wants to hand over as few notes as possible.",
+      "hinglish": "Cashier sabse kam notes dena chahta hai."
+    },
+    "examples": [
+      {
+        "input": "786\n",
+        "output": "8\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "786\n",
+        "output": "8\n"
+      },
+      {
+        "input": "0\n",
+        "output": "0\n"
+      },
+      {
+        "input": "3\n",
+        "output": "2\n"
+      },
+      {
+        "input": "1000\n",
+        "output": "2\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which note should you use first?",
+        "hinglish": "Pehle kaunsa note use karoge?"
+      },
+      {
+        "en": "Biggest first: add amount / coin, keep amount % coin.",
+        "hinglish": "Bada pehle: amount / coin jodo, amount % coin rakho."
+      },
+      {
+        "en": "for (int i = 0; i < 8; i++) {\n    used += amount / coin[i];\n    amount %= coin[i];\n}",
+        "hinglish": "for (int i = 0; i < 8; i++) {\n    used += amount / coin[i];\n    amount %= coin[i];\n}"
+      }
+    ],
+    "solution": "code/practice/p12_coins.cpp"
+  },
+  {
+    "id": "p12_cookies",
+    "chapter": 12,
+    "level": "easy",
+    "title": {
+      "en": "Happy children",
+      "hinglish": "Khush bachche"
+    },
+    "statement": {
+      "en": "First line: n and m. Second line: n hunger values. Third line: m cookie sizes. A child is happy with one cookie of size at least their hunger. Print the most happy children.",
+      "hinglish": "Pehli line: n aur m. Doosri line: n hunger values. Teesri line: m cookie sizes. Bachcha tab khush jab use apni hunger jitna ya bada cookie mile. Sabse zyaada khush bachche print karo."
+    },
+    "plain": {
+      "en": "Share cookies so as many children as possible are satisfied.",
+      "hinglish": "Cookies aise baanto ki sabse zyaada bachche khush hon."
+    },
+    "examples": [
+      {
+        "input": "3 2\n1 2 3\n1 1\n",
+        "output": "1\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "3 2\n1 2 3\n1 1\n",
+        "output": "1\n"
+      },
+      {
+        "input": "2 3\n1 2\n1 2 3\n",
+        "output": "2\n"
+      },
+      {
+        "input": "1 1\n5\n4\n",
+        "output": "0\n"
+      },
+      {
+        "input": "3 3\n3 1 2\n3 2 1\n",
+        "output": "3\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Small cookies suit small hunger.",
+        "hinglish": "Chhote cookies kam bhookh ke liye."
+      },
+      {
+        "en": "Sort both. Give each cookie to the least hungry child it satisfies.",
+        "hinglish": "Dono sort karo. Har cookie sabse kam bhookhe bachche ko do jise woh khush kare."
+      },
+      {
+        "en": "for (int i = 0; i < m && happy < n; i++) {\n    if (cookie[i] >= need[happy]) {\n        happy++;\n    }\n}",
+        "hinglish": "for (int i = 0; i < m && happy < n; i++) {\n    if (cookie[i] >= need[happy]) {\n        happy++;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p12_cookies.cpp"
+  },
+  {
+    "id": "p12_buy",
+    "chapter": 12,
+    "level": "easy",
+    "title": {
+      "en": "Most items",
+      "hinglish": "Sabse zyaada cheezein"
+    },
+    "statement": {
+      "en": "First line: n and money. Second line: n prices. Print the most items you can buy, each at most once.",
+      "hinglish": "Pehli line: n aur money. Doosri line: n prices. Sabse zyaada kitni cheezein khareed sakte ho (har ek ek baar), print karo."
+    },
+    "plain": {
+      "en": "Fill your cart with as many different things as your money allows.",
+      "hinglish": "Apne paise mein jitni ho sakein utni alag cheezein cart mein daalo."
+    },
+    "examples": [
+      {
+        "input": "5 10\n4 8 2 1 6\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5 10\n4 8 2 1 6\n",
+        "output": "3\n"
+      },
+      {
+        "input": "3 1\n2 3 4\n",
+        "output": "0\n"
+      },
+      {
+        "input": "1 5\n5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "4 100\n1 1 1 1\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Which items cost you least?",
+        "hinglish": "Sabse sasti cheezein kaunsi?"
+      },
+      {
+        "en": "Sort by price and buy from the cheapest while money lasts.",
+        "hinglish": "Price se sort karo aur paise rehne tak sabse sasti se khareedo."
+      },
+      {
+        "en": "sort(price, price + n);\nwhile (bought < n && price[bought] <= money) {\n    money -= price[bought];\n    bought++;\n}",
+        "hinglish": "sort(price, price + n);\nwhile (bought < n && price[bought] <= money) {\n    money -= price[bought];\n    bought++;\n}"
+      }
+    ],
+    "solution": "code/practice/p12_buy.cpp"
+  },
+  {
+    "id": "p12_meetings",
+    "chapter": 12,
+    "level": "medium",
+    "title": {
+      "en": "One meeting room",
+      "hinglish": "Ek meeting room"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Then n lines \"start finish\". A meeting may start when another finishes. Print the most meetings one room can hold.",
+      "hinglish": "Pehli line: n. Phir n lines \"start finish\". Ek meeting khatam hote hi doosri shuru ho sakti hai. Ek room mein sabse zyaada meetings print karo."
+    },
+    "plain": {
+      "en": "Book one hall for as many events as possible.",
+      "hinglish": "Ek hall mein jitne ho sakein events book karo."
+    },
+    "examples": [
+      {
+        "input": "6\n1 2\n3 4\n0 6\n5 7\n8 9\n5 9\n",
+        "output": "4\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "6\n1 2\n3 4\n0 6\n5 7\n8 9\n5 9\n",
+        "output": "4\n"
+      },
+      {
+        "input": "1\n0 5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "3\n1 10\n2 3\n3 4\n",
+        "output": "2\n"
+      },
+      {
+        "input": "3\n1 2\n1 2\n1 2\n",
+        "output": "1\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Shortest first is not enough. Think about when it ends.",
+        "hinglish": "Sabse chhoti pehle kaafi nahi. Khatam kab hoti hai socho."
+      },
+      {
+        "en": "Sort by finish time and take each meeting that starts after the last chosen one ends.",
+        "hinglish": "Finish time se sort karo aur har woh meeting lo jo pichli chuni ke baad shuru ho."
+      },
+      {
+        "en": "sort(a, a + n, ends_first);\nfor (int i = 0; i < n; i++) {\n    if (a[i].start >= free_at) {\n        free_at = a[i].finish;\n        count++;\n    }\n}",
+        "hinglish": "sort(a, a + n, ends_first);\nfor (int i = 0; i < n; i++) {\n    if (a[i].start >= free_at) {\n        free_at = a[i].finish;\n        count++;\n    }\n}"
+      }
+    ],
+    "solution": "code/practice/p12_meetings.cpp"
+  },
+  {
+    "id": "p12_boats",
+    "chapter": 12,
+    "level": "medium",
+    "title": {
+      "en": "Rescue boats",
+      "hinglish": "Rescue boats"
+    },
+    "statement": {
+      "en": "First line: n and limit. Second line: n weights, each at most limit. A boat carries at most 2 people with total weight at most limit. Print the fewest boats.",
+      "hinglish": "Pehli line: n aur limit. Doosri line: n weights, har ek limit se zyaada nahi. Boat mein zyaada se zyaada 2 log aur total weight limit tak. Sabse kam boats print karo."
+    },
+    "plain": {
+      "en": "Rescue everyone using as few boats as possible.",
+      "hinglish": "Sabko sabse kam boats se bachao."
+    },
+    "examples": [
+      {
+        "input": "4 3\n3 2 2 1\n",
+        "output": "3\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "4 3\n3 2 2 1\n",
+        "output": "3\n"
+      },
+      {
+        "input": "2 3\n1 2\n",
+        "output": "1\n"
+      },
+      {
+        "input": "1 5\n5\n",
+        "output": "1\n"
+      },
+      {
+        "input": "4 5\n3 5 3 4\n",
+        "output": "4\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "Who can share with the heaviest person?",
+        "hinglish": "Sabse bhaari ke saath kaun aa sakta hai?"
+      },
+      {
+        "en": "Sort. Pair the heaviest with the lightest if they fit, otherwise the heaviest goes alone.",
+        "hinglish": "Sort karo. Fit ho toh sabse bhaari ke saath sabse halka, warna bhaari akela."
+      },
+      {
+        "en": "while (light <= heavy) {\n    if (w[light] + w[heavy] <= limit) {\n        light++;\n    }\n    heavy--;\n    boats++;\n}",
+        "hinglish": "while (light <= heavy) {\n    if (w[light] + w[heavy] <= limit) {\n        light++;\n    }\n    heavy--;\n    boats++;\n}"
+      }
+    ],
+    "solution": "code/practice/p12_boats.cpp"
+  },
+  {
+    "id": "p12_jump",
+    "chapter": 12,
+    "level": "medium",
+    "title": {
+      "en": "Stepping stones",
+      "hinglish": "Patthar pe koodna"
+    },
+    "statement": {
+      "en": "First line: n (1 ≤ n ≤ 10^5). Second line: n jump lengths. From stone i you may jump up to that many stones forward. Starting at the first, can you reach the last? Print Yes or No.",
+      "hinglish": "Pehli line: n. Doosri line: n jump lengths. Patthar i se utne patthar aage tak kood sakte ho. Pehle se shuru karke aakhri tak pahunch sakte ho? Yes ya No."
+    },
+    "plain": {
+      "en": "Can you cross the stream on the stones?",
+      "hinglish": "Kya pattharon se nadi paar kar sakte ho?"
+    },
+    "examples": [
+      {
+        "input": "5\n2 3 1 1 4\n",
+        "output": "Yes\n"
+      }
+    ],
+    "tests": [
+      {
+        "input": "5\n2 3 1 1 4\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "5\n3 2 1 0 4\n",
+        "output": "No\n"
+      },
+      {
+        "input": "1\n0\n",
+        "output": "Yes\n"
+      },
+      {
+        "input": "3\n0 2 3\n",
+        "output": "No\n"
+      }
+    ],
+    "hints": [
+      {
+        "en": "You do not need to know the exact path.",
+        "hinglish": "Exact raasta jaanna zaroori nahi."
+      },
+      {
+        "en": "Keep the farthest stone reachable so far.",
+        "hinglish": "Ab tak ka sabse door reachable patthar rakho."
+      },
+      {
+        "en": "if (i > far) {\n    ok = false;\n} else {\n    far = max(far, i + jump);\n}",
+        "hinglish": "if (i > far) {\n    ok = false;\n} else {\n    far = max(far, i + jump);\n}"
+      }
+    ],
+    "solution": "code/practice/p12_jump.cpp"
+  }
+]

@@ -1,0 +1,848 @@
+{
+  "ch09/01_bst_insert.cpp": {
+    "idea": {
+      "en": [
+        "In a binary search tree smaller values go left and bigger ones go right.",
+        "To insert, walk down choosing a side.",
+        "When you reach an empty place, put the new node there.",
+        "Each step skips a whole side of the tree."
+      ],
+      "hinglish": [
+        "Binary search tree mein chhoti values left aur badi right jaati hain.",
+        "Insert ke liye side chunte hue neeche chalo.",
+        "Khali jagah mile toh naya node wahan rakho.",
+        "Har step tree ki ek poori side chhod deta hai."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Is this place empty?",
+        "hinglish": "Kya yeh jagah khali hai?"
+      },
+      "13": {
+        "en": "Yes: the new node for ({value}) goes here.",
+        "hinglish": "Haan: ({value}) ka naya node yahan."
+      },
+      "15": {
+        "en": "Is ({value}) smaller than the node ({root})?",
+        "hinglish": "Kya ({value}), node ({root}) se chhota hai?"
+      },
+      "16": {
+        "en": "Go into the left side.",
+        "hinglish": "Left side mein jao."
+      },
+      "18": {
+        "en": "Go into the right side.",
+        "hinglish": "Right side mein jao."
+      },
+      "20": {
+        "en": "Hand this node back to the one above.",
+        "hinglish": "Yeh node upar wale ko wapas do."
+      },
+      "24": {
+        "en": "Five keys to insert.",
+        "hinglish": "Daalne ke liye paanch keys."
+      },
+      "25": {
+        "en": "An empty tree.",
+        "hinglish": "Khali tree."
+      },
+      "26": {
+        "en": "Take the keys one by one.",
+        "hinglish": "Keys ek ek karke lo."
+      },
+      "27": {
+        "en": "Insert keys[{i}] ({keys[i]}).",
+        "hinglish": "keys[{i}] ({keys[i]}) daalo."
+      },
+      "29": {
+        "en": "The first key became the root.",
+        "hinglish": "Pehli key root bani."
+      },
+      "30": {
+        "en": "Its left child.",
+        "hinglish": "Uska left bachcha."
+      },
+      "31": {
+        "en": "Its right child.",
+        "hinglish": "Uska right bachcha."
+      },
+      "32": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/02_bst_search.cpp": {
+    "idea": {
+      "en": [
+        "Compare the target with the node you are on.",
+        "Equal: found. Smaller: go left. Bigger: go right.",
+        "Reaching an empty place means it is not there.",
+        "The cost is the height of the tree."
+      ],
+      "hinglish": [
+        "Target ko abhi wale node se compare karo.",
+        "Barabar: mil gaya. Chhota: left. Bada: right.",
+        "Khali jagah aa jaaye toh woh hai hi nahi.",
+        "Cost tree ki height hai."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make a node with value ({value}) and no children.",
+        "hinglish": "Value ({value}) wala bina bachchon ka node banao."
+      },
+      "16": {
+        "en": "Start at the root.",
+        "hinglish": "Root se shuru."
+      },
+      "17": {
+        "en": "Is there a node here?",
+        "hinglish": "Kya yahan node hai?"
+      },
+      "18": {
+        "en": "Show where we are ({curr}).",
+        "hinglish": "Hum kahan hain dikhao ({curr})."
+      },
+      "19": {
+        "en": "Is this the target ({target})?",
+        "hinglish": "Kya yeh target ({target}) hai?"
+      },
+      "20": {
+        "en": "Found it.",
+        "hinglish": "Mil gaya."
+      },
+      "22": {
+        "en": "Is the target ({target}) smaller?",
+        "hinglish": "Kya target ({target}) chhota hai?"
+      },
+      "23": {
+        "en": "Go left. The right side cannot hold it.",
+        "hinglish": "Left jao. Right side mein ho hi nahi sakta."
+      },
+      "25": {
+        "en": "Go right.",
+        "hinglish": "Right jao."
+      },
+      "28": {
+        "en": "We fell off the tree: not found.",
+        "hinglish": "Tree se bahar aa gaye: nahi mila."
+      },
+      "32": {
+        "en": "Build the tree.",
+        "hinglish": "Tree banao."
+      },
+      "35": {
+        "en": "Search for 40.",
+        "hinglish": "40 dhoondho."
+      },
+      "36": {
+        "en": "Search for 60.",
+        "hinglish": "60 dhoondho."
+      },
+      "37": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/03_traversals.cpp": {
+    "idea": {
+      "en": [
+        "Each traversal visits the left side, the right side and the node.",
+        "Preorder: node, left, right.",
+        "Inorder: left, node, right. On a search tree this gives sorted order.",
+        "Postorder: left, right, node."
+      ],
+      "hinglish": [
+        "Har traversal left side, right side aur node ko dekhta hai.",
+        "Preorder: node, left, right.",
+        "Inorder: left, node, right. Search tree pe yeh sorted order deta hai.",
+        "Postorder: left, right, node."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make a node with value ({value}).",
+        "hinglish": "Value ({value}) wala node banao."
+      },
+      "16": {
+        "en": "Is there nothing here?",
+        "hinglish": "Kya yahan kuch nahi?"
+      },
+      "17": {
+        "en": "Go back.",
+        "hinglish": "Wapas jao."
+      },
+      "19": {
+        "en": "Preorder prints the node ({root}) first.",
+        "hinglish": "Preorder node ({root}) pehle print karta hai."
+      },
+      "20": {
+        "en": "Then the left side.",
+        "hinglish": "Phir left side."
+      },
+      "21": {
+        "en": "Then the right side.",
+        "hinglish": "Phir right side."
+      },
+      "25": {
+        "en": "Is there nothing here?",
+        "hinglish": "Kya yahan kuch nahi?"
+      },
+      "26": {
+        "en": "Go back.",
+        "hinglish": "Wapas jao."
+      },
+      "28": {
+        "en": "Inorder does the left side first.",
+        "hinglish": "Inorder pehle left side karta hai."
+      },
+      "29": {
+        "en": "Then prints the node ({root}).",
+        "hinglish": "Phir node ({root}) print karta hai."
+      },
+      "30": {
+        "en": "Then the right side.",
+        "hinglish": "Phir right side."
+      },
+      "34": {
+        "en": "Is there nothing here?",
+        "hinglish": "Kya yahan kuch nahi?"
+      },
+      "35": {
+        "en": "Go back.",
+        "hinglish": "Wapas jao."
+      },
+      "37": {
+        "en": "Postorder does the left side first.",
+        "hinglish": "Postorder pehle left side karta hai."
+      },
+      "38": {
+        "en": "Then the right side.",
+        "hinglish": "Phir right side."
+      },
+      "39": {
+        "en": "The node ({root}) comes last.",
+        "hinglish": "Node ({root}) sabse aakhri."
+      },
+      "43": {
+        "en": "Build the tree.",
+        "hinglish": "Tree banao."
+      },
+      "44": {
+        "en": "Walk it in preorder.",
+        "hinglish": "Preorder mein chalo."
+      },
+      "45": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "46": {
+        "en": "Walk it in inorder: the values come out sorted.",
+        "hinglish": "Inorder mein chalo: values sorted aati hain."
+      },
+      "47": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "48": {
+        "en": "Walk it in postorder.",
+        "hinglish": "Postorder mein chalo."
+      },
+      "49": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "50": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/04_level_order.cpp": {
+    "idea": {
+      "en": [
+        "Visit the root, then its children, then their children.",
+        "A queue keeps the nodes in the order they were found.",
+        "Take a node from the front and add its children at the back.",
+        "Stop when the queue is empty."
+      ],
+      "hinglish": [
+        "Pehle root, phir uske bachche, phir unke bachche.",
+        "Queue nodes ko milne ke order mein rakhti hai.",
+        "Aage se node lo aur uske bachche peeche jodo.",
+        "Queue khali ho toh ruk jao."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make a node with value ({value}).",
+        "hinglish": "Value ({value}) wala node banao."
+      },
+      "16": {
+        "en": "Build the tree.",
+        "hinglish": "Tree banao."
+      },
+      "19": {
+        "en": "A queue of nodes.",
+        "hinglish": "Nodes ki queue."
+      },
+      "20": {
+        "en": "The front of the queue.",
+        "hinglish": "Queue ka aage."
+      },
+      "21": {
+        "en": "The back of the queue.",
+        "hinglish": "Queue ka peeche."
+      },
+      "22": {
+        "en": "Start with the root in the queue.",
+        "hinglish": "Queue mein root se shuru."
+      },
+      "23": {
+        "en": "Is a node waiting? front ({front}), rear ({rear}).",
+        "hinglish": "Koi node intezaar mein? front ({front}), rear ({rear})."
+      },
+      "24": {
+        "en": "Take the front node.",
+        "hinglish": "Aage wala node lo."
+      },
+      "25": {
+        "en": "Print it ({curr}).",
+        "hinglish": "Use print karo ({curr})."
+      },
+      "26": {
+        "en": "Does it have a left child?",
+        "hinglish": "Kya left bachcha hai?"
+      },
+      "27": {
+        "en": "Add the left child at the back.",
+        "hinglish": "Left bachcha peeche jodo."
+      },
+      "29": {
+        "en": "Does it have a right child?",
+        "hinglish": "Kya right bachcha hai?"
+      },
+      "30": {
+        "en": "Add the right child at the back.",
+        "hinglish": "Right bachcha peeche jodo."
+      },
+      "33": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "34": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/05_height_count.cpp": {
+    "idea": {
+      "en": [
+        "Ask each side the same question, then combine the answers.",
+        "Height: one more than the taller side.",
+        "Nodes: this one plus both sides.",
+        "Leaves: nodes with no children."
+      ],
+      "hinglish": [
+        "Har side se wahi sawaal poocho, phir answers jodo.",
+        "Height: lambi side se ek zyaada.",
+        "Nodes: yeh node plus dono sides.",
+        "Leaves: bina bachchon wale nodes."
+      ]
+    },
+    "lines": {
+      "13": {
+        "en": "Make a node with value ({value}).",
+        "hinglish": "Value ({value}) wala node banao."
+      },
+      "17": {
+        "en": "An empty tree?",
+        "hinglish": "Khali tree?"
+      },
+      "18": {
+        "en": "Its height is -1, so a single node gets height 0.",
+        "hinglish": "Uski height -1, toh akele node ki height 0."
+      },
+      "20": {
+        "en": "One plus the taller of the two sides of ({root}).",
+        "hinglish": "({root}) ki dono sides mein lambi wali, plus ek."
+      },
+      "24": {
+        "en": "An empty tree?",
+        "hinglish": "Khali tree?"
+      },
+      "25": {
+        "en": "It has no nodes.",
+        "hinglish": "Isme koi node nahi."
+      },
+      "27": {
+        "en": "Count ({root}), then both sides.",
+        "hinglish": "({root}) gino, phir dono sides."
+      },
+      "31": {
+        "en": "An empty tree?",
+        "hinglish": "Khali tree?"
+      },
+      "32": {
+        "en": "No leaves.",
+        "hinglish": "Koi leaf nahi."
+      },
+      "34": {
+        "en": "Does ({root}) have no children?",
+        "hinglish": "Kya ({root}) ke koi bachche nahi?"
+      },
+      "35": {
+        "en": "It is a leaf.",
+        "hinglish": "Yeh leaf hai."
+      },
+      "37": {
+        "en": "Otherwise add the leaves of both sides.",
+        "hinglish": "Warna dono sides ki leaves jodo."
+      },
+      "41": {
+        "en": "Build the tree.",
+        "hinglish": "Tree banao."
+      },
+      "42": {
+        "en": "Print the height.",
+        "hinglish": "Height print karo."
+      },
+      "43": {
+        "en": "Print the number of nodes.",
+        "hinglish": "Nodes ki ginti print karo."
+      },
+      "44": {
+        "en": "Print the number of leaves.",
+        "hinglish": "Leaves ki ginti print karo."
+      },
+      "45": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/06_bst_delete.cpp": {
+    "idea": {
+      "en": [
+        "First find the node, going left or right.",
+        "No child or one child: the child takes its place.",
+        "Two children: copy the smallest value of the right side into it.",
+        "Then delete that smallest node."
+      ],
+      "hinglish": [
+        "Pehle left ya right jaake node dhoondho.",
+        "Zero ya ek bachcha: bachcha uski jagah le leta hai.",
+        "Do bachche: right side ki sabse chhoti value usme copy karo.",
+        "Phir us sabse chhote node ko delete karo."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Make a node with value ({value}).",
+        "hinglish": "Value ({value}) wala node banao."
+      },
+      "16": {
+        "en": "Is this place empty?",
+        "hinglish": "Kya yeh jagah khali hai?"
+      },
+      "17": {
+        "en": "The value is not in the tree.",
+        "hinglish": "Value tree mein nahi hai."
+      },
+      "19": {
+        "en": "Is the target ({target}) smaller than ({root})?",
+        "hinglish": "Kya target ({target}), ({root}) se chhota hai?"
+      },
+      "20": {
+        "en": "Delete it from the left side.",
+        "hinglish": "Left side se delete karo."
+      },
+      "21": {
+        "en": "Is it bigger?",
+        "hinglish": "Kya bada hai?"
+      },
+      "22": {
+        "en": "Delete it from the right side.",
+        "hinglish": "Right side se delete karo."
+      },
+      "23": {
+        "en": "Found ({root}). Is there no left child?",
+        "hinglish": "({root}) mil gaya. Left bachcha nahi hai?"
+      },
+      "24": {
+        "en": "Keep the right child.",
+        "hinglish": "Right bachcha rakho."
+      },
+      "25": {
+        "en": "Free the node.",
+        "hinglish": "Node free karo."
+      },
+      "26": {
+        "en": "The child takes its place.",
+        "hinglish": "Bachcha uski jagah leta hai."
+      },
+      "27": {
+        "en": "Is there no right child?",
+        "hinglish": "Right bachcha nahi hai?"
+      },
+      "28": {
+        "en": "Keep the left child.",
+        "hinglish": "Left bachcha rakho."
+      },
+      "29": {
+        "en": "Free the node.",
+        "hinglish": "Node free karo."
+      },
+      "30": {
+        "en": "The child takes its place.",
+        "hinglish": "Bachcha uski jagah leta hai."
+      },
+      "32": {
+        "en": "Two children: look in the right side.",
+        "hinglish": "Do bachche: right side mein dekho."
+      },
+      "33": {
+        "en": "Can we go further left?",
+        "hinglish": "Kya aur left ja sakte hain?"
+      },
+      "34": {
+        "en": "Go left to find a smaller one.",
+        "hinglish": "Aur chhota dhoondhne left jao."
+      },
+      "36": {
+        "en": "Copy ({next}) into the node.",
+        "hinglish": "({next}) ko node mein copy karo."
+      },
+      "37": {
+        "en": "Delete the copied value from the right side.",
+        "hinglish": "Copy hui value right side se delete karo."
+      },
+      "39": {
+        "en": "Hand the node back.",
+        "hinglish": "Node wapas do."
+      },
+      "43": {
+        "en": "Is there a node?",
+        "hinglish": "Kya node hai?"
+      },
+      "44": {
+        "en": "Left side first.",
+        "hinglish": "Pehle left side."
+      },
+      "45": {
+        "en": "Print ({root}).",
+        "hinglish": "({root}) print karo."
+      },
+      "46": {
+        "en": "Then the right side.",
+        "hinglish": "Phir right side."
+      },
+      "51": {
+        "en": "Build the tree.",
+        "hinglish": "Tree banao."
+      },
+      "52": {
+        "en": "Delete 20, a leaf.",
+        "hinglish": "20 delete karo, ek leaf."
+      },
+      "53": {
+        "en": "Delete 50, which has two children.",
+        "hinglish": "50 delete karo, jiske do bachche hain."
+      },
+      "54": {
+        "en": "Print what is left, in order.",
+        "hinglish": "Jo bacha use order mein print karo."
+      },
+      "55": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "56": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/07_avl.cpp": {
+    "idea": {
+      "en": [
+        "Each node remembers the height of its subtree.",
+        "After an insert, compare the heights of the two sides.",
+        "If they differ by more than 1, rotate.",
+        "A rotation lifts a child above its parent and keeps the search order."
+      ],
+      "hinglish": [
+        "Har node apne subtree ki height yaad rakhta hai.",
+        "Insert ke baad dono sides ki heights compare karo.",
+        "Fark 1 se zyaada ho toh rotate karo.",
+        "Rotation bachche ko parent ke upar uthata hai aur search order bana rehta hai."
+      ]
+    },
+    "lines": {
+      "14": {
+        "en": "The height of ({n}), or 0 if there is no node.",
+        "hinglish": "({n}) ki height, node na ho toh 0."
+      },
+      "18": {
+        "en": "Height is one more than the taller side.",
+        "hinglish": "Height lambi side se ek zyaada."
+      },
+      "22": {
+        "en": "The left child will move up.",
+        "hinglish": "Left bachcha upar aayega."
+      },
+      "23": {
+        "en": "Its right side moves under ({n}).",
+        "hinglish": "Uski right side ({n}) ke neeche jaati hai."
+      },
+      "24": {
+        "en": "({n}) becomes its right child.",
+        "hinglish": "({n}) uska right bachcha banta hai."
+      },
+      "25": {
+        "en": "Fix the height of the node that went down.",
+        "hinglish": "Neeche gaye node ki height theek karo."
+      },
+      "26": {
+        "en": "Fix the height of the node that came up.",
+        "hinglish": "Upar aaye node ki height theek karo."
+      },
+      "27": {
+        "en": "Return the new top.",
+        "hinglish": "Naya top lautao."
+      },
+      "31": {
+        "en": "The right child will move up.",
+        "hinglish": "Right bachcha upar aayega."
+      },
+      "32": {
+        "en": "Its left side moves under ({n}).",
+        "hinglish": "Uski left side ({n}) ke neeche jaati hai."
+      },
+      "33": {
+        "en": "({n}) becomes its left child.",
+        "hinglish": "({n}) uska left bachcha banta hai."
+      },
+      "34": {
+        "en": "Fix the height of the node that went down.",
+        "hinglish": "Neeche gaye node ki height theek karo."
+      },
+      "35": {
+        "en": "Fix the height of the node that came up.",
+        "hinglish": "Upar aaye node ki height theek karo."
+      },
+      "36": {
+        "en": "Return the new top.",
+        "hinglish": "Naya top lautao."
+      },
+      "40": {
+        "en": "Is this place empty?",
+        "hinglish": "Kya yeh jagah khali hai?"
+      },
+      "41": {
+        "en": "Make a node for ({value}) with height 1.",
+        "hinglish": "({value}) ka height 1 wala node banao."
+      },
+      "43": {
+        "en": "Is ({value}) smaller?",
+        "hinglish": "Kya ({value}) chhota hai?"
+      },
+      "44": {
+        "en": "Insert on the left.",
+        "hinglish": "Left mein daalo."
+      },
+      "46": {
+        "en": "Insert on the right.",
+        "hinglish": "Right mein daalo."
+      },
+      "48": {
+        "en": "Update the height of ({n}).",
+        "hinglish": "({n}) ki height update karo."
+      },
+      "49": {
+        "en": "Balance is left height minus right height.",
+        "hinglish": "Balance = left height minus right height."
+      },
+      "50": {
+        "en": "Is the left side too tall?",
+        "hinglish": "Kya left side zyaada lambi hai?"
+      },
+      "51": {
+        "en": "Did ({value}) go to the right of the left child?",
+        "hinglish": "Kya ({value}) left bachche ke right gaya?"
+      },
+      "52": {
+        "en": "First rotate the child left.",
+        "hinglish": "Pehle bachche ko left rotate karo."
+      },
+      "54": {
+        "en": "Rotate ({n}) right.",
+        "hinglish": "({n}) ko right rotate karo."
+      },
+      "56": {
+        "en": "Is the right side too tall? balance ({balance}).",
+        "hinglish": "Kya right side zyaada lambi hai? balance ({balance})."
+      },
+      "57": {
+        "en": "Did ({value}) go to the left of the right child?",
+        "hinglish": "Kya ({value}) right bachche ke left gaya?"
+      },
+      "58": {
+        "en": "First rotate the child right.",
+        "hinglish": "Pehle bachche ko right rotate karo."
+      },
+      "60": {
+        "en": "Rotate ({n}) left.",
+        "hinglish": "({n}) ko left rotate karo."
+      },
+      "62": {
+        "en": "Already balanced.",
+        "hinglish": "Pehle se balanced."
+      },
+      "66": {
+        "en": "An empty tree.",
+        "hinglish": "Khali tree."
+      },
+      "67": {
+        "en": "Insert 10.",
+        "hinglish": "10 daalo."
+      },
+      "68": {
+        "en": "Insert 20.",
+        "hinglish": "20 daalo."
+      },
+      "69": {
+        "en": "Insert 30. This needs a rotation.",
+        "hinglish": "30 daalo. Ab rotation chahiye."
+      },
+      "70": {
+        "en": "Insert 25.",
+        "hinglish": "25 daalo."
+      },
+      "71": {
+        "en": "Insert 28. This needs two rotations.",
+        "hinglish": "28 daalo. Do rotations chahiye."
+      },
+      "72": {
+        "en": "The tree stayed short.",
+        "hinglish": "Tree chhota raha."
+      },
+      "73": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch09/08_array_tree.cpp": {
+    "idea": {
+      "en": [
+        "Put the root in box 0.",
+        "For the node in box i, its left child goes in box 2i + 1.",
+        "Its right child goes in box 2i + 2.",
+        "Mark boxes that have no node."
+      ],
+      "hinglish": [
+        "Root dabba 0 mein rakho.",
+        "Dabba i wale node ka left child dabba 2i + 1 mein jaata hai.",
+        "Right child dabba 2i + 2 mein.",
+        "Jin dabbon mein node nahi, unhe mark karo."
+      ]
+    },
+    "lines": {
+      "6": {
+        "en": "The tree, level by level.",
+        "hinglish": "Tree, level by level."
+      },
+      "10": {
+        "en": "Is box {i} empty?",
+        "hinglish": "Kya dabba {i} khali hai?"
+      },
+      "11": {
+        "en": "Skip it.",
+        "hinglish": "Chhod do."
+      },
+      "13": {
+        "en": "Print the node in box {i}.",
+        "hinglish": "Dabba {i} wala node print karo."
+      },
+      "14": {
+        "en": "Left child box for i = {i}.",
+        "hinglish": "i = {i} ke liye left child ka dabba."
+      },
+      "15": {
+        "en": "Right child box for i = {i}.",
+        "hinglish": "i = {i} ke liye right child ka dabba."
+      },
+      "17": {
+        "en": "A left child exists.",
+        "hinglish": "Left child hai."
+      },
+      "20": {
+        "en": "A right child exists.",
+        "hinglish": "Right child hai."
+      }
+    }
+  },
+  "ch09/09_rebuild_tree.cpp": {
+    "idea": {
+      "en": [
+        "Take the next value of the preorder list: it is the root of this part.",
+        "Find that value in the inorder list.",
+        "Everything to its left belongs to the left subtree, everything to its right to the right subtree.",
+        "Build the left part, then the right part, the same way."
+      ],
+      "hinglish": [
+        "Preorder list ki agli value lo: yeh is hisse ka root hai.",
+        "Woh value inorder list mein dhoondho.",
+        "Uske left ka sab left subtree mein, right ka sab right subtree mein.",
+        "Pehle left hissa, phir right hissa, isi tarah banao."
+      ]
+    },
+    "lines": {
+      "12": {
+        "en": "Is this part empty?",
+        "hinglish": "Kya yeh hissa khali hai?"
+      },
+      "13": {
+        "en": "No node here.",
+        "hinglish": "Yahan node nahi."
+      },
+      "15": {
+        "en": "The next root comes from the preorder list.",
+        "hinglish": "Agla root preorder list se aata hai."
+      },
+      "17": {
+        "en": "Search from the start of this part.",
+        "hinglish": "Is hisse ke shuru se dhoondho."
+      },
+      "19": {
+        "en": "Not found yet.",
+        "hinglish": "Abhi nahi mila."
+      },
+      "21": {
+        "en": "Make the node ({value}).",
+        "hinglish": "Node ({value}) banao."
+      },
+      "22": {
+        "en": "Build what is left of it.",
+        "hinglish": "Iske left wala hissa banao."
+      },
+      "23": {
+        "en": "Build what is right of it.",
+        "hinglish": "Iske right wala hissa banao."
+      },
+      "24": {
+        "en": "This part is done.",
+        "hinglish": "Yeh hissa ho gaya."
+      },
+      "33": {
+        "en": "Print after both subtrees.",
+        "hinglish": "Dono subtrees ke baad print karo."
+      }
+    }
+  }
+}

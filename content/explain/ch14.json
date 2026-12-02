@@ -1,0 +1,316 @@
+{
+  "ch14/01_vector.cpp": {
+    "idea": {
+      "en": [
+        "A vector is an array that grows and shrinks.",
+        "push_back adds at the end and pop_back removes from the end.",
+        "insert and erase work in the middle, but they shift values.",
+        "size tells how many values it holds."
+      ],
+      "hinglish": [
+        "Vector woh array hai jo badhta aur ghatta hai.",
+        "push_back end mein jodta hai aur pop_back end se hatata hai.",
+        "insert aur erase beech mein kaam karte hain, par values khiskaate hain.",
+        "size batata hai kitni values hain."
+      ]
+    },
+    "lines": {
+      "7": {
+        "en": "An empty vector.",
+        "hinglish": "Khali vector."
+      },
+      "8": {
+        "en": "Add 40 at the end.",
+        "hinglish": "End mein 40 jodo."
+      },
+      "9": {
+        "en": "Add 90.",
+        "hinglish": "90 jodo."
+      },
+      "10": {
+        "en": "Add 70.",
+        "hinglish": "70 jodo."
+      },
+      "11": {
+        "en": "Put 55 at the front. The others shift.",
+        "hinglish": "55 aage daalo. Baaki khisakte hain."
+      },
+      "12": {
+        "en": "Remove the value in box 2.",
+        "hinglish": "Dabbe 2 ki value hatao."
+      },
+      "13": {
+        "en": "Remove the last value.",
+        "hinglish": "Aakhri value hatao."
+      },
+      "14": {
+        "en": "Walk through the vector.",
+        "hinglish": "Vector pe chalo."
+      },
+      "15": {
+        "en": "Print {m}.",
+        "hinglish": "{m} print karo."
+      },
+      "17": {
+        "en": "Print the size.",
+        "hinglish": "Size print karo."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch14/02_pair_sort.cpp": {
+    "idea": {
+      "en": [
+        "A pair holds two values: first and second.",
+        "Pairs compare by first, then by second.",
+        "Put the marks first to sort by marks.",
+        "Sorting from the back gives biggest first."
+      ],
+      "hinglish": [
+        "Pair do values rakhta hai: first aur second.",
+        "Pairs pehle first se compare hote hain, phir second se.",
+        "Marks se sort karne ke liye marks pehle rakho.",
+        "Peeche se sort karne pe bada pehle aata hai."
+      ]
+    },
+    "lines": {
+      "10": {
+        "en": "A vector of pairs: marks and name.",
+        "hinglish": "Pairs ka vector: marks aur naam."
+      },
+      "11": {
+        "en": "Add Ravi.",
+        "hinglish": "Ravi jodo."
+      },
+      "12": {
+        "en": "Add Asha.",
+        "hinglish": "Asha jodo."
+      },
+      "13": {
+        "en": "Add Meena.",
+        "hinglish": "Meena jodo."
+      },
+      "14": {
+        "en": "Sort from the back, so the biggest marks come first.",
+        "hinglish": "Peeche se sort karo, taaki sabse zyaada marks pehle aayein."
+      },
+      "15": {
+        "en": "Take the students one by one.",
+        "hinglish": "Students ek ek karke lo."
+      },
+      "16": {
+        "en": "Print the name and the marks.",
+        "hinglish": "Naam aur marks print karo."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch14/03_algorithms.cpp": {
+    "idea": {
+      "en": [
+        "The headers <algorithm> and <numeric> already contain common jobs.",
+        "Give each one the start and the end of the data.",
+        "Some of them need sorted data.",
+        "Use them instead of writing the loop again."
+      ],
+      "hinglish": [
+        "<algorithm> aur <numeric> mein aam kaam pehle se hain.",
+        "Har ek ko data ka start aur end do.",
+        "Kuch ko sorted data chahiye.",
+        "Loop dobara likhne ki jagah inhe use karo."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "Six numbers.",
+        "hinglish": "Chhe numbers."
+      },
+      "9": {
+        "en": "The biggest value.",
+        "hinglish": "Sabse badi value."
+      },
+      "10": {
+        "en": "The sum of all values.",
+        "hinglish": "Saari values ka sum."
+      },
+      "11": {
+        "en": "How many times 9 appears.",
+        "hinglish": "9 kitni baar aaya."
+      },
+      "12": {
+        "en": "Sort the array.",
+        "hinglish": "Array sort karo."
+      },
+      "13": {
+        "en": "Is 7 present? The array must be sorted.",
+        "hinglish": "Kya 7 hai? Array sorted hona chahiye."
+      },
+      "14": {
+        "en": "The box of the first value that is at least 5.",
+        "hinglish": "Pehli value jo kam se kam 5 ho, uska dabba."
+      },
+      "15": {
+        "en": "Print the value in box {spot}.",
+        "hinglish": "Dabbe {spot} ki value print karo."
+      },
+      "16": {
+        "en": "Turn the array around.",
+        "hinglish": "Array ulta karo."
+      },
+      "17": {
+        "en": "The first box now holds the biggest.",
+        "hinglish": "Pehle dabbe mein ab sabse badi."
+      },
+      "18": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch14/04_set_map.cpp": {
+    "idea": {
+      "en": [
+        "A set keeps each value once, in order.",
+        "A map keeps a value for each key, in key order.",
+        "Both are balanced trees: each operation takes O(log n).",
+        "Walking them visits the keys from smallest to biggest."
+      ],
+      "hinglish": [
+        "Set har value ek baar, order mein rakhta hai.",
+        "Map har key ki value rakhta hai, key order mein.",
+        "Dono balanced trees hain: har operation O(log n).",
+        "Chalne pe keys chhoti se badi aati hain."
+      ]
+    },
+    "lines": {
+      "9": {
+        "en": "An empty set.",
+        "hinglish": "Khali set."
+      },
+      "10": {
+        "en": "Insert 30.",
+        "hinglish": "30 daalo."
+      },
+      "11": {
+        "en": "Insert 10.",
+        "hinglish": "10 daalo."
+      },
+      "12": {
+        "en": "30 again: the set ignores it.",
+        "hinglish": "30 dobara: set ise ignore karta hai."
+      },
+      "13": {
+        "en": "Insert 20.",
+        "hinglish": "20 daalo."
+      },
+      "14": {
+        "en": "Walk the set in order.",
+        "hinglish": "Set pe order mein chalo."
+      },
+      "15": {
+        "en": "Print {x}.",
+        "hinglish": "{x} print karo."
+      },
+      "17": {
+        "en": "End the line.",
+        "hinglish": "Line khatam."
+      },
+      "18": {
+        "en": "An empty map.",
+        "hinglish": "Khali map."
+      },
+      "19": {
+        "en": "Store 12 under pen.",
+        "hinglish": "pen ke neeche 12 rakho."
+      },
+      "20": {
+        "en": "Store 3 under bag.",
+        "hinglish": "bag ke neeche 3 rakho."
+      },
+      "21": {
+        "en": "Add 5 more pens.",
+        "hinglish": "5 pens aur jodo."
+      },
+      "22": {
+        "en": "Print the number of pens.",
+        "hinglish": "Pens ki ginti print karo."
+      },
+      "23": {
+        "en": "Print how many keys there are.",
+        "hinglish": "Kitni keys hain, print karo."
+      },
+      "24": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  },
+  "ch14/05_stack_queue.cpp": {
+    "idea": {
+      "en": [
+        "A stack gives back the newest value first.",
+        "A queue gives back the oldest value first.",
+        "push adds and pop removes.",
+        "top and front only look; they do not remove."
+      ],
+      "hinglish": [
+        "Stack sabse nayi value pehle deta hai.",
+        "Queue sabse purani value pehle deta hai.",
+        "push jodta hai aur pop hatata hai.",
+        "top aur front sirf dekhte hain; hatate nahi."
+      ]
+    },
+    "lines": {
+      "8": {
+        "en": "An empty stack.",
+        "hinglish": "Khali stack."
+      },
+      "9": {
+        "en": "An empty queue.",
+        "hinglish": "Khali queue."
+      },
+      "10": {
+        "en": "Add 1, 2 and 3 to both.",
+        "hinglish": "Dono mein 1, 2, 3 jodo."
+      },
+      "11": {
+        "en": "Push {x} on the stack.",
+        "hinglish": "{x} stack pe push karo."
+      },
+      "12": {
+        "en": "Push {x} into the queue.",
+        "hinglish": "{x} queue mein daalo."
+      },
+      "14": {
+        "en": "The newest value is on top of the stack.",
+        "hinglish": "Sabse nayi value stack ke top pe."
+      },
+      "15": {
+        "en": "The oldest value is at the front of the queue.",
+        "hinglish": "Sabse purani value queue ke aage."
+      },
+      "16": {
+        "en": "Remove the top of the stack.",
+        "hinglish": "Stack ka top hatao."
+      },
+      "17": {
+        "en": "Remove the front of the queue.",
+        "hinglish": "Queue ka aage wala hatao."
+      },
+      "18": {
+        "en": "Look at what is next in each.",
+        "hinglish": "Dono mein agla dekho."
+      },
+      "19": {
+        "en": "Done.",
+        "hinglish": "Ho gaya."
+      }
+    }
+  }
+}

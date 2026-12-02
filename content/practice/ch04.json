@@ -1,0 +1,171 @@
+[
+  {
+    "id": "p04_factorial",
+    "chapter": 4,
+    "level": "easy",
+    "title": { "en": "Seating orders", "hinglish": "Baithne ke tareeke" },
+    "statement": {
+      "en": "One line: n (0 ≤ n ≤ 20). Print n! = 1 × 2 × ... × n (and 0! = 1). Use recursion.",
+      "hinglish": "Ek line: n (0 ≤ n ≤ 20). n! = 1 × 2 × ... × n print karo (aur 0! = 1). Recursion use karo."
+    },
+    "plain": {
+      "en": "n friends sit on a bench. In how many different orders can they sit?",
+      "hinglish": "n dost ek bench pe baithte hain. Kitne alag order mein baith sakte hain?"
+    },
+    "examples": [{ "input": "4\n", "output": "24\n" }],
+    "tests": [
+      { "input": "4\n", "output": "24\n" },
+      { "input": "0\n", "output": "1\n" },
+      { "input": "1\n", "output": "1\n" },
+      { "input": "10\n", "output": "3628800\n" },
+      { "input": "20\n", "output": "2432902008176640000\n" }
+    ],
+    "hints": [
+      { "en": "n! = n × (n - 1)!. The smaller factorial is the same problem, one smaller.", "hinglish": "n! = n × (n - 1)!. Chhota factorial wahi problem hai, ek chhoti." },
+      { "en": "Base case: when n is 0 or 1, return 1. Use long long: 20! has 19 digits and does not fit in int.", "hinglish": "Base case: n 0 ya 1 ho toh 1 return karo. long long use karo: 20! mein 19 digits hain aur int mein fit nahi hota." },
+      { "en": "long long factorial(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    return n * factorial(n - 1);\n}", "hinglish": "long long factorial(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    return n * factorial(n - 1);\n}" }
+    ],
+    "solution": "code/practice/p04_factorial.cpp"
+  },
+  {
+    "id": "p04_sum_digits",
+    "chapter": 4,
+    "level": "easy",
+    "title": { "en": "Digit sum", "hinglish": "Digits ka sum" },
+    "statement": {
+      "en": "One line: n (0 ≤ n ≤ 10^18). Print the sum of its digits. Use recursion.",
+      "hinglish": "Ek line: n (0 ≤ n ≤ 10^18). Uske digits ka sum print karo. Recursion use karo."
+    },
+    "plain": {
+      "en": "A shopkeeper checks a long bill number by adding up its digits. Do it for any number.",
+      "hinglish": "Dukaandaar lambe bill number ko uske digits jodke check karta hai. Kisi bhi number ke liye karo."
+    },
+    "examples": [{ "input": "4729\n", "output": "22\n" }],
+    "tests": [
+      { "input": "4729\n", "output": "22\n" },
+      { "input": "0\n", "output": "0\n" },
+      { "input": "7\n", "output": "7\n" },
+      { "input": "1000000000000000000\n", "output": "1\n" },
+      { "input": "999999999999999999\n", "output": "162\n" }
+    ],
+    "hints": [
+      { "en": "n % 10 is the last digit. n / 10 is the number without its last digit.", "hinglish": "n % 10 aakhri digit hai. n / 10 aakhri digit ke bina number hai." },
+      { "en": "digit_sum(n) = n % 10 + digit_sum(n / 10). Base case: a number below 10 is just one digit, so return n.", "hinglish": "digit_sum(n) = n % 10 + digit_sum(n / 10). Base case: 10 se chhota number ek hi digit hai, toh n return karo." },
+      { "en": "int digit_sum(long long n) {\n    if (n < 10) {\n        return n;\n    }\n    return n % 10 + digit_sum(n / 10);\n}", "hinglish": "int digit_sum(long long n) {\n    if (n < 10) {\n        return n;\n    }\n    return n % 10 + digit_sum(n / 10);\n}" }
+    ],
+    "solution": "code/practice/p04_sum_digits.cpp"
+  },
+  {
+    "id": "p04_gcd",
+    "chapter": 4,
+    "level": "easy",
+    "title": { "en": "Biggest equal pieces", "hinglish": "Sabse bade barabar tukde" },
+    "statement": {
+      "en": "One line: a and b (1 ≤ a, b ≤ 10^9). Print their greatest common divisor (GCD). Use recursion.",
+      "hinglish": "Ek line: a aur b (1 ≤ a, b ≤ 10^9). Unka greatest common divisor (GCD) print karo. Recursion use karo."
+    },
+    "plain": {
+      "en": "You have two ribbons, 48 cm and 18 cm. Cut both into pieces of the same length with nothing left over. What is the longest piece possible?",
+      "hinglish": "Tumhare paas do ribbons hain, 48 cm aur 18 cm. Dono ko same length ke tukdon mein kaato, kuch bache nahi. Sabse lamba tukda kitna ho sakta hai?"
+    },
+    "examples": [{ "input": "48 18\n", "output": "6\n" }],
+    "tests": [
+      { "input": "48 18\n", "output": "6\n" },
+      { "input": "7 13\n", "output": "1\n" },
+      { "input": "10 10\n", "output": "10\n" },
+      { "input": "18 48\n", "output": "6\n" },
+      { "input": "1000000000 1000000007\n", "output": "1\n" },
+      { "input": "1000000000 250000000\n", "output": "250000000\n" }
+    ],
+    "hints": [
+      { "en": "Euclid's idea: the GCD of a and b is the same as the GCD of b and the remainder a % b.", "hinglish": "Euclid ka idea: a aur b ka GCD wahi hai jo b aur remainder a % b ka hai." },
+      { "en": "gcd(a, b) = gcd(b, a % b). Base case: gcd(a, 0) = a. The numbers shrink fast, so this needs very few calls.", "hinglish": "gcd(a, b) = gcd(b, a % b). Base case: gcd(a, 0) = a. Numbers tezi se chhote hote hain, isliye bahut kam calls lagti hain." },
+      { "en": "long long gcd(long long a, long long b) {\n    if (b == 0) {\n        return a;\n    }\n    return gcd(b, a % b);\n}", "hinglish": "long long gcd(long long a, long long b) {\n    if (b == 0) {\n        return a;\n    }\n    return gcd(b, a % b);\n}" }
+    ],
+    "solution": "code/practice/p04_gcd.cpp"
+  },
+  {
+    "id": "p04_power",
+    "chapter": 4,
+    "level": "easy",
+    "title": { "en": "Spreading the news", "hinglish": "Khabar failana" },
+    "statement": {
+      "en": "One line: a and b (1 ≤ a ≤ 10^9, 0 ≤ b ≤ 62, and a^b ≤ 10^18). Print a^b. Use fast power, O(log b).",
+      "hinglish": "Ek line: a aur b (1 ≤ a ≤ 10^9, 0 ≤ b ≤ 62, aur a^b ≤ 10^18). a^b print karo. Fast power use karo, O(log b)."
+    },
+    "plain": {
+      "en": "Every person who hears some news tells a new people the next day. On day b, how many new people hear it?",
+      "hinglish": "Khabar sunne wala har insaan agle din a naye logon ko batata hai. Din b pe kitne naye log sunte hain?"
+    },
+    "examples": [{ "input": "2 10\n", "output": "1024\n" }],
+    "tests": [
+      { "input": "2 10\n", "output": "1024\n" },
+      { "input": "7 0\n", "output": "1\n" },
+      { "input": "3 13\n", "output": "1594323\n" },
+      { "input": "2 62\n", "output": "4611686018427387904\n" },
+      { "input": "10 18\n", "output": "1000000000000000000\n" },
+      { "input": "1000000000 2\n", "output": "1000000000000000000\n" }
+    ],
+    "hints": [
+      { "en": "a^b = a^(b/2) × a^(b/2). Work out a^(b/2) once and square it.", "hinglish": "a^b = a^(b/2) × a^(b/2). a^(b/2) ek baar nikaalo aur square karo." },
+      { "en": "If b is odd, b/2 rounds down, so multiply by one extra a. Base case: a^0 = 1. Call power only once per level, or it becomes slow again.", "hinglish": "b odd ho toh b/2 neeche round hota hai, isliye ek extra a se multiply karo. Base case: a^0 = 1. Har level pe power sirf ek baar call karo, warna phir slow ho jaayega." },
+      { "en": "long long power(long long a, int b) {\n    if (b == 0) {\n        return 1;\n    }\n    long long half = power(a, b / 2);\n    if (b % 2 == 0) {\n        return half * half;\n    } else {\n        return half * half * a;\n    }\n}", "hinglish": "long long power(long long a, int b) {\n    if (b == 0) {\n        return 1;\n    }\n    long long half = power(a, b / 2);\n    if (b % 2 == 0) {\n        return half * half;\n    } else {\n        return half * half * a;\n    }\n}" }
+    ],
+    "solution": "code/practice/p04_power.cpp"
+  },
+  {
+    "id": "p04_stairs",
+    "chapter": 4,
+    "level": "medium",
+    "title": { "en": "Climbing the stairs", "hinglish": "Seedhiyan chadhna" },
+    "statement": {
+      "en": "One line: n (1 ≤ n ≤ 30). You climb n stairs, taking 1 or 2 stairs at a time. Print how many different ways there are.",
+      "hinglish": "Ek line: n (1 ≤ n ≤ 30). Tum n seedhiyan chadhte ho, ek baar mein 1 ya 2. Batao kitne alag tareeke hain."
+    },
+    "plain": {
+      "en": "The lift at your college is broken again. You take the stairs, sometimes one at a time, sometimes two. How many different ways can you reach the top?",
+      "hinglish": "College ki lift phir kharab hai. Tum seedhiyan lete ho, kabhi ek ek, kabhi do do. Upar pahunchne ke kitne alag tareeke hain?"
+    },
+    "examples": [{ "input": "3\n", "output": "3\n" }],
+    "tests": [
+      { "input": "3\n", "output": "3\n" },
+      { "input": "1\n", "output": "1\n" },
+      { "input": "2\n", "output": "2\n" },
+      { "input": "5\n", "output": "8\n" },
+      { "input": "10\n", "output": "89\n" },
+      { "input": "30\n", "output": "1346269\n" }
+    ],
+    "hints": [
+      { "en": "Think about your last move. You reached stair n from stair n - 1 (one step) or from stair n - 2 (two steps).", "hinglish": "Apni aakhri move socho. Tum seedhi n pe ya toh n - 1 se aaye (ek step) ya n - 2 se (do steps)." },
+      { "en": "So ways(n) = ways(n - 1) + ways(n - 2). Base cases: ways(1) = 1 and ways(2) = 2. n = 30 makes a few million calls, which is still fast enough.", "hinglish": "Toh ways(n) = ways(n - 1) + ways(n - 2). Base cases: ways(1) = 1 aur ways(2) = 2. n = 30 pe kuch million calls hoti hain, jo abhi bhi kaafi tez hai." },
+      { "en": "long long ways(int n) {\n    if (n <= 2) {\n        return n;\n    }\n    return ways(n - 1) + ways(n - 2);\n}", "hinglish": "long long ways(int n) {\n    if (n <= 2) {\n        return n;\n    }\n    return ways(n - 1) + ways(n - 2);\n}" }
+    ],
+    "solution": "code/practice/p04_stairs.cpp"
+  },
+  {
+    "id": "p04_binary_strings",
+    "chapter": 4,
+    "level": "medium",
+    "title": { "en": "Every switch pattern", "hinglish": "Switches ke saare pattern" },
+    "statement": {
+      "en": "One line: n (1 ≤ n ≤ 10). Print every string of n digits made of 0 and 1, one per line, in increasing order (000 before 001).",
+      "hinglish": "Ek line: n (1 ≤ n ≤ 10). 0 aur 1 se bani n digits ki har string print karo, har line mein ek, badhte order mein (000, 001 se pehle)."
+    },
+    "plain": {
+      "en": "A room has n light switches, each off (0) or on (1). List every pattern the switches can be in.",
+      "hinglish": "Kamre mein n light switches hain, har ek off (0) ya on (1). Switches ke saare possible pattern likho."
+    },
+    "examples": [{ "input": "2\n", "output": "00\n01\n10\n11\n" }],
+    "tests": [
+      { "input": "2\n", "output": "00\n01\n10\n11\n" },
+      { "input": "1\n", "output": "0\n1\n" },
+      { "input": "3\n", "output": "000\n001\n010\n011\n100\n101\n110\n111\n" }
+    ],
+    "hints": [
+      { "en": "Decide one digit at a time. The first digit is 0 or 1; for each choice, the rest is the same problem with one digit fewer.", "hinglish": "Ek baar mein ek digit tay karo. Pehla digit 0 ya 1 hai; har choice ke liye baaki wahi problem hai, ek digit kam." },
+      { "en": "Write build(so_far, left). If left is 0, print so_far. Otherwise call build(so_far + \"0\", left - 1) first, then build(so_far + \"1\", left - 1). Trying 0 first gives increasing order.", "hinglish": "build(so_far, left) likho. left 0 ho toh so_far print karo. Warna pehle build(so_far + \"0\", left - 1), phir build(so_far + \"1\", left - 1) call karo. Pehle 0 try karne se order badhta hua aata hai." },
+      { "en": "void build(string so_far, int left) {\n    if (left == 0) {\n        cout << so_far << \"\\n\";\n        return;\n    }\n    build(so_far + \"0\", left - 1);\n    build(so_far + \"1\", left - 1);\n}", "hinglish": "void build(string so_far, int left) {\n    if (left == 0) {\n        cout << so_far << \"\\n\";\n        return;\n    }\n    build(so_far + \"0\", left - 1);\n    build(so_far + \"1\", left - 1);\n}" }
+    ],
+    "solution": "code/practice/p04_binary_strings.cpp"
+  }
+]

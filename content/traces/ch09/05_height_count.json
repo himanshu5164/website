@@ -1,0 +1,788 @@
+{
+ "file": "05_height_count.cpp",
+ "steps": [
+  {
+   "line": 41,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "20"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "leaf",
+   "depth": 1,
+   "vars": {
+    "value": "70"
+   },
+   "out": ""
+  },
+  {
+   "line": 42,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": ""
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 18,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 18,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 18,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 18,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 17,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 18,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 20,
+   "fn": "height",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 21,
+   "fn": "height",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height "
+  },
+  {
+   "line": 43,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\n"
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 27,
+   "fn": "count_nodes",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 27,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 27,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 25,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 25,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 4,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 25,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 27,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 25,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 24,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 25,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 28,
+   "fn": "count_nodes",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes "
+  },
+  {
+   "line": 44,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\n"
+  },
+  {
+   "line": 31,
+   "fn": "count_leaves",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 34,
+   "fn": "count_leaves",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 37,
+   "fn": "count_leaves",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 31,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 34,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 37,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 31,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 34,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 35,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 38,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "tree[\"20\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 31,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 32,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 38,
+   "fn": "count_leaves",
+   "depth": 3,
+   "vars": {
+    "root": "nullptr"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 38,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"30\", [\"20\", null, null], null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 31,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 34,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 35,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 38,
+   "fn": "count_leaves",
+   "depth": 2,
+   "vars": {
+    "root": "tree[\"70\", null, null]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 38,
+   "fn": "count_leaves",
+   "depth": 1,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves "
+  },
+  {
+   "line": 45,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves 2\n"
+  },
+  {
+   "line": 46,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "root": "tree[\"50\", [\"30\", [\"20\", null, null], null], [\"70\", null, null]]"
+   },
+   "out": "height 2\nnodes 4\nleaves 2\n"
+  }
+ ],
+ "truncated": false,
+ "output": "height 2\nnodes 4\nleaves 2\n"
+}

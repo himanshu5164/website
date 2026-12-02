@@ -1,0 +1,530 @@
+{
+ "file": "04_count_votes.cpp",
+ "steps": [
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"asha\": 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"asha\": 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"asha\": 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"ravi\": 0, \"asha\": 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"ravi\": 1, \"asha\": 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"ravi\": 1, \"asha\": 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"ravi\": 1, \"asha\": 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"ravi\": 1, \"asha\": 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 0, \"ravi\": 1, \"asha\": 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 1, \"asha\": 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 1, \"asha\": 2}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 1, \"asha\": 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 1, \"asha\": 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": "names: "
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\n"
+  },
+  {
+   "line": 20,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with "
+  },
+  {
+   "line": 21,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "votes": "{\"meena\": 1, \"ravi\": 2, \"asha\": 3}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": "names: 3\nwinner: asha with 3\n"
+  },
+  {
+   "line": 22,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "ballot": "{\"asha\", \"ravi\", \"asha\", \"meena\", \"asha\", \"ravi\"}",
+    "winner": "\"asha\""
+   },
+   "out": "names: 3\nwinner: asha with 3\n"
+  }
+ ],
+ "truncated": false,
+ "output": "names: 3\nwinner: asha with 3\n"
+}

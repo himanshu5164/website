@@ -1,0 +1,301 @@
+{
+ "file": "02_greedy_fails.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "6",
+    "used": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "coin": "{4, 3, 1}",
+    "amount": "6",
+    "used": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "coin": "{4, 3, 1}",
+    "amount": "6",
+    "used": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "0",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "1",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "2",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "1",
+    "used": "1"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "1",
+    "used": "2"
+   },
+   "out": "4 "
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "1",
+    "used": "2"
+   },
+   "out": "4 1 "
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "1",
+    "used": "2"
+   },
+   "out": "4 1 "
+  },
+  {
+   "line": 12,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "2"
+   },
+   "out": "4 1 "
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 "
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 "
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 "
+  },
+  {
+   "line": 16,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 "
+  },
+  {
+   "line": 17,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 = 3 coins\n"
+  },
+  {
+   "line": 18,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 = 3 coins\nbut 3 + 3 is only 2 coins\n"
+  },
+  {
+   "line": 19,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "coin": "{4, 3, 1}",
+    "amount": "0",
+    "used": "3"
+   },
+   "out": "4 1 1 = 3 coins\nbut 3 + 3 is only 2 coins\n"
+  }
+ ],
+ "truncated": false,
+ "output": "4 1 1 = 3 coins\nbut 3 + 3 is only 2 coins\n"
+}

@@ -1,0 +1,230 @@
+{
+ "file": "12_insert_position.cpp",
+ "steps": [
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 16,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "i": "0",
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{10, 20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 15,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 18,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{20, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 19,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{20, 25, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 20,
+   "fn": "insert_at",
+   "depth": 1,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}",
+    "pos": "2",
+    "value": "25",
+    "before": "\u2192{20, 25, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{10, 20, 25, 30}",
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{20, 25, 30}",
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{25, 30}",
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 "
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "curr": "\u2192{30}",
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 "
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 30 "
+  },
+  {
+   "line": 28,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 30 "
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 30 \n"
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "head": "\u2192{10, 20, 25, 30}"
+   },
+   "out": "10 20 25 30 \n"
+  }
+ ],
+ "truncated": false,
+ "output": "10 20 25 30 \n"
+}

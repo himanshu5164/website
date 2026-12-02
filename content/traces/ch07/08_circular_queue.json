@@ -1,0 +1,838 @@
+{
+ "file": "08_circular_queue.cpp",
+ "steps": [
+  {
+   "line": 23,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 24,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 25,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "front": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "front": "0",
+    "count": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "1",
+    "q": "{0, 0, 0}",
+    "front": "0",
+    "count": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "0",
+    "x": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "0",
+    "x": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{0, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "0",
+    "x": "1",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "0",
+    "x": "1",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "1",
+    "rear": "0"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "front": "0",
+    "count": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "2",
+    "q": "{1, 0, 0}",
+    "front": "0",
+    "count": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 0, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "2",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "2",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "2",
+    "rear": "1"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "front": "0",
+    "count": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "3",
+    "q": "{1, 2, 0}",
+    "front": "0",
+    "count": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 0}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "3",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "3",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "3",
+    "rear": "2"
+   },
+   "out": ""
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "front": "0",
+    "count": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 27,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "x": "4",
+    "q": "{1, 2, 3}",
+    "front": "0",
+    "count": "3"
+   },
+   "out": ""
+  },
+  {
+   "line": 6,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "4"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "4"
+   },
+   "out": "full\n"
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "4",
+    "rear": "2"
+   },
+   "out": "full\n"
+  },
+  {
+   "line": 26,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "front": "0",
+    "count": "3"
+   },
+   "out": "full\n"
+  },
+  {
+   "line": 29,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "front": "0",
+    "count": "3"
+   },
+   "out": "full\n"
+  },
+  {
+   "line": 16,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3"
+   },
+   "out": "full\nout "
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "3",
+    "x": "1"
+   },
+   "out": "full\nout "
+  },
+  {
+   "line": 18,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "3",
+    "x": "1"
+   },
+   "out": "full\nout "
+  },
+  {
+   "line": 19,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "1"
+   },
+   "out": "full\nout "
+  },
+  {
+   "line": 20,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "1"
+   },
+   "out": "full\nout "
+  },
+  {
+   "line": 30,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "front": "1",
+    "count": "2"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 6,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "5"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 10,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "5"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 11,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{1, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "5",
+    "rear": "0"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 12,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "2",
+    "x": "5",
+    "rear": "0"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 13,
+   "fn": "enqueue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "3",
+    "x": "5",
+    "rear": "0"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "1",
+    "count": "3"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "1",
+    "count": "3"
+   },
+   "out": "full\nout 1\n"
+  },
+  {
+   "line": 16,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "3"
+   },
+   "out": "full\nout 1\nout "
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "3",
+    "x": "2"
+   },
+   "out": "full\nout 1\nout "
+  },
+  {
+   "line": 18,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "2",
+    "count": "3",
+    "x": "2"
+   },
+   "out": "full\nout 1\nout "
+  },
+  {
+   "line": 19,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "2",
+    "count": "2",
+    "x": "2"
+   },
+   "out": "full\nout 1\nout "
+  },
+  {
+   "line": 20,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "2",
+    "count": "2",
+    "x": "2"
+   },
+   "out": "full\nout 1\nout "
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "2",
+    "count": "2"
+   },
+   "out": "full\nout 1\nout 2\n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "2",
+    "count": "2"
+   },
+   "out": "full\nout 1\nout 2\n"
+  },
+  {
+   "line": 16,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "2",
+    "count": "2"
+   },
+   "out": "full\nout 1\nout 2\nout "
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "2",
+    "count": "2",
+    "x": "3"
+   },
+   "out": "full\nout 1\nout 2\nout "
+  },
+  {
+   "line": 18,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "2",
+    "x": "3"
+   },
+   "out": "full\nout 1\nout 2\nout "
+  },
+  {
+   "line": 19,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "3"
+   },
+   "out": "full\nout 1\nout 2\nout "
+  },
+  {
+   "line": 20,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "3"
+   },
+   "out": "full\nout 1\nout 2\nout "
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "0",
+    "count": "1"
+   },
+   "out": "full\nout 1\nout 2\nout 3\n"
+  },
+  {
+   "line": 32,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "0",
+    "count": "1"
+   },
+   "out": "full\nout 1\nout 2\nout 3\n"
+  },
+  {
+   "line": 16,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "1"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout "
+  },
+  {
+   "line": 17,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "0",
+    "count": "1",
+    "x": "5"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout "
+  },
+  {
+   "line": 18,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "1",
+    "x": "5"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout "
+  },
+  {
+   "line": 19,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "0",
+    "x": "5"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout "
+  },
+  {
+   "line": 20,
+   "fn": "dequeue",
+   "depth": 1,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "cap": "3",
+    "front": "1",
+    "count": "0",
+    "x": "5"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout "
+  },
+  {
+   "line": 31,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "1",
+    "count": "0"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout 5\n"
+  },
+  {
+   "line": 34,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "1",
+    "count": "0"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout 5\n"
+  },
+  {
+   "line": 35,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "q": "{5, 2, 3}",
+    "front": "1",
+    "count": "0"
+   },
+   "out": "full\nout 1\nout 2\nout 3\nout 5\n"
+  }
+ ],
+ "truncated": false,
+ "output": "full\nout 1\nout 2\nout 3\nout 5\n"
+}

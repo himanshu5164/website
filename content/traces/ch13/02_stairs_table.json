@@ -1,0 +1,188 @@
+{
+ "file": "02_stairs_table.cpp",
+ "steps": [
+  {
+   "line": 6,
+   "fn": "main",
+   "depth": 0,
+   "vars": {},
+   "out": ""
+  },
+  {
+   "line": 7,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6"
+   },
+   "out": ""
+  },
+  {
+   "line": 8,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{0, 0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 9,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 0, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "2",
+    "n": "6",
+    "ways": "{1, 1, 0, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "3",
+    "n": "6",
+    "ways": "{1, 1, 2, 0, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "4",
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 0, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "5",
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 0, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 11,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "i": "6",
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 0}"
+   },
+   "out": ""
+  },
+  {
+   "line": 10,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 13}"
+   },
+   "out": ""
+  },
+  {
+   "line": 13,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 13}"
+   },
+   "out": ""
+  },
+  {
+   "line": 14,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 13}"
+   },
+   "out": "ways to climb 6: 13\n"
+  },
+  {
+   "line": 15,
+   "fn": "main",
+   "depth": 0,
+   "vars": {
+    "n": "6",
+    "ways": "{1, 1, 2, 3, 5, 8, 13}"
+   },
+   "out": "ways to climb 6: 13\n"
+  }
+ ],
+ "truncated": false,
+ "output": "ways to climb 6: 13\n"
+}

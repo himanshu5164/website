@@ -13,7 +13,7 @@ const read = (p) => readFileSync(join(root, p), 'utf8');
 const T = {
   en: {
     title: 'DSA with C++ for Beginners',
-    subtitle: 'Data structures and algorithms, one real-world idea at a time',
+    subtitle: 'Data Structures And Algorithms with one real world example and interactive website',
     widget: 'Interactive version on the website: step through it, change the input, watch it run.',
     plain: 'In plain words',
     input: 'Input',
@@ -25,7 +25,7 @@ const T = {
   },
   hinglish: {
     title: 'DSA with C++ for Beginners',
-    subtitle: 'Data structures aur algorithms, har idea ek real-world example ke saath',
+    subtitle: 'Data Structures Aur Algorithms, ek real world example aur interactive website ke saath',
     widget: 'Website pe iska interactive version hai: step by step chalao, input badlo, run hote dekho.',
     plain: 'Seedhe shabdon mein',
     input: 'Input',

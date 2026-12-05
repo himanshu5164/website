@@ -25,8 +25,8 @@ export default function ContentsPage() {
         <h1 className="cover-title">DSA with C++ for Beginners</h1>
         <p className="cover-sub">
           {lang === 'hinglish'
-            ? 'Data structures aur algorithms, har idea ek real-world example ke saath. Padho, guess karo, run karo, solve karo.'
-            : 'Data structures and algorithms, one real-world idea at a time. Read it, guess it, run it, solve it.'}
+            ? 'Data Structures Aur Algorithms, ek real world example aur interactive website ke saath. Padho, guess karo, run karo, solve karo.'
+            : 'Data Structures And Algorithms with one real world example and interactive website. Read it, guess it, run it, solve it.'}
         </p>
       </header>
 
